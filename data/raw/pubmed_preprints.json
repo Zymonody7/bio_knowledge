@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-11-29T08:40:00.691972+00:00",
+  "fetched_at": "2026-11-30T09:45:53.639062+00:00",
   "query": "(\"pathogenomics\"[Title/Abstract]) OR (\"infectious disease genomics\"[Title/Abstract] OR (infectious[Title/Abstract] AND disease[Title/Abstract] AND genomics[Title/Abstract])) OR (\"pathogen genomics\"[Title/Abstract] OR (pathogen[Title/Abstract] AND genomics[Title/Abstract])) OR (\"microbial genomics\"[Title/Abstract] OR (microbial[Title/Abstract] AND genomics[Title/Abstract])) OR (\"microbial genetics infectious disease\"[Title/Abstract] OR (microbial[Title/Abstract] AND genetics[Title/Abstract] AND infectious[Title/Abstract] AND disease[Title/Abstract])) OR (\"pathogen gene regulation\"[Title/Abstract] OR (pathogen[Title/Abstract] AND gene[Title/Abstract] AND regulation[Title/Abstract])) OR (\"pathogen virulence gene\"[Title/Abstract] OR (pathogen[Title/Abstract] AND virulence[Title/Abstract] AND gene[Title/Abstract])) OR (\"resistance gene pathogen\"[Title/Abstract] OR (resistance[Title/Abstract] AND gene[Title/Abstract] AND pathogen[Title/Abstract])) OR (\"host gene expression infection\"[Title/Abstract] OR (host[Title/Abstract] AND gene[Title/Abstract] AND expression[Title/Abstract] AND infection[Title/Abstract])) OR (\"host response transcriptomics infection\"[Title/Abstract] OR (host[Title/Abstract] AND response[Title/Abstract] AND transcriptomics[Title/Abstract] AND infection[Title/Abstract])) OR (\"pathogen evolution\"[Title/Abstract] OR (pathogen[Title/Abstract] AND evolution[Title/Abstract])) OR (\"pathogen surveillance\"[Title/Abstract] OR (pathogen[Title/Abstract] AND surveillance[Title/Abstract])) OR (\"unknown pathogen discovery\"[Title/Abstract] OR (unknown[Title/Abstract] AND pathogen[Title/Abstract] AND discovery[Title/Abstract])) OR (\"clinical metagenomics\"[Title/Abstract] OR (clinical[Title/Abstract] AND metagenomics[Title/Abstract])) OR (\"metagenomics pathogen detection\"[Title/Abstract] OR (metagenomics[Title/Abstract] AND pathogen[Title/Abstract] AND detection[Title/Abstract])) OR (\"host-pathogen interaction\"[Title/Abstract] OR (host[Title/Abstract] AND pathogen[Title/Abstract] AND interaction[Title/Abstract])) OR (\"infectious disease surveillance\"[Title/Abstract] OR (infectious[Title/Abstract] AND disease[Title/Abstract] AND surveillance[Title/Abstract])) OR (\"pathogen variant tracking\"[Title/Abstract] OR (pathogen[Title/Abstract] AND variant[Title/Abstract] AND tracking[Title/Abstract]))",
-  "count": 43,
+  "count": 35,
   "papers": [
     {
       "title": "Multi-omics integration maps the molecular architecture and clinical vulnerabilities of the MGUS-SMM-myeloma continuum.",
@@ -18,6 +18,41 @@
       "doi": "10.1080/16078454.2026.2770284",
       "arxiv_id": "",
       "pubmed_id": "43106082"
+    },
+    {
+      "title": "Omega-3-Driven Reprogramming of Host-Microbiome Genome-Epigenome-Metabolome Networks by Flaxseed-Enriched Fermented Sufu: An AI-Enabled Translational Genomics Framework for Precision Nutrition, Biomarker Discovery, and Clinical Management of Prediabetes and Metabolic Dysfunction-Associated Steatotic Liver Disease.",
+      "source": "PubMed",
+      "date": "2026-11-30T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107486/",
+      "abstract": "Prediabetes and metabolic dysfunction-associated steatotic liver disease (MASLD) are currently the fastest-growing metabolic disorders worldwide, and the pathogenesis of both of them involves insulin resistance, inflammation, abnormal lipid metabolism, and disturbances in the gut microbiota composition. The current study examined the influence of flaxseed-enriched fermented sufu on multiomics networks comprising transcriptomics, epigenomics, metagenomics, metabolomics, and clinical biomarkers in prediabetic subjects with MASLD. The enrichment of sufu with flaxseed occurred at 0% (T₀), 5% (T₁), 10% (T₂), and 15% (T₃) concentrations, while sufu was fermented for 0, 30, 60, and 90 days. Nutritional profile, antioxidant capacity, microstructure, and molecular interactions of samples were studied using scanning electron microscopy (SEM) and Fourier-transform infrared spectroscopy (FTIR). Fortification of sufu with flaxseed significantly increased the content of omega-3 fatty acids and total phenolic compounds, as well as the antioxidant properties of sufu (P ≤ 0.05). It was found by means of SEM analysis that the incorporation of flaxseed led to an increase in density and homogeneity of sufu microstructure and a decrease in porosity, and the T2 sample had the highest level of matrix integrity and homogeneity. FTIR analysis showed an enhancement of hydrogen bonds, lipid-related absorptions, changes in amide I and II areas, and intensification of fingerprint peaks corresponding to polysaccharides, indicating the interaction between soy protein molecules and flaxseed bioactive compounds. It was shown that the sufu products enriched with flaxseed and omega-3 fatty acids possess the ability to improve glycemic control, liver functions, inflammation status, and composition of gut microbiota by modulating genome-epigenome-metabolome interactions.",
+      "authors": [
+        "Ambreen Saleem",
+        "Bushra Niaz",
+        "Ali Imran",
+        "Muhammad Afzaal"
+      ],
+      "doi": "10.4103/aam.aam_1108_26",
+      "arxiv_id": "",
+      "pubmed_id": "43107486"
+    },
+    {
+      "title": "Improvement of Iron Deficiency Anemia and Effects on the Gut Microbiota in Rats by a Novel Astragalus Polysaccharide-Iron(II) Compound.",
+      "source": "PubMed",
+      "date": "2026-11-28T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106659/",
+      "abstract": "To develop a novel, high efficacy and good preliminary tolerability, Astragalus polysaccharides (APS) and Fe 2+ were used as primary substrates to synthesize an Astragalus polysaccharide-iron(II) complex (APS-iron (II)). Neutral sugars, proteins, and Fe 2+ contents were quantitatively determined using the phenol-sulfuric acid method, Coomassie Brilliant Blue assay, and o-phenanthroline method, respectively. An iron-deficiency anemia (IDA) rat model was developed to evaluate therapeutic efficacy. Hematological parameters, serum iron metabolism indices, and antioxidant enzyme activities were assessed in the normal control, model, ferrous succinate (FS), polysaccharide iron complex capsules (PIC), APS, APS-iron(III), and low-, medium-, and high-dose APS-iron(II) groups. Histopathological alterations in the liver, spleen, and kidney were examined, and 16 S rRNA sequencing was performed to characterize gut microbiota composition, thereby elucidating the anti-anemic effects and underlying mechanisms. APS-iron(II) complex contains 75.32 ± 4.28% neutral sugars, 0.94 ± 0.74% protein, and 35.64 ± 3.64% iron content. Its monosaccharide composition comprised glucose, galactose, and arabinose at a molar ratio of 85.26:10.69:4.05. APS-iron(II) significantly improved erythrocyte parameters in IDA rats and exhibited greater iron supplementation and hematopoietic effects than the APS-iron(III) group. The medium- and high-dose APS-iron(II) groups outperformed the positive control treatments. Additionally, APS-iron(II) markedly alleviated histopathological damage in the liver, spleen, and kidneys and increased hepatic iron storage. Gut microbiota analysis revealed that IDA markedly reduced microbial richness and diversity, accompanied by a decrease in the relative abundance of Bacillota and an increase in Bacteroidetes. Treatment with APS-iron(II) restored microbial diversity, increased the abundance of beneficial genera such as Lactobacillus and Bifidobacterium, and decreased the abundance of potentially pathogenic genera, including Desulfovibrio and Clostridium sensu stricto 1. Correlation analysis further revealed that Lactobacillus and Bifidobacterium were positively associated with erythrocyte parameters, whereas genera, including Romboutsia, exhibited significant negative correlations. Overall, APS-iron(II) exerts pronounced anti-iron-deficiency anemia effects by improving iron metabolism, enhancing antioxidant capacity, and modulating the composition and abundance of the gut microbiota. Its efficacy surpasses that of commonly used clinical iron supplements, providing robust experimental evidence and a theoretical foundation for developing novel polysaccharide-based iron formulations.",
+      "authors": [
+        "Yi-Li Han",
+        "Yu Zhang",
+        "Yan-Hui Wu",
+        "Zi-Ying Lei",
+        "Shengting Zhao",
+        "Hui-Fang Li",
+        "Run-Li He"
+      ],
+      "doi": "10.1007/s12011-026-05383-0",
+      "arxiv_id": "",
+      "pubmed_id": "43106659"
     },
     {
       "title": "Antineoplastic drug exposure across B-cell precursor acute lymphoblastic leukaemia initiation and relapse.",
@@ -241,403 +276,6 @@
       "pubmed_id": "42599007"
     },
     {
-      "title": "Precision Nutrition: Integrating Gut Microbiome, Multi-Omics, Artificial Intelligence and Digital Approaches for Personalized Dietary Interventions.",
-      "source": "PubMed",
-      "date": "2026-11-26T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43099952/",
-      "abstract": "Precision nutrition is transforming nutritional science by replacing population-based dietary recommendations with individualized dietary strategies tailored to genetic, microbial, metabolic, and lifestyle variability. Advances in gut microbiome research, multi-omics technologies, including genomics, transcriptomics, proteomics, metabolomics, and epigenomics, and artificial intelligence (AI) have created unprecedented opportunities to predict individual responses to diet and optimize metabolic health. This review provides an integrated overview of precision nutrition, emphasizing nutrient-gene interactions, gut microbiome dynamics, immune modulation, multi-omics approaches, and AI-driven predictive models that collectively support personalized dietary interventions. Furthermore, AI-based algorithms integrate multidimensional biological, clinical, lifestyle, and wearable sensor data to enable dynamic, real-time nutritional recommendations. The review also critically discusses the major translational challenges limiting clinical implementation, including biomarker validation, data harmonization, interoperability, explainable AI, reproducibility, ethical and regulatory issues, and equitable access to precision nutrition technologies. Finally, emerging concepts such as digital twins, adaptive nutrition algorithms, systems biology, and real-time metabolic monitoring are highlighted as promising strategies for advancing predictive, preventive, and personalized nutrition. By integrating molecular biology, microbiome science, multi-omics technologies, and digital health approaches, this review provides a comprehensive framework for accelerating the translation of precision nutrition from research to clinical practice.",
-      "authors": [
-        "Saikat Mazumder",
-        "Debasmita Bhattacharya",
-        "Dibyajit Lahiri",
-        "Moupriya Nag",
-        "Tatiana Colombo Pimentel",
-        "Sudhriti Maity",
-        "Debpriya Saha",
-        "Sayan Chatterjee",
-        "Soumi Chakraborty",
-        "Shubham Sharma",
-        "Shashi Prakash Dwivedi",
-        "Oybek Mamarakhimov",
-        "Lola Sanayeva"
-      ],
-      "doi": "10.1080/27697061.2026.2757669",
-      "arxiv_id": "",
-      "pubmed_id": "43099952"
-    },
-    {
-      "title": "Metabolomics in the First Hour After Experimental Rotational Traumatic Brain Injury.",
-      "source": "PubMed",
-      "date": "2026-11-26T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43099782/",
-      "abstract": "To understand the pathophysiology of traumatic brain injury (TBI), it is important to characterize the earliest events of injury, which provide the foundation for subsequent biochemical, structural, and functional changes. Fifty-six Sprague-Dawley rats were used in a standardized model for rotational acceleration-induced TBI to investigate early metabolic patterns. The animals were divided into four groups euthanized at 0, 10, 20, and 60 min ± 30 s postinjury with 7 experimental trauma and sham-operated rats in each group. Brain homogenates were analyzed using a targeted liquid chromatography-mass spectrometry (LC-MS) panel encompassing approximately 1,500 analytes. Samples from the anterior corpus callosum, where the model shows the most abundant injuries were chosen for analysis from the 0, 10, and 60 min trauma and sham groups. Homogenates from the 0 min and 60 min survival groups were also collected from lateral white matter, where the model shows the least injuries. Glial fibrillary acidic protein (GFAP) and neurofilament light (Nf-L) were analyzed with NULISA in experimental trauma and sham-operated rats in plasma and cerebrospinal fluid (CSF) from the 0, 20, and 60 min groups. Plasma GFAP showed a significant increase in trauma rats with survival times of 60 min compared with 60 min sham rats and a transient increase of Nf-L was seen in the 0 min trauma group compared with sham, but no other significant changes were seen of these brain injury markers in plasma or CSF. The metabolomic pattern was then compared between groups. In trauma rats, triacylglycerols showed an immediate increase in concentration in the corpus callosum in the 0 min experimental trauma group compared to the lateral white matter in experimental trauma groups and all sham-operated groups but decreased in concentration to the levels of the lateral white matter and sham-operated groups after 10 and 60 min. The membrane-associated lipid class phosphatidylethanolamines (PE) were reduced in all trauma groups compared with sham-operated animals. In anterior corpus callosum, lysophosphatidylcholine 18:2 (LPC 18:2) showed a significant increase and glucosylceramides showed a significant decrease in concentration in all experimental trauma groups compared with sham-operated groups. Since LPC can initiate inflammation and glucosylceramide microdomains are critical for axonal excitability and synaptic transmission, the results can contribute to our understanding of the sequence of molecular events in the early phase of TBI. The results offer a trauma-related biopattern and may serve as a foundation for further studies to find early diagnostic biomarkers, some of which may be drug targets for urgent intervention therapy in rotational TBI. In the postmortem setting, specific analysis of these molecules in anterior corpus callosum might prove feasible for detection of rotational TBI, particular in cases where no, or only few microscopic bleedings are seen.",
-      "authors": [
-        "Daniel Andersson",
-        "Albert Elmsjö",
-        "Kanar Alkass",
-        "Henrik Druid"
-      ],
-      "doi": "10.1177/08977151261510638",
-      "arxiv_id": "",
-      "pubmed_id": "43099782"
-    },
-    {
-      "title": "Bridging genomic translation gap: a systematic review of genomic literacy as the foundation for effective healthcare and public health practices.",
-      "source": "PubMed",
-      "date": "2026-11-26T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43099084/",
-      "abstract": "Genomic literacy gaps among healthcare professionals (HCPs) directly impact patient outcomes through diagnostic errors, misinterpretation of results, and inequitable access to precision medicine. Understanding these competency deficits is critical for reducing disparities in genomic medicine implementation. Using Rogers' knowledge typology and Miller's clinical competency hierarchy, we systematically analyzed 69 studies (2014-2024). Study quality was appraised using the Modified Mixed Methods Appraisal Tool (MMAT) to evaluate methodological rigor across diverse study designs. PRISMA guidelines were followed throughout. Substantive genomic competency gaps persist globally among HCPs, characterized by foundational knowledge deficits in genomic medicine; limited integration of genomics into clinical workflows; pronounced disparities across specialties, clinical domains and countries/regions. Effective interventions include role-specific pathways to boost confidence and microlearning to sustain knowledge long-term, with blended modalities preferred. Precision education integrating competency-based role-specific training, reinforced microlearning, and equity-focused implementation tools offers a promising pathway to equitable genomic healthcare. Validation through inclusive implementation remains essential.",
-      "authors": [
-        "Annie Tsz Wai Chu",
-        "Desiree Man Sik Tse",
-        "Carmen Nga Man Siu",
-        "Brian Hon Yin Chung"
-      ],
-      "doi": "10.1038/s41431-026-02265-w",
-      "arxiv_id": "",
-      "pubmed_id": "43099084"
-    },
-    {
-      "title": "Evaluation of Universal Endogenous Plant Internal Controls (PICs) for the Detection of Plant Pathogens.",
-      "source": "PubMed",
-      "date": "2026-11-26T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43098940/",
-      "abstract": "Quantitative PCR (qPCR) is widely used for detecting and quantifying plant pathogens, with internal controls essential for reliable results. Host plant DNA can serve as an endogenous plant internal control (PIC) to verify the presence of amplifiable DNA. Although several \"universal\" endogenous PICs exist, their performance across diverse plant taxa has not been widely evaluated. This study established a framework for evaluating endogenous PICs based on plant taxonomic breadth and compatibility with an established pathogen TaqMan assay. Eight endogenous PICs were selected from the literature, of which seven successfully amplified plant DNA. Of these, '18S-uni' (rRNA), 'FMPI' (cox1), and 'assay 3' (nad5) showed the highest sensitivity (≤0.1 pg). Evaluation across 64 plant species showed that 18S-uni and FMPI had the broadest plant coverage (>90%). These two assays were subsequently evaluated under varying multiplex conditions using a published Phytophthora ramorum qPCR assay as a representative system for assessing PIC compatibility. Unlike 18S-uni, FMPI showed reliable amplification without evidence of target interference but did not amplify gymnosperm DNA. Subsequent sequence analyses identified variation in the cox1 region of gymnosperms, leading to the proposal of order-specific in silico candidate markers for future experimental validation. This study provides a practical framework for evaluating and implementing endogenous PICs in multiplex qPCR-based plant pathogen diagnostics.",
-      "authors": [
-        "Luisa M Parrado",
-        "Kerri A Neugebauer",
-        "Frank N Martin",
-        "Douglas Luster",
-        "Yazmín Rivera",
-        "Alina S Puig",
-        "Angie Burgos",
-        "Timothy D Miles"
-      ],
-      "doi": "10.1094/PHYTO-05-26-0168-R",
-      "arxiv_id": "",
-      "pubmed_id": "43098940"
-    },
-    {
-      "title": "Familial chordoma secondary to TBXT duplication: a case report and consensus clinical management recommendations.",
-      "source": "PubMed",
-      "date": "2026-11-26T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43098730/",
-      "abstract": "",
-      "authors": [
-        "Pui Pik Law",
-        "Patrick Tarpey",
-        "Giles Atton",
-        "David Choi",
-        "Paul O'Donnell",
-        "Eva Serrao",
-        "Adrienne Flanagan",
-        "Helen Hanson",
-        "Alice Garrett"
-      ],
-      "doi": "10.1136/jmg-2026-111837",
-      "arxiv_id": "",
-      "pubmed_id": "43098730"
-    },
-    {
-      "title": "A simplified nitrocellulose disc-based colloidal gold immunoassay for preliminary detection of Mycoplasma synoviae antibodies.",
-      "source": "PubMed",
-      "date": "2026-11-26T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43098487/",
-      "abstract": "Mycoplasma synoviae is an important poultry pathogen routinely diagnosed using ELISA. To overcome some limitations, we developed a nitrocellulose (NC) membrane disc-based immunoassay for detecting antibodies against M. synoviae. Colloidal gold-conjugated antigen was used as the signaling probe. In positive sera, target antibodies bind to the NC disc, and the gold-antigen probe is captured. After removing the NC discs, a decrease in OD 530 was observed. The assay was evaluated using chicken, immunized rabbit, and pre-immunized rabbit sera, and different serum diluents were compared. These findings provide preliminary evidence supporting the feasibility of assay for detecting antibodies against M. synoviae.",
-      "authors": [
-        "Uroosa Ejaz",
-        "Muhammad Sohail",
-        "Aqeel Ahmad"
-      ],
-      "doi": "10.1016/j.mimet.2026.107796",
-      "arxiv_id": "",
-      "pubmed_id": "43098487"
-    },
-    {
-      "title": "An Automated Microfluidic NGS System for Sensitive and Standardized Detection: A Comprehensive Analytical and Clinical Validation.",
-      "source": "PubMed",
-      "date": "2026-11-26T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43098352/",
-      "abstract": "Next-generation sequencing (NGS) has transformed clinical diagnostics, yet library preparation remains a bottleneck due to its complexity, specialized facilities and personnel, and high cost and variability. To address these challenges, an automated microfluidic system was developed and optimized on a custom-adapted platform to streamline NGS library construction for oncology applications. Using digital microfluidics, the system fully automates the workflow from nucleic acid input to library output, achieving accuracy comparable to manual methods while reducing reagent consumption to one-quarter of the original amount. Analytical and clinical performance was evaluated using standardized reference materials and a cohort of 72 clinical samples. The system demonstrated superior sensitivity for low-frequency mutations, particularly fusions, with a detection limit of 50 copies versus 100 copies for the manual method. It achieved a 94% library construction success rate and 100% overall accuracy in clinical validation, compared to the manual method's 94% success rate and 94% overall accuracy. This study presents a systematically optimized microfluidic platform for NGS library preparation that has been rigorously validated across a diverse clinical cohort, demonstrating high stability, reliability, and clinical utility. These findings underscore the potential of microfluidic technology in NGS, offering a robust, cost-effective, and scalable solution that significantly reduces manual labor and operational costs, making it suitable for routine clinical diagnostics in disease-targeted genomics and beyond.",
-      "authors": [
-        "Jie Hu",
-        "Guannan Chen",
-        "Peiwen Zhang",
-        "Zhao Du",
-        "Tianfeng Xu",
-        "Jinqiao Tang",
-        "Yue Su",
-        "Yangfan Chen",
-        "Heng Huang",
-        "Yongchao Yao",
-        "Yuan Tang",
-        "Chengdi Wang",
-        "Hongying Zhang",
-        "Weimin Li",
-        "Wenchuang Hu"
-      ],
-      "doi": "10.1016/j.jmoldx.2026.10.009",
-      "arxiv_id": "",
-      "pubmed_id": "43098352"
-    },
-    {
-      "title": "Ytterbium Metal-Organic Framework With DNA Hydrogel Switching for ElectroChemiluminescence Biosensing.",
-      "source": "PubMed",
-      "date": "2026-11-26T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43097515/",
-      "abstract": "Conventional electrochemiluminescence (ECL) biosensors typically rely on stepwise assembly of recognition probes and signal labels directly on electrode surfaces, which suffers from severe fouling and poor reproducibility when dealing with crude plant extracts. Here, we discover that a pre-reduction treatment at -3 V boosts the cathodic ECL of an ytterbium metal-organic framework (Yb-MOF) by 14-fold through a radical-accumulation mechanism. Leveraging this emitter, we construct a spatially decoupled biosensor that physically separates target recognition from signal transduction using a DNA hydrogel. In a test tube, CRISPR-Cas12a activated by the Candidatus Liberibacter asiaticus outer membrane protein (CLas Omp) gene cleaves a rolling circle amplification derived DNA hydrogel, releasing encapsulated Fe 3 O 4 nanolabels. After magnetic separation, these labels are simply dropped onto the Yb-MOF electrode, inducing ECL quenching via resonance energy transfer (RET). The ECL change (ΔECL) exhibits a linear relationship with the target concentration over the range of 10 pM to 100 nM, affording a detection limit of 2 pM. Moreover, the sensor demonstrates single-base mismatch discrimination. The spatial decoupling strategy provides a robust paradigm for plant pathogen surveillance in complex agricultural matrices.",
-      "authors": [
-        "Jinglan Zhang",
-        "Yanru Gao",
-        "Kejing Ren",
-        "Kun Yang",
-        "Jinyang Hu",
-        "Qiang Xu",
-        "Wenjing Wang"
-      ],
-      "doi": "10.1002/smll.76246",
-      "arxiv_id": "",
-      "pubmed_id": "43097515"
-    },
-    {
-      "title": "Barriers and enablers to the implementation of genomics into pharmacy practice in rural and coastal economies.",
-      "source": "PubMed",
-      "date": "2026-11-26T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43097461/",
-      "abstract": "Genomics has the potential to improve patient outcomes and is a key component of Fit for the Future: 10 Year Health Plan for England. Pharmacy professionals are integral to the implementation of pharmacogenomics and precision medicines. The success of urban health initiatives may not translate to rural settings. To avoid exacerbating health inequalities, genomic services must be equitably implemented in rural/coastal settings. This study will identify enablers and barriers to genomics implementation in pharmacy practice in rural/coastal locations. Semi-structured qualitative interviews were conducted with cross-sector pharmacy professionals in Cornwall. Barriers and enablers were identified and themes mapped to the Behaviour Change Wheel domains. The eleven pharmacy professionals interviewed were predominantly motivated and enthusiastic about genomics. Themes within the opportunity domain of the Behaviour Change Wheel dominated discussions: adequate resource, workforce, and infrastructure were cited as vital enablers. Deprivation, financial constraints, and poor workforce recruitment were felt to be particularly acute barriers in Cornwall. In the psychological capability domain, several interviewees lacked confidence in actioning results or discussing genomics with patients. Future hopes for genomics were linked to equity of access and the need to understand differences in rural/coastal communities. Despite some recognized barriers seemingly accentuated in this setting, there was broad enthusiasm to implement genomic services. Themes identified in this study may inform specific interventions, to ensure that services are equitably available to patients regardless of their location. Importantly, policymakers should recognize that implementation and infrastructural requirements may differ between urban and rural health systems.",
-      "authors": [
-        "Rachel Palmer",
-        "Helen McClay"
-      ],
-      "doi": "10.1093/ijpp/riag170",
-      "arxiv_id": "",
-      "pubmed_id": "43097461"
-    },
-    {
-      "title": "Multifunctional Bioactivities of Ultrasound-Assisted Curcuma longa Oleoresin: Antioxidant, Antibacterial, Antibiofilm and Carrageenan-Induced Anti-Inflammatory Effects.",
-      "source": "PubMed",
-      "date": "2026-11-26T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43097251/",
-      "abstract": "Ultrasound-assisted extraction (UAE), as a green and sustainable approach was used to enhance the phytochemical composition and biofunctional properties of Curcuma longa oleoresins. Curcuma rhizomes were subjected to UAE, using different organic solvents and the resulting oleoresins were evaluated for their phytochemical profile and multifunctional bioactivities. Among the tested solvents, ethanol produced the highest extraction yield (22.1%), followed by acetone and n-hexane. FTIR analysis revealed the presence of functional groups corresponding to phenolics, flavonoids and curcuminoids. GC-MS analysis tentatively characterized 31 bioactive compounds. Comparatively, ethanol extracted oleoresins demonstrated significantly higher total phenolic (4.66-8.87 GAE mg/g oleoresin) and flavonoid contents (7.74-12.19 CE µg/g oleoresin), supporting strong antioxidant potential, evaluated by 2,2-diphenyl-1-picrylhydrazyl, ferric reducing antioxidant power and hydrogen peroxide scavenging assays. All the oleoresins exhibited considerable antibacterial activity, with substantial biofilm inhibition (> 60%) at minimum inhibitory concentration values (0.312-1.25 µg/mL). Toxicological assessments indicated low hemolytic activity (< 5) and absence of mutagenicity at functional doses. Among the evaluated multimodal bioactivities, anti-inflammatory activity was most pronounced. In-vitro bovine serum albumin assay showed > 80% inhibition of protein denaturation. Furthermore, in-vivo carrageenan induced acute inflammation model in Wistar rats demonstrated significant dose-dependent anti-inflammatory effects through suppression of TNF-α (18.53 pg/mg protein), IL-6 (3.67 pg/mg protein) and restoration of antioxidant enzymes CAT (34.14 U/mg protein) and SOD (6.77 U/mg protein). Histopathological findings further demonstrated reduced inflammatory cell infiltration and tissue recovery. Overall, UAE effectively enhances the extraction yield and phytochemical richness profile of curcuma oleoresins, highlighting its potential as a safe natural anti-inflammatory agent for food and biomedical applications.",
-      "authors": [
-        "Aliza Fatima",
-        "Muhammad Adeel Razzaq",
-        "Muhammad Shahid",
-        "Fozia Anjum",
-        "Faiza Umbreen"
-      ],
-      "doi": "10.1007/s12010-026-05957-7",
-      "arxiv_id": "",
-      "pubmed_id": "43097251"
-    },
-    {
-      "title": "The immune landscape of chordoma and opportunities for immunotherapy.",
-      "source": "PubMed",
-      "date": "2026-11-26T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43097191/",
-      "abstract": "Chordoma is a rare, locally aggressive tumor arising from notochordal remnants with limited effective systemic treatment options. Growing interest in immunotherapy has prompted investigation of the chordoma tumor immune microenvironment (TIME) and the development of immunotherapeutic strategies targeting its molecular and cellular components. This review synthesizes the current literature on the immune landscape of chordoma and evaluates the clinical evidence and translational rationale for immunotherapeutic strategies in this disease. A PRISMA-compliant systematic search of the ClinicalTrials.gov registry was conducted using disease- and immunotherapy-specific search terms. Records were screened for trials explicitly enrolling chordoma patients and investigating immunotherapy, including immune checkpoint inhibitors (ICIs), tumor-associated antigen vaccines, oncolytic platforms, and adoptive cellular therapies. Supplementary literature review identified additional trials not captured in the registry search. Thirty clinical trials evaluating immunotherapy in chordoma were identified. The chordoma TIME is spatially compartmentalized, with tumor-associated macrophages (TAMs) as the dominant infiltrating immune population and effector T cells physically excluded from the tumor parenchyma. A clinically relevant subset of tumors harbor inflamed transcriptional states and clonally enriched T cell receptor repertoires, consistent with antigen-driven immune activity that is suppressed rather than absent. ICI-based strategies, particularly PD-1 blockade, have demonstrated durable disease control in a meaningful subset of patients. Brachyury-directed vaccines have established immunogenicity but have not consistently translated to objective responses. Oncolytic virotherapy has produced isolated responses in early-phase trials, whereas NK cell-engaging antibody strategies and B7-H3-directed CAR-T cells remain preclinical. Chordoma is not immunologically inert, but its immune-excluded TIME, macrophage-dominant immunosuppressive milieu, and low tumor mutational burden present distinct barriers to conventional immunotherapy. Given chordoma's indolent biology, objective response rate may underestimate clinical benefit, whereas disease control rate and progression-free survival are most interpretable in randomized trials or in single-arm trials requiring documented progression at enrollment. Biomarker-driven patient selection integrating tumor genomics, spatial immune architecture, and checkpoint expression will be essential for advancing rational combination immunotherapy in this disease.",
-      "authors": [
-        "Sumeeth V Jonathan",
-        "Julia Gellert",
-        "Xizi Wu",
-        "Kadir C Akdemir",
-        "Shaan M Raza",
-        "Gil Kimchi",
-        "Robert Y North",
-        "Claudio E Tatsui",
-        "Laurence D Rhines",
-        "Anthony P Conley",
-        "Christopher A Alvarez-Breckenridge"
-      ],
-      "doi": "10.1007/s11060-026-05891-y",
-      "arxiv_id": "",
-      "pubmed_id": "43097191"
-    },
-    {
-      "title": "The tape of life has run once, and what that means for biological foundation models.",
-      "source": "PubMed",
-      "date": "2026-11-26T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43096923/",
-      "abstract": "Stephen Jay Gould famously asked in 1989 what would happen if we rewound the tape of life and let evolution run again. He argued that we would not recover the same living world. That thought experiment exposes a central challenge for biological foundation models (large, general-purpose pretrained models). These models are trained on data from the one run of the tape that we have. The data alone cannot tell which patterns reflect what selection consistently favors and which reflect chance events along the path evolution happened to take. Sequence-density objectives, such as masked-language modeling and next-token prediction, fit the observed sequences without modeling how they arose, so they conflate these two kinds of pattern. A model can thus fit this run of the tape well without recovering the mechanisms that generated it. The choice of training data compounds the problem: functional elements make up only a small fraction of many genomes, while mutational processes, repetitive sequences, and other nonfunctional signal can dominate. We argue that scaling alone is unlikely to overcome these limitations. Instead, models should use biology-native objectives and training data designed to reveal biological process. Such objectives can predict measured biological quantities, explicitly model the evolutionary process that generated the data, or combine both. Models built this way already outperform much larger sequence-density models on several tasks, and their outputs can be interpreted and tested experimentally. The tools, data, and infrastructure now exist to build biology-native models at scale and answer long-standing questions in evolutionary genetics.",
-      "authors": [
-        "Frederick A Matsen",
-        "Yun S Song"
-      ],
-      "doi": "10.1093/genetics/iyag325",
-      "arxiv_id": "",
-      "pubmed_id": "43096923"
-    },
-    {
-      "title": "Pancreatic Neuroendocrine Neoplasms (PanNENs): From Historical Evolution to Precision Oncology in the Era of Molecular Imaging, Genomics, and Theranostics.",
-      "source": "PubMed",
-      "date": "2026-11-26T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43096918/",
-      "abstract": "Pancreatic neuroendocrine neoplasms (PanNENs) are biologically heterogeneous tumors requiring individualized management based on grade, stage, functional status, and tumor biology. Advances in molecular classification, somatostatin receptor imaging, genomics, and theranostics have expanded precision management. Surgery, active surveillance, somatostatin analogs, targeted therapies, CAPTEM, peptide receptor radionuclide therapy, and liver-directed treatments now provide complementary options. Artificial intelligence, radiomics, and liquid biopsy may further support risk stratification and longitudinal monitoring. PanNEN management is evolving toward integrated precision oncology combining clinicopathological, molecular, functional imaging, and patient-specific information. Emerging technologies remain investigational and require prospective clinical validation.",
-      "authors": [
-        "Takehiro Okabayashi",
-        "Motoyasu Tabuchi",
-        "Teppei Tokumaru",
-        "Sunao Uemura",
-        "Shuta Tamura"
-      ],
-      "doi": "10.1080/07357907.2026.2763587",
-      "arxiv_id": "",
-      "pubmed_id": "43096918"
-    },
-    {
-      "title": "Analysis of flurothyl-induced seizures and epileptogenesis in mice with targeted deletions of exons 3 and 4 in Dock7.",
-      "source": "PubMed",
-      "date": "2026-11-26T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43096886/",
-      "abstract": "Mutations in DOCK7 have been identified in individuals with epileptic encephalopathies. Given that epileptic encephalopathies are a set of disorders that result in seizure activity and associated cognitive and behavioral impairments, we investigated the role of Dock7 in seizure susceptibility and flurothyl kindling using the repeated flurothyl seizure model. Male and female Dock7 +/+ and Dock7 △ex3-4/△ex3-4 mice (retaining partial Dock7 protein) were subjected to 8 daily flurothyl exposures (kindling; induction phase) followed by a 28-day incubation period and a subsequent flurothyl rechallenge (retest). No significant differences were observed in baseline latencies to myoclonic jerks or generalized seizures between genotypes or sexes. However, over the kindling period, male Dock7 △ex3-4/△ex3-4 mice exhibited slightly longer latencies to myoclonic jerks and generalized seizures (clonic-forebrain seizures) compared to Dock7 +/+ males across trials. Female mice showed similar trends, but with no significant differences. Female Dock7 △ex3-4/△ex3-4 mice, but not males, showed longer flurothyl-induced generalized seizure durations than female Dock7 +/+ mice across the eight induction trials (emerging after trial 2). Following the 28-day incubation period and flurothyl retest, male mice of both genotypes maintained their latencies to generalized seizures upon retest. Dock7 +/+ female mice showed increased latencies to myoclonic jerks and generalized seizures during retest, while Dock7 △ex3-4/△ex3-4 females maintained their same latencies. Notably, more severe forebrain→brainstem seizures emerged upon flurothyl retest in a significant percentage of mice across all groups. However, the proportion of mice developing this seizure type did not differ significantly between genotypes. Although DOCK7 mutations have been linked to human epileptic encephalopathies and neurodevelopmental dysfunction, we find that overall Dock7 △ex3-4/△ex3-4 male and female mice (retaining partial Dock7 protein) do not show heightened excitability or seizure susceptibility using the repeated flurothyl seizure model. Mutations in the DOCK7 gene have been linked to severe childhood epilepsy. To understand its role, researchers tested whether mice lacking a segment of Dock7 (exons 3-4) were more prone to seizures using repeated exposures to a chemical that can trigger seizures. Mice with this deletion showed no greater seizure susceptibility than wild-type mice. Differences in latencies to seizures between groups were minimal, although sex differences were observed. These findings suggest that loss of a segment of Dock7 alone may not be sufficient to increase seizure susceptibility in mice.",
-      "authors": [
-        "Russell J Ferland",
-        "Talia Lizotte",
-        "Kathleen A Becker"
-      ],
-      "doi": "10.1002/epi4.70383",
-      "arxiv_id": "",
-      "pubmed_id": "43096886"
-    },
-    {
-      "title": "Development of Assays to Differentiate and Quantify Three Cercospora Species Causing Cercospora Leaf Blight on Soybean.",
-      "source": "PubMed",
-      "date": "2026-11-26T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42612224/",
-      "abstract": "Cercospora leaf blight (CLB) is the most devastating foliar disease of soybean in the U.S. Gulf South, causing significant economic impacts throughout the growing region. The sole causal agent of CLB was thought to be Cercospora kikuchii , but we now recognize that the disease is predominantly caused by Cercospora cf. flagellaris and Cercospora cf. s igesbeckiae in North America. However, a lack of information about the spatial population dynamics of the causal agents and the disease cycle, including the most important sources of inoculum, hinders the development of new and effective management tools. Species-specific detection/quantification assays are a first step toward addressing these epidemiological knowledge gaps. By quantifying pathogen presence both spatially and temporally, we can better elucidate the disease cycle and identify targets for developing precise disease management tools. A TaqMan quantitative polymerase chain reaction (qPCR) assay was developed for C. kikuchii prior to the discovery that C. cf. flagellaris and C. cf. sigesbeckiae are the principal causal agents, but we found the assay was not species-specific, detecting both C. kikuchii and C . cf. flagellaris . Therefore, new TaqMan qPCR assays were developed for C. cf. flagellaris , C. cf. sigesbeckiae , and C. kikuchii by leveraging comparative genomics. The assays were species-specific and had a detection limit of ∼3 to 7 pg/μl DNA, which corresponded to approximately 100 conidia. PCR efficiencies were between 93 and 105% for genomic DNA and 83 to 110% for conidial samples, depending on the assay. These assays can be used for the quantification of CLB pathogens to ultimately guide effective CLB disease management.",
-      "authors": [
-        "Nelomie N Galagedara",
-        "Abdulkadir Isa Dalha",
-        "Jacob Searight",
-        "Ernesto T da Silva",
-        "Jonathan K Richards",
-        "Sara Thomas-Sharma",
-        "Vinson P Doyle"
-      ],
-      "doi": "10.1094/PDIS-03-26-0636-RE",
-      "arxiv_id": "",
-      "pubmed_id": "42612224"
-    },
-    {
-      "title": "Do single-cell foundation models need 512 dimensions for one number?",
-      "source": "bioRxiv",
-      "date": "2026-11-26T00:00:00+00:00",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768376v1",
-      "abstract": "Single-cell foundation models represent counts through high-dimensional value embeddings or ranked feature tokens. We asked how many dimensions counts need and what network computes. In a controlled Transformer, a four-dimensional value track separated from a wide gene-identity backbone retains nearly all masked-prediction net gain; a straight line replaces pretrained value curves with little transfer loss. Across evaluated cohorts, clamping detected-gene values retains most gain in annotation, surface-protein prediction and perturbation-shift consistency, consistent with the prevalence of single-molecule counts. A two-feature encoder combining tie-free rank and within-cell standardized magnitude improves controlled retraining and preserves annotation when grafted onto pretrained scGPT. Gene offsets and three linear cell-level scalars approximate masked prediction and predict responses to count thinning; depth leads in the controlled model, while cell type leads in scGPT. Matched controls show that attribution, attention, dictionary and probe readouts can reflect depth, gene frequency, hub degree or directions that transfer little output.",
-      "authors": [
-        "Zhang, L.",
-        "Yang, Y.",
-        "Li, S. Z."
-      ],
-      "doi": "10.64898/2026.11.24.768376",
-      "arxiv_id": "",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Identification of Functional NOD2-Specific Aptamers Using APT-SNAP Microarrays to Screen Zebrafish Nod-like Receptors",
-      "source": "bioRxiv",
-      "date": "2026-11-26T00:00:00+00:00",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768724v1",
-      "abstract": "NOD-like receptors (NLRs) are intracellular immune sensors that monitor for pathogen- and damage-associated molecular patterns (PAMPs, DAMPs) and initiate innate immune signaling pathways upon detection. Dysregulation of NLR signaling contributes to numerous inflammatory diseases and cancers, yet mechanistic studies of NLR proteins are limited by the availability of reliable detection reagents, particularly in emerging model organisms such as zebrafish (Danio rerio). Although zebrafish provide a powerful system for studying innate immunity, few validated antibodies exist for zebrafish NLR proteins. Here, we describe the development of aptamer-based detection reagents targeting zebrafish NLRs using the APT-SNAP platform, a high-density aptamer microarray technology that enables rapid identification of protein-binding nucleic acid ligands. Using this approach, we identified multiple DNA aptamers that bind zebrafish NLR proteins and selected candidates targeting NOD2 for further characterization. Orthogonal validation assays, which include enzyme-linked apta-sorbent assays (ELASAs), pull-downs, biolayer interferometry (BLI), and fluorescence microscopy, confirmed that the lead aptamers bind zebrafish NOD2 with high affinity and specificity, and function effectively in biochemical and cellular assays. These results demonstrate that APT-SNAP generated validated, native-state affinity reagents for a zebrafish immune protein where commercial antibodies failed, providing new molecular tools for investigating NLR biology in zebrafish. More broadly, this strategy establishes a generalizable approach for generating affinity reagents against challenging protein targets that lack reliable antibodies.",
-      "authors": [
-        "Messa, P. E.",
-        "Pearson, K. S.",
-        "Conti, B. J.",
-        "Vogt, D. T.",
-        "Nicol, N. R.",
-        "Kumar, V.",
-        "Ozers, E. S.",
-        "Warren, C. L.",
-        "Ozers, M. S."
-      ],
-      "doi": "10.64898/2026.11.24.768724",
-      "arxiv_id": "",
-      "pubmed_id": ""
-    },
-    {
-      "title": "GeneScribe - a tool for fact extraction and gene summarization using Large Language Models (LLMs)",
-      "source": "bioRxiv",
-      "date": "2026-11-26T00:00:00+00:00",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769256v1",
-      "abstract": "<SPAN style=\"font-weight: 400;\">The rapid growth of biological data presents major challenges for expert curation and integration of gene information into biological knowledgebases such as the Alliance of Genome Resources (Alliance), limiting data discovery, analysis and dissemination. The current automated approach to gene summary generation at the Alliance relies on curated data and a combination of rule-based and optimization algorithms. While effective, this method is limited by the timely availability of curated annotations, and prone to producing redundant or fragmented descriptions that may obscure the key biological roles of a gene. To address these limitations, we developed GeneScribe, a tool that leverages Large Language Models (LLMs) to automate and scale the generation of gene function summaries. GeneScribe employs a two-step workflow: (i) automated fact extraction from the scientific literature, producing gene-specific statements with related provenance without needing manual curation (ii) synthesis of concise, modular and rigorous summaries of gene function from the</SPAN> <SPAN style=\"font-weight: 400;\">extracted facts. GeneScribe can provide automated updates to genes with existing summaries and generate timely new summaries directly from the literature for genes that lack one. This will reduce latency in including emerging findings while broadening genomic coverage of the automated gene summaries at the Alliance.</SPAN>",
-      "authors": [
-        "Kishore, R.",
-        "Arnaboldi, V.",
-        "Sternberg, P. W.",
-        "Li, P."
-      ],
-      "doi": "10.64898/2026.11.25.769256",
-      "arxiv_id": "",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Bacteroides ovatus administration enhanced α-mPD-1 immunotherapy in a mouse colorectal cancer model",
-      "source": "bioRxiv",
-      "date": "2026-11-26T00:00:00+00:00",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.769059v1",
-      "abstract": "The gut microbiota modulates responses to immune checkpoint blockade, yet the metabolic remodeling associated with microbiome-based combination therapies remains poorly understood, limiting insights into the host microbiome interactions underlying therapeutic responses. Here, we investigated whether Bacteroides ovatus (BO) enhances the antitumor efficacy of programmed cell death protein 1 (PD 1) blockade in an MC38 syngeneic colorectal cancer mouse model. BO combined with anti-mouse PD 1 produced the strongest antitumor response, reducing average tumor burden by 53% compared with PBS controls. BO-specific qPCR detected higher BO-associated signals in tumors from BO-exposed groups, while exploratory flow cytometry evaluated treatment-associated immune changes. Paired 16S rRNA profiling revealed Bacteroides enrichment in BO-treated groups and treatment-associated shifts in microbial community composition. Tumor metabolomics identified alterations in glycan turnover, activated-donor metabolism, oxidized lipids, and fatty-acid trafficking associated with combination treatment. Serum metabolomics revealed treatment-associated metabolic profiles, while fecal metabolomics further characterized intestinal metabolic changes. Integrated cross-omics analysis identified notable associations linking microbial taxa with metabolites across biological compartments. Together, these findings suggest that BO enhances the antitumor activity of PD 1 blockade and is associated with microbial and metabolic remodeling, providing a foundation for investigating host microbiome interactions underlying combination immunotherapy.",
-      "authors": [
-        "Zhang, H.",
-        "Zhang, S.",
-        "Chen, H.-Y.",
-        "Gao, S.",
-        "Xu, M.",
-        "Pang, X.",
-        "Chen, L.",
-        "Jung, H.",
-        "Gold, A.",
-        "Crawford, N.",
-        "Choueiry, F.",
-        "Laib, O.",
-        "Shi, H.",
-        "Lio, C.-W. J.",
-        "Zhu, J."
-      ],
-      "doi": "10.64898/2026.11.24.769059",
-      "arxiv_id": "",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Automated neuroimaging meta-analysis through LLM-guided selection improves recovery of published spatial patterns",
-      "source": "bioRxiv",
-      "date": "2026-11-26T00:00:00+00:00",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.769029v1",
-      "abstract": "Systematic meta-analysis enables cumulative science, but expert-led, manual workflows do not scale with the growing literature. In neuroimaging, automated frameworks are widely used but typically sacrifice precision by using coarse article selection and pooling reported results, combining different tasks, populations or comparisons even when only a subset is relevant. Here we present AutoNIMA, a large language model (LLM)-guided framework that screens articles using expert-defined eligibility criteria and parses heterogeneous tables to extract brain stereotactic coordinates and select relevant analyses within each article. AutoNIMA produced maps more closely matching expert-curated references than a search-only baseline representing existing automated methods in 26 of 27 meta-analyses. Analysis-level selection accounted for most of the improvement. These findings demonstrate how LLM-guided curation can filter relevant analyses within the same paper and support scalable neuroimaging evidence synthesis.",
-      "authors": [
-        "de la Vega, A.",
-        "Kent, J. D.",
-        "Yang, A.",
-        "Nichols, T. E.",
-        "Poline, J.-B.",
-        "Bottenhorn, K. L.",
-        "Chen, Z.",
-        "Poldrack, R. A.",
-        "Laird, A. R."
-      ],
-      "doi": "10.64898/2026.11.24.769029",
-      "arxiv_id": "",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Distinct experience-dependent reorganization of rhythmic syllable tracking in 6-month-old term and preterm infants",
-      "source": "bioRxiv",
-      "date": "2026-11-26T00:00:00+00:00",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.09.23.753806v2",
-      "abstract": "Preterm birth increases the risk of later language difficulties, yet its impact on early neural mechanisms supporting language acquisition, including speech rhythm tracking, remains understudied. Using EEG, we measured neural tracking of delta- and theta-rate syllable sequences produced by the infant's mother or an unfamiliar speaker in term and preterm 6-month-old infants, modeling how oscillatory responses evolved over the course of a testing session. Term infants progressively strengthened frequency-matched delta tuning over all frontotemporal regions, whereas preterm infants did so only over the right temporal region. Over left frontal channels, this divergence was one of frequency selectivity: term infants became increasingly selective for the delta rhythm, whereas preterm infants showed no reliable selectivity. The frontal group difference emerged only with the unfamiliar speaker, where term infants' build-up of delta tuning was largely specific. Preterm birth is thus associated with a different refinement of frequency-specific tuning during exposure, rather than with a general weakness in tracking speech rhythm, identifying a candidate neural pathway with implications for early language learning.",
-      "authors": [
-        "Rambosson, I.",
-        "Benis, D.",
-        "Barcos-Munoz, F.",
-        "Kabdebon, C.",
-        "Ceravolo, L.",
-        "Grandjean, D.",
-        "Filippa, M."
-      ],
-      "doi": "10.64898/2026.09.23.753806",
-      "arxiv_id": "",
-      "pubmed_id": ""
-    },
-    {
       "title": "GinsengMind: An evidence-grounded AI research agent for integrative molecular research in Panax ginseng",
       "source": "bioRxiv",
       "date": "2026-11-27T00:00:00+00:00",
@@ -692,62 +330,240 @@
       "pubmed_id": ""
     },
     {
-      "title": "Functional analysis of NANOS protein variants identified in men with infertility employing zebrafish embryos",
-      "source": "medRxiv",
-      "date": "2026-11-26T00:00:00+00:00",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.10.20.26366003v2",
-      "abstract": "Study questionAre vertebrate NANOS proteins associated with human fertility, and can a rapid in vivo assay in zebrafish be established to evaluate the biological activity of human NANOS variants? Summary answerCombining a rapid in vivo assay we developed for Nanos protein activity and patient-derived genetic data, we identified NANOS variants that could contribute to male infertility. What is known alreadyMale infertility affects approximately 17% of the population, but linking specific gene variants to this condition remains challenging. NANOS proteins are essential regulators of germ cell development in different model organisms; however, a rapid and robust in vivo assay for evaluating their activity in the context of human male infertility is currently lacking. Study design, size, durationExome/genome data from 3,338 men included in the Male Reproductive Genomics (MERGE) cohort were examined in this study. Of these, 2038 men showed severely impaired spermatogenesis but were otherwise healthy. Ninety-Six men with intact spermatogenesis were included in the study as controls. Additionally, the study included a targeted analysis of NANOS variants in 44 patients from the IMIGC cohort. Participants/materials, setting, methodsThe exome/genome data were screened for rare, stop-gain, frameshift, splice site, as well as missense variants in NANOS1, NANOS2, and NANOS3. Human amino acid substitutions were introduced at the corresponding positions in the zebrafish proteins. Ectopic co-expression of wild-type Dnd1 and Nanos3 in zebrafish embryos induces a germ cell-like fate in somatic cells, resulting in severe developmental defects and embryonic lethality. Based on this principle, we established a rapid in vivo assay in which wild-type Dnd1 was co-expressed with wild-type or variant Nanos2 and Nanos3 proteins in live zebrafish embryos, expecting early embryonic death if a variant protein is functional. This assay was used to evaluate the activity of NANOS2 and NANOS3 variants identified in men with infertility. Main results and the role of chanceIn human exome/genome sequencing data, we identified one heterozygous missense variant in NANOS2 and two heterozygous missense variants in NANOS3. The function of the variants was examined in the zebrafish using the in vivo assay we developed. Co-expression of wild-type Dnd1 with selected Nanos2 or Nanos3 variants identified in infertile men resulted in defects in induction of the germ cell-like phenotype, demonstrating the power of the biological readout for evaluating the potential effects of patient-derived variants on NANOS protein activity. Together, our analysis enabled the evaluation of single nucleotide variants, whose impact on protein function is difficult to predict, and allowed us to distinguish variants with little or no effect on protein function from those that strongly reduce activity and may potentially contribute to infertility. Limitations, reasons for cautionThe assay requires access to zebrafish embryos and basic imaging equipment. Although the functional conservation of NANOS proteins between zebrafish and humans is supported by previous studies, species-specific differences may influence protein activity. Therefore, the zebrafish assay should be considered one component of a broader framework for evaluating NANOS variants as contributing factor for infertility. Wider implications of the findingsUsing NANOS2 and NANOS3 as examples, we demonstrate that integrating clinical genetic data with functional cell and developmental biology can help establish links between candidate disease genes and human fertility. This strategy may apply to other germline-specific genes whose ectopic expression produces measurable developmental phenotypes in zebrafish embryos. Study funding/competing interest(s)We acknowledge the support from the Spanish Ministry of Health Instituto Carlos III-FIS FONDOS FEDER (grant number PI23/00425), the German Research Foundation (DFG) grants to E.R. (RA 863/17-1, RA 863/18-1), to E.R., C.F., and F.T. (Clinical Research Unit Male Germ Cells, CRU 326, project number 329621271), to S.K., C.F., and F.T. (Collaborative Research Centre Reproduction.MS, SFB 1748, project number 549467913), the Federal Ministry of Research, Technology and Space (BMFTR) Junior Scientist Research Centre ReproTrack.MS to S.K. and F.T. (project number 01GR2303), and funding from the Medical Faculty of the University of Munster. The authors declare no competing interests Trial registration numberN/A.",
+      "title": "RBAi Scholar: Semantic and Hybrid biomedical literature Search for Researchers and AI assistants",
+      "source": "bioRxiv",
+      "date": "2026-11-27T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769466v1",
+      "abstract": "Motivation: A keyword search for mitochondrial dysfunction can miss a paper that says impaired mitochondrial function, so an empty result does not show that no such paper exists. Search by meaning addresses this mismatch, but it blurs exact strings such as gene symbols. Results: We present RBAi Scholar, which lets researchers and AI assistants search a growing corpus of biomedical abstracts by meaning (semantic search), by keyword, or by meaning among the papers that contain a required term (hybrid search). We tested it on a fixed version of 11.1 million records. For 500 questions worded unlike their target papers, semantic search placed the target in the top ten for 65.0%, against 18.6% for LitSense 2.0 and 0.8% for PubMed. OpenAlex semantic search, documented as using GTE-Large-EN embeddings, reached 27.8%. It reached 45.8% after OpenAlex rebuilt it with Qwen3-Embedding-0.6B, the model RBAi Scholar uses. Semantic search also led on the 380 held-out targets, which played no part in its design. Given one required term from the paper, hybrid search reached 93.9% on 328 held-out targets, against 42.1% for LitSense 2.0 with the same term. For 86 queries made of a paper's rarest identifier, such as a gene symbol, and two title words, keyword search reached 79.1%, against 34.9% for semantic search. When a blinded language-model judge graded the relevance of each system's top ten results, semantic search returned the most relevant results (nDCG@10 0.651 against 0.592 for OpenAlex semantic search with Qwen3-Embedding-0.6B). Hybrid search ranked the target first more than twice as often as semantic search (50.0% against 23.3%). When we re-ran the searches for target papers on two cheaper index implementations and on the live service at 24.6 million records, every comparison kept its direction.",
       "authors": [
-        "Madiwale, S.",
-        "Gupta, A.",
-        "Schmidthuis, L.",
-        "Krausz, C. G.",
-        "Bonini, V.",
-        "Kliesch, S.",
-        "Friedrich, C.",
-        "Tuettelmann, F.",
-        "Raz, E."
+        "Chaudhary, H.",
+        "Chowhan, R. K."
       ],
-      "doi": "10.64898/2026.10.20.26366003",
+      "doi": "10.64898/2026.11.26.769466",
       "arxiv_id": "",
       "pubmed_id": ""
     },
     {
-      "title": "LifeLine.ai: A SigLIP-MedGemma Multimodal Framework with KTO Alignment for Open-Vocabulary 12-Lead ECG Report Generation",
-      "source": "medRxiv",
-      "date": "2026-11-26T00:00:00+00:00",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368934v1",
-      "abstract": "Automated twelve-lead electrocardiogram (ECG) interpretation has historically relied on discriminative classifiers limited to closed-set diagnostic labels, signal reconstruction, or saliency heatmaps. While categorizing predefined arrhythmias well, these static classifiers cannot generate narrative clinical reports, incorporate patient history, or support interactive clinical question-answering (Q&A). We present LifeLine.ai, an end-toend multimodal Vision-ECG-Language framework for automated cardiac diagnosis and clinical reporting. After early attempts at waveform peak-tracking and coordinate mapping failed against complex morphological variations, we leveraged large-scale PhysioNet repositories (MIMIC-IV and PTB-XL). Because hardware limits precluded training on over 800,000 raw records, we curated a balanced subset to estimate performance, converting one-dimensional signals into 3x4 twelve-lead grids with continuous Lead II rhythm strips at the bottom. Our pipeline integrates YOLOv11s localization, a LoRAadapted Google SigLIP encoder, a trainable Multi-Layer Perceptron projector, and a 4-bit quantized MedGemma-4B model, complemented by a separate Kahneman-Tversky Optimization (KTO) pipeline built on collected user feedback and a multi-LLM consensus engine. On this compact subset, SigLIP outperformed Swin Transformer encodings (~0.21 vs. ~0.25 validation loss), achieving 71.0% open-vocabulary precision and a 75.0% contextual F1 score across a cloud deployment spanning Vercel, mobile apps, Amazon EC2, Firebase, Hugging Face, Modal GPUs, and lifelinecg-sdk. Our code is available at https://github.com/Asad939asad/ LifeLine.ai-.",
+      "title": "AUTOENCODIX: powering a hub for biological representation learning models",
+      "source": "bioRxiv",
+      "date": "2026-11-27T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769509v1",
+      "abstract": "Autoencoders are a foundational architecture for biological representation learning and empower methods for denoising, multi-modal integration, explainable embeddings, and synthetic data generation. But, new architectures are scattered across isolated repositories, which hampers benchmarking, the reuse of pretrained models, and the transfer to new data modalities. Here, we present the next generation of AUTOENCODIX, a Python package and model hub for biological representation learning. Its modular, standardized API unifies preprocessing, training, hyperparameter optimization, evaluation, generation, and explanation across a growing set of architectures, now including disentangled, masked, semi-supervised, and 2D/3D image autoencoders. To demonstrate its use at scale, we tuned, trained, and benchmarked 15 large autoencoders on a balanced corpus of 3.7 million human cells from CELLxGENE, including nine ontology-based variational autoencoders whose latent dimensions represent core cellular functions and were defined by three large language models (LLMs). The biological-informed embeddings performed on par with classical Principal Component Analysis in downstream classification while being explainable by design, and in synthetic data generation they produced more biologically plausible error profiles than conventional variational autoencoders. Finally, AUTOENCODIX offers a new and unique combination of three pillars of explainability: by-design with biologically-informed latent dimensions, post-hoc gene-to-latent attribution scoring, and LLM-based knowledge integration for verbal description and hypothesis generation. AUTOENCODIX is open-source, open for community extensions and all pretrained models are available via Hugging Face for application on other single-cell gene expression data.",
       "authors": [
-        "Irfan, A.",
-        "Jadoon, K. K.",
-        "Hanif, M."
+        "Joas, M.",
+        "Müller, K.",
+        "Diem, A.",
+        "Thale-Bombien, L.",
+        "Bäuchl, C.",
+        "Klein, A.",
+        "Ewald, J."
       ],
-      "doi": "10.64898/2026.11.25.26368934",
+      "doi": "10.64898/2026.11.26.769509",
       "arxiv_id": "",
       "pubmed_id": ""
     },
     {
-      "title": "Scalable frameworks for local evaluation of AI-enabled imaging devices using PACS-integrated large language models",
-      "source": "medRxiv",
-      "date": "2026-11-26T00:00:00+00:00",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368956v1",
-      "abstract": "Introduction: Artificial intelligence (AI)-enabled imaging device performance may vary across institutions due to differences in disease prevalence, patient demographics, and acquisition protocols. Routine local evaluation, including pre-deployment baseline testing and post-deployment monitoring, remains limited by manual data curation. A large language model (LLM)-as-a-judge approach using existing radiology reports provides a method of performing local evaluation. Methods: We established PACS-integrated LLMs in HIPAA-compliant environments. We then developed two scalable frameworks to automate key processes of local evaluation: selection of a candidate series for device inference and generation of report-derived labels. We applied these frameworks to 4,000 consecutive non-contrast head CT examinations from two hospitals to evaluate agreement between radiology reports and Purple AI Hyper Insight-ICH, a commercial intracranial hemorrhage detection device. Results: For series selection, we used a three-tiered, traffic-light approach across 31,422 available series to select a single series for device inference in 3,976 examinations. For radiology report field extraction, we refined an LLM prompt with three steps: initial binary classification, characterization of discordance between the binary classification prompt output and device output, and a comprehensive prompt (featuring 28 structured fields that were informed by the preceding stages). The positive percent agreement (PPA) depended on the definition of positive cases based on the comprehensive prompt fields: it was 87.7% (79.2 to 95.0%) using similar criteria to many published studies (acute or acute-on-chronic, non-minimal, non-equivocal hemorrhage), yet was lower when including chronic, minimal or equivocal ICH. The negative percent agreement (NPA) was 94.7% (94.0 to 95.4%). Subgroup analyses demonstrated that discrepancies involving a positive device output commonly occurred in the setting of recent intracranial surgery and intracranial hyperdense (non-hemorrhagic) lesions. Conclusion: A PACS-integrated LLM approach, together with scalable frameworks for series selection and label generation, can provide radiologists with local insights about AI-enabled device performance. These insights may help radiologists interpret device outputs in clinical practice, particularly in scenarios associated with greater device-report discordance.",
+      "title": "Capturing human expertise for AI-assisted molecular structure annotation",
+      "source": "bioRxiv",
+      "date": "2026-11-27T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769360v1",
+      "abstract": "We developed a large language model-based tool that captures expert reasoning in bile acid structure elucidation, drawing on hand written notebooks, scientific literature, and recorded voice-to-text analytical sessions. It generates human-readable reports detailing evidence for and against candidate structures, tracing each inference to its source and identifying ambiguities. When applied to data, the tool proposes bile acid conjugates lacking reference spectra.",
       "authors": [
-        "Amurthur, A.",
-        "Justice, S. A.",
-        "Chin, J. K.",
-        "Mercaldo, S. F.",
-        "Morley, R. J.",
-        "Schultz, A. S.",
-        "Silva, V.",
-        "Yun, T. J.",
-        "Choi, J. W.",
-        "Bridge, C. P.",
-        "Schultz, T.",
-        "Hillis, J. M."
+        "Goncalves Nunes, W. D.",
+        "Ting, J.",
+        "Patan, A.",
+        "Agongo, J.",
+        "Wang, C. X.",
+        "Gouda, H.",
+        "Deleray, V.",
+        "Arman, M. S.",
+        "Baijnath, S.",
+        "Mohanty, I.",
+        "Barnes, S.",
+        "Hagey, L. R.",
+        "Wang, M.",
+        "Mannochio-Russo, H.",
+        "Dorrestein, P. C."
       ],
-      "doi": "10.64898/2026.11.25.26368956",
+      "doi": "10.64898/2026.11.25.769360",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "A Genome-Scale Virtual Escherichia coli in the L++ Language",
+      "source": "bioRxiv",
+      "date": "2026-11-27T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769137v1",
+      "abstract": "A virtual organism is a computational model, mechanistic or learned from data, that predicts how a living system grows, adapts and responds to genetic edits, drugs and environments. As a first step toward such a model, we are building a virtual Escherichia coli, and here we present its first version, E. coli version 1.0, written for K-12 MG1655 in the L++ programming language. The model writes the cell as a biologist reads it, in one cell definition that compiles to 33,246 species and 41,649 reactions over 4,484 gene loci. Every gene's transcription, translation and decay are written out, for 4,196 of the 4,374 transcribed genes with the gene's own nucleotide and residue counts from the genome sequence, so the proteins that give E. coli its identity and functions, from metabolic enzymes to the machinery that replicates, divides and builds the cell, are each made from their own gene, with the promoter constants of 2,016 genes set toward measured protein abundances. The code wires 360 of 377 essential-gene candidates into processes that growth needs, among them all 293 that at least two genome-wide screens call essential; 177 of the 360 are read by gates and slowdowns written from those screens' calls, so for them the model's requirement follows the screens by construction. Twenty-eight two-component systems are written, and on development versions the two built from measured constants, for osmolarity and phosphate, reproduce the direction of their responses and the promoter order their constants were set to give. In a modified rich medium the cell divides every 1,100 to 1,400 s, at a pace set by a replication rate chosen to fit a 20-minute cycle. Of 95 metabolite pools measured in glucose minimal medium, 78 start within tenfold of measurement, 82 lie within it over t=1,000 to 3,000 s and 65 over t=10,000 to 20,000 s, and the model states where it does not yet match, among them 31 pools held at fixed values. Because the organism is code, a deletion, a retuned promoter or an added module is an edit, so one model serves both to understand the cell and to design its variants, and we hope to extend it toward a complete virtual E. coli together with scientists who bring their expertise and measurements.",
+      "authors": [
+        "Kim, D.",
+        "Lee, D. M.",
+        "Ko, K.-C.",
+        "Cho, H.-J."
+      ],
+      "doi": "10.64898/2026.11.25.769137",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "GeneArbiter improves plant genome annotations while preserving established gene models",
+      "source": "bioRxiv",
+      "date": "2026-11-27T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769510v1",
+      "abstract": "As plant genome resources expand, updating established annotations requires incorporating improved gene models without disrupting correct structures or stable identifiers. We developed GeneArbiter, an evidence guided framework that treats annotation updating as a correction preservation problem. GeneArbiter uses the current annotation as a backbone, integrates alternative models with RNA splice junction and homologous protein evidence, and applies constrained language model arbitration followed by deterministic release and identifier reconciliation. In rice MH63, GeneArbiter recovered 4,701 reference loci missed by the current annotation while losing 1,890 current exact loci, yielding a net gain of 2,811 exact matches and increasing the gene level exact hit rate from 70.77% to 77.77%. It retained 97.54% of protein coding genes in the mature TAIR12 annotation and improved protein set quality metrics across 16 plant genomes. Independent transcript and protein evidence further supported GeneArbiter selected structural revisions at reference discordant loci. These results establish GeneArbiter as a conservative and traceable framework for maintaining plant genome annotations as new predictions and biological evidence accumulate.",
+      "authors": [
+        "Zhao, H.",
+        "Wang, X.",
+        "Zong, Z.",
+        "Jia, S.",
+        "Zhong, R."
+      ],
+      "doi": "10.64898/2026.11.26.769510",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Pretrained Decision Models in Bioinformatics: Comparable to Active-Learning Screening, Baseline-Dependent in Cell-Type Annotation, Behind a Trained Mass-Spectrometry Re-scorer",
+      "source": "bioRxiv",
+      "date": "2026-11-27T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769672v1",
+      "abstract": "Much of biomedical research rests on small, repeated decisions with a fixed set of answers: whether a study belongs in a systematic review, whether two trial claims contradict each other, which type a cell is, whether a peptide-spectrum match is correct. Pretrained decision models answer such questions without training on the data at hand, but how far they can replace the methods established for each task is unknown. Here we tested two such models, Jev and d3-ultra, against an established tool or, where none exists, published benchmark results. We evaluated four tasks with known answers, ordered from text input to numeric input. On text, the models were usable without any training: in screening for 39 systematic reviews, their reading order showed no detectable difference from the active-learning screener ASReview at the ideal stopping point. In detecting contradictory drug-trial claims, they scored close to the best published model. On gene names, they helped only where a curated marker database was weak: they trailed it in pancreas and led it in heart, by a margin that depended strongly on how the database was applied. On numbers from one mass-spectrometry run they accepted 30 to 55% fewer matches at 1% estimated error than a re-scorer trained on that run. Pretrained decision models are therefore a practical first pass for text-based decisions and worth trying where curated knowledge is thin, but no substitute for a tool trained on the experiments own numbers.",
+      "authors": [
+        "Oeztuerk, M. A.",
+        "Elsaesser, S. J."
+      ],
+      "doi": "10.64898/2026.11.27.769672",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "L++: A Language for Programming Life",
+      "source": "bioRxiv",
+      "date": "2026-11-27T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769129v1",
+      "abstract": "Living systems run on a code written in DNA or RNA, but expressing that code as a model that scientists can write, run and read remains difficult. We present L++, a holistic programming language in which life can be described, simulated and, beyond that, designed; its nouns are biological, and people and AI systems can both write it. Molecules, reactions, compartments, cells, organs and populations are written directly and nest by containment, so one grammar spans a reaction and the population around it. Quantities carry units, objects take places in space, and values can be set in time. Named kinetic parameters select one family of rate laws, from mass action to cooperative enzyme kinetics, and a few operators write complexes, states and gene products in one line. Modules compose by import, and a process can be written by its inputs, outputs and rate before its mechanism is known; the aim is that one description can model an organism or design one. lppc compiles a program and lpps runs it, and a run repeats exactly with the same build, options and seed. Ten programs written with an AI assistant, from an enzyme in a tube to a lake ecosystem and a drug therapy from molecule to patient, show the language across levels of biological organization, and a genome-scale virtual Escherichia coli, reported separately, shows it holds a whole organism. Our ultimate goal is the Human Code: the human, from molecules to the whole body, written in L++ as a mechanistic model that runs.",
+      "authors": [
+        "Kim, D.",
+        "Lee, D. M.",
+        "Park, C.",
+        "Padilla, R."
+      ],
+      "doi": "10.64898/2026.11.25.769129",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "FunDLM: A Foundation DNA Language Model for Fungi",
+      "source": "bioRxiv",
+      "date": "2026-11-27T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769524v1",
+      "abstract": "Background: Fungi are important pathogens and biotechnology resources, but lack a broadly applicable fungal DNA language model. Models trained on diverse fungal genomes can support functional interpretation of genomic variants and a broad range of genomic tasks. Results: We introduce FunDLM, a family of four DNA language models pre-trained on 426 fungal reference assemblies spanning 217 genera and 14.3 Gb of sequence. Without task-specific training, FunDLM-Medium-1024bp distinguished phenotype-associated missense variants of Saccharomyces cerevisiae from synonymous controls with an area under the receiver operating characteristic curve (AUROC) of 0.875. It performed comparably to Evo 2, a generalist model with about 15 times more parameters, and better than Nucleotide Transformer v3. The model also recognized mutations that disrupt start codons or introduce premature stop codons in S. cerevisiae and the blast fungus Pyricularia oryzae. Its scores for missense variants, computed from DNA alone, correlated with those of protein language models in S. cerevisiae and two Fusarium species (Pearson correlation 0.57-0.75). After fine-tuning, FunDLM-Small-1024bp identified supernumerary chromosome sequences in four Pyricularia isolates not used for training (average precision 0.884), and FunDLM-Medium-1024bp recognized centromeres on a chromosome withheld from training (AUROC 0.908). Fine-tuned models also predicted three histone modifications in an isolate and on chromosomes not used for training (AUROC 0.910-0.996). Conclusions: FunDLM provides reusable sequence representations for assessing functional impacts of fungal variants as well as annotation of genomic and epigenomic features. The released models, data, code, and benchmarks support applications across fungal species.",
+      "authors": [
+        "Gyawali, N.",
+        "Moradi, A.",
+        "Bika, R.",
+        "Calderon, L.",
+        "Liu, H.",
+        "Huguet-Tapia, J. C.",
+        "Andorf, C.",
+        "Kim, H.",
+        "Cook, D. E.",
+        "White, F.",
+        "Caragea, D.",
+        "Liu, S."
+      ],
+      "doi": "10.64898/2026.11.26.769524",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Chromosome-level genome assembly of the hydrozoan jellyfish Cladonema pacificum",
+      "source": "bioRxiv",
+      "date": "2026-11-27T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769559v1",
+      "abstract": "The hydrozoan jellyfish Cladonema pacificum, which possesses experimentally tractable polyp and medusa stages, is an emerging cnidarian model for studies of regeneration, development, physiology, and behavior. Although experimental techniques have been established for this species, the lack of a chromosome-level reference genome has limited genome-wide and comparative analyses. Here, we present the first chromosome-level genome assembly of C. pacificum generated using HiFi long-read sequencing and Hi-C technology. The representative haploid assembly comprises 15 chromosome-scale scaffolds and 121 additional scaffolds, spanning 504.0 Mb with a scaffold N50 of 32.1 Mb. Gene annotation integrating RNA-seq, PacBio Iso-Seq, and protein homology identified 17,206 protein-coding genes, of which 95.7% received at least one functional annotation. Phylogenomic and macrosynteny analyses further confirmed the placement of C. pacificum within Hydrozoa and revealed extensive chromosome-scale conservation with other hydrozoan genomes. This genomic resource provides a valuable foundation for comparative genomics and future molecular, cellular, and evolutionary studies using C. pacificum as an emerging hydrozoan model.",
+      "authors": [
+        "Ui, J.",
+        "Yamaguchi, K.",
+        "Nakatani, H.",
+        "Kon-Nanjo, K.",
+        "Kon, T.",
+        "Ishii, Y.",
+        "Takeda, N.",
+        "Deguchi, R.",
+        "Shigenobu, S.",
+        "Nakajima, Y."
+      ],
+      "doi": "10.64898/2026.11.26.769559",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Deep Learning-Guided Design of Candidate Synthetic Cis-Regulatory Elements for a TCF7+ Progenitor-Exhausted-like CD8+ T-Cell State",
+      "source": "bioRxiv",
+      "date": "2026-11-27T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768730v1",
+      "abstract": "Progenitor-exhausted CD8+ T cells (Tex-prog) are essential for sustaining T-cell-mediated immunity during chronic infection and cancer and therefore offer a promising immunotherapy target. Synthetic cis-regulatory elements (CREs) could enable selective transgene expression in Tex-prog cells, but whether they can distinguish this population from closely related CD8+ T-cell exhaustion states remains unclear. Here, we integrated publicly available paired single-cell ATAC-seq and single-cell RNA-seq datasets from mouse infection and tumor models and identified an ATAC-defined Tex-prog-like population (C1). We used the CREsted framework to fine-tune a pretrained Borzoi model to predict chromatin accessibility across C1 and ten comparator populations. We then used CREsted to design candidate synthetic CREs with predicted preferential accessibility in C1. The fine-tuned model achieved an average precision of 0.242 for identifying C1-selective regions on chromosomes held out from fine-tuning, approximately tenfold higher than the random-ranking baseline. Sequence optimization generated 196 1,000-bp designs with at least twofold higher predicted accessibility in C1 relative to the strongest competing population across eight DNA backgrounds. Motif enrichment and sequence-attribution analyses identified sequence patterns associated with AP-1, NFAT, POU, EGR, and TCF/LEF transcription factor families. Together, these findings identify candidate synthetic CREs with predicted preferential accessibility in a Tex-prog-like CD8+ T-cell population and provide a foundation for future experimental evaluation of their functional enhancer activity and cell-state specificity.",
+      "authors": [
+        "Buhn, N.",
+        "Lee, M.",
+        "Kim, D.",
+        "Gill, S."
+      ],
+      "doi": "10.64898/2026.11.23.768730",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "MoHuTS: Developability-Aware Antibody Humanization Using Multi-Objective Tree Search",
+      "source": "bioRxiv",
+      "date": "2026-11-27T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768826v1",
+      "abstract": "Antibody humanization aims to reduce the immunogenicity risk associated with non-human antibodies while preserving antigen binding and other properties important for therapeutic development. Identifying suitable framework substitutions often requires repeated rounds of variant construction and experimental testing, making humanization costly. Recently, machine-learning methods, including language models trained on antibody sequences, have been proposed to identify human-like framework substitutions. Although prior humanization methods have considered antigen binding and biophysical properties, it remains challenging to balance humanness across both chains with developability-related properties such as thermal stability and aggregation propensity while retaining favorable parental properties. Here, we present Multi-objective Humanization Tree Search (MoHuTS), which combines an antibody language model with reward-guided tree search to explore combinations of framework substitutions efficiently. Starting from the parental heavy- and light-chain sequences, the language model proposes successive framework substitutions. A combined score for humanness, melting temperature, a structural proxy for binding retention, and aggregation propensity guides the search. Across five computational case studies, MoHuTS generated candidates that showed favorable humanness scores and developability-related properties with relatively few framework substitutions from the parental sequences. These results suggest that MoHuTS can help prioritize humanization candidates for experimental evaluation.",
+      "authors": [
+        "Yoshimura, K.",
+        "Fujii, S.",
+        "Ishida, S.",
+        "Terayama, K."
+      ],
+      "doi": "10.64898/2026.11.24.768826",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Distill-Mol: Learning unified molecular representations via cross-modal fusion and hierarchical geometric distillation",
+      "source": "bioRxiv",
+      "date": "2026-11-28T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.17.767226v1",
+      "abstract": "Molecular representation learning aims to link molecular structures to downstream tasks in drug discovery and materials design. Molecules contain multi-level information, including semantic, topological, and geometric features. However, existing methods often rely on single-modality representations or shallow fusion strategies, limiting their ability to capture complex structure-property relationships. To address this issue, this paper proposes Distill-Mol, a multimodal molecular representation learning framework that formulates molecular representation learning as a language-structure-physics (LSP) collaborative modeling problem. Distill-Mol aligns SMILES semantics, molecular topology, and three-dimensional geometric information in a shared representation space and transfers geometric knowledge from a teacher trained with conformation angle noise to a student trained with coordinate Gaussian noise, enhancing geometric consistency and structural interpretability. In the fusion stage, cross-modal interaction and adaptive gating integrate complementary semantic, topological, and geometric information into task-adaptive molecular representations. Experimental results on MoleculeNet and QM9 demonstrate that Distill-Mol achieves competitive performance across diverse molecular prediction tasks. Additional experiments on DTA and DTI benchmarks further evaluate its applicability to biomedical interaction prediction. Ablation studies, perturbation validation, and interpretability analyses show that Distill-Mol learns task-relevant multimodal representations, improving predictive performance, robustness, and structural interpretability.",
+      "authors": [
+        "Liu, Z.",
+        "Wu, Z.",
+        "Chen, Z.",
+        "Gao, X.",
+        "Yu, B."
+      ],
+      "doi": "10.64898/2026.11.17.767226",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "GlycaNER: An Automated Glycan Structure Term Detection and Normalization Tool in Biomedical Literature",
+      "source": "bioRxiv",
+      "date": "2026-11-27T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.13.766437v1",
+      "abstract": "Glycans are complex carbohydrates covalently attached to biomolecules and play essential roles in protein folding, stability, intracellular trafficking, and molecular recognition. Glycan-related biological processes are vital to normal physiology, and their disruptions can contribute to various diseases. In the literature, glycans are described by their structures or recurring substructures, known as glycan structure terms (GSTs). We developed GlycaNER, a transformer-based entity recognition tool that detects GSTs and related glyco-terms in text, maps them to existing dictionary entries and suggests unmatched terms for expert curation. GlycaNER is developed with three objectives. First, it supports expansion of the Glycan Structure Dictionary (GSD), an existing but incomplete collection of experimentally verified GSTs with definitions, synonyms, and literature evidence, by identifying new entries and synonyms. Second, since textual mentions of glycan attachment described by GSTs often indicate glycosylation events, detecting these terms can aid extraction of glycosylation information from the literature. Third, because the literature links GSTs to biological functions and disease pathogenesis, GlycaNER can support tools to identify glycans impact on biological processes and disease. When evaluated on annotated abstracts, GlycaNER showed strong performance achieving an F1-score of 92.05%. To investigate scalability, we applied it to 10,000 PubMed abstracts, identifying over 50,000 glyco-term mentions, including approximately 14,000 unique terms. About half of all mentions were mapped to GSD entries, while over 8,000 unique mentions partially matched GSD entries. These findings highlight GlycaNERs potential to reduce manual curation effort, expand the GSD, and enhance glycan resources for downstream biomedical research.",
+      "authors": [
+        "Bhowmik, S.",
+        "Ranzinger, R.",
+        "Au Yeung, C. C. H.",
+        "Vora, J.",
+        "Bhuiyan, U.",
+        "Tiemeyer, M.",
+        "Mazumder, R.",
+        "Vijay-Shanker, K."
+      ],
+      "doi": "10.64898/2026.11.13.766437",
       "arxiv_id": "",
       "pubmed_id": ""
     },
@@ -846,25 +662,39 @@
       "doi": "10.64898/2026.11.10.26367711",
       "arxiv_id": "",
       "pubmed_id": ""
+    },
+    {
+      "title": "Defining diseases from the bottom up with agnostic latent phenotype identification",
+      "source": "medRxiv",
+      "date": "2026-11-29T00:00:00+00:00",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369028v1",
+      "abstract": "Background: Rare diseases are conveniently defined by the causative gene, but whether the corresponding patients form a distinct phenotypic group, or possibly several, is rarely tested. Methods: ALPHI (Agnostic Latent PHenotype Identification) groups patients described by Human Phenotype Ontology terms without reference to diagnostic labels. Distances between patients are embedded with uniform manifold approximation and projection, clustered with a density-based algorithm and checked against a latent class model. ALPHI was evaluated on five sets of simulated cohorts, applied to 137 published patients with MYO5B-related disease, and compared with five large language models given the same tasks. Results: In simulated cohorts, ALPHI recognized different combinations of explicit and latent phenotypes (distinct syndromes, distinct diseases, and latent subgroups within or across diseases) with high sensitivity and specificity, and divided only 1 of 1,810 cohorts without structure. In the MYO5B cohort, ALPHI identified the three previously suggested phenotypes (microvillus inclusion disease (MVID), progressive familial intrahepatic cholestasis (PFIC) and combined MVID+PFIC), based only on literature-reported symptoms; genotype and survival, which were not used for clustering, differed between them. The five language models failed on at least one and in general most simulated cohorts, and even the best-performing model failed to isolate the MVID+PFIC phenotype. ALPHI is also faster (16 to 17 s vs ~1 to 7 min per cohort) and runs locally, without patient data being sent to an external service. Conclusions: ALPHI provides a reproducible, bottom-up test of whether a proposed disease or subtype exists as a distinct phenotype, and can reveal phenotypes that have not yet been delineated.",
+      "authors": [
+        "Guerry, P.",
+        "FABRE, A."
+      ],
+      "doi": "10.64898/2026.11.26.26369028",
+      "arxiv_id": "",
+      "pubmed_id": ""
     }
   ],
   "source_statuses": [
     {
       "source": "PubMed",
       "success": true,
-      "count": 27,
+      "count": 14,
       "error": ""
     },
     {
       "source": "bioRxiv",
       "success": true,
-      "count": 9,
+      "count": 16,
       "error": ""
     },
     {
       "source": "medRxiv",
       "success": true,
-      "count": 7,
+      "count": 5,
       "error": ""
     }
   ]
