@@ -1,8 +1,100 @@
 {
-  "fetched_at": "2026-12-02T22:38:46.361473+00:00",
+  "fetched_at": "2026-12-04T01:57:05.612822+00:00",
   "query": "(ti:\"pathogen foundation model\" OR abs:\"pathogen foundation model\" OR (all:pathogen AND all:foundation AND all:model)) OR (ti:\"biological foundation model pathogen\" OR abs:\"biological foundation model pathogen\" OR (all:biological AND all:foundation AND all:model)) OR (ti:\"llm for pathogen genomics\" OR abs:\"llm for pathogen genomics\" OR (all:pathogen AND all:genomics)) OR (ti:\"llm for pathogen detection\" OR abs:\"llm for pathogen detection\" OR (all:pathogen AND all:detection)) || (ti:\"agent for clinical microbiology\" OR abs:\"agent for clinical microbiology\" OR (all:agent AND all:clinical AND all:microbiology)) OR (ti:\"multimodal pathogen model\" OR abs:\"multimodal pathogen model\" OR (all:multimodal AND all:pathogen AND all:model)) OR (ti:\"biomedical ai agent\" OR abs:\"biomedical ai agent\" OR (all:biomedical AND all:agent)) OR (ti:\"scientific discovery agent biology\" OR abs:\"scientific discovery agent biology\" OR (all:scientific AND all:discovery AND all:agent)) || (ti:\"llm bioinformatics\" OR abs:\"llm bioinformatics\") OR (ti:\"llm genomics\" OR abs:\"llm genomics\") OR (ti:\"llm proteomics\" OR abs:\"llm proteomics\") OR (ti:\"llm clinical genomics\" OR abs:\"llm clinical genomics\" OR (all:clinical AND all:genomics)) || (ti:\"gene language model\" OR abs:\"gene language model\" OR (all:gene AND all:language AND all:model)) OR (ti:\"protein foundation model\" OR abs:\"protein foundation model\" OR (all:protein AND all:foundation AND all:model)) OR (ti:\"protein language model biomedical\" OR abs:\"protein language model biomedical\" OR (all:protein AND all:language AND all:model)) OR (ti:\"clinical agent infectious disease\" OR abs:\"clinical agent infectious disease\" OR (all:clinical AND all:agent AND all:infectious)) || (ti:\"medical agent microbiology\" OR abs:\"medical agent microbiology\" OR (all:medical AND all:agent AND all:microbiology)) OR (ti:\"language model infectious disease\" OR abs:\"language model infectious disease\" OR (all:language AND all:model AND all:infectious)) OR (ti:\"ai copilot bioinformatics\" OR abs:\"ai copilot bioinformatics\" OR (all:copilot AND all:bioinformatics)) OR (ti:\"multi-agent biomedical research\" OR abs:\"multi-agent biomedical research\" OR (all:multi AND all:agent AND all:biomedical)) || (ti:\"retrieval augmented generation biomedical\" OR abs:\"retrieval augmented generation biomedical\" OR (all:retrieval AND all:augmented AND all:generation)) OR (ti:\"rag clinical microbiology\" OR abs:\"rag clinical microbiology\" OR (all:clinical AND all:microbiology)) OR (ti:\"genomics agent workflow\" OR abs:\"genomics agent workflow\" OR (all:genomics AND all:agent AND all:workflow)) OR (ti:\"fair pathogen dataset\" OR abs:\"fair pathogen dataset\" OR (all:fair AND all:pathogen AND all:dataset))",
-  "count": 51,
+  "count": 56,
   "papers": [
+    {
+      "title": "Leveraging Ecological Context in Biological Foundation Models at Scale",
+      "source": "arXiv",
+      "date": "2026-12-02T10:27:01+00:00",
+      "updated": "2026-12-02T10:27:01+00:00",
+      "url": "http://arxiv.org/abs/2612.03568v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.03568v1",
+      "abstract": "Expert species identification is informed not only by an organism's appearance but also by its geographical location and the time at which it is observed. Yet biological foundation models are trained predominantly from images and text, without exploiting readily available ecological context. We introduce a framework that incorporates geographic location and time of day and year directly into the semantic space of biological vision--language models. Using a novel dataset of more than 50 million multimodal observations, we train an ecological context encoder aligned to the BioCLIP~2 embedding space and an adaptive fusion mechanism combining ecological and visual evidence learned per-observation. Unlike conventional geographic-prior approaches that rely on fixed species-specific classification heads, our method preserves the flexible text-based retrieval interface of CLIP-based models, representing candidate taxa through their text embeddings. Across held-out species-recognition benchmarks, including novel biodiversity-weighted evaluation sets designed to better reflect biodiversity-rich regions underrepresented by observation effort, ecological context consistently improves recognition performance when combined with visual representations. Improvements are particularly pronounced on biodiversity-weighted benchmarks and at lower and southern latitudes. Our results demonstrate that large-scale ecological metadata provides a complementary modality for biological foundation models and offers a scalable route toward geographically robust biodiversity recognition.",
+      "authors": [
+        "Ross J. Gardiner",
+        "Benno I. Simmons",
+        "Sareh Rowlands"
+      ],
+      "doi": "",
+      "arxiv_id": "2612.03568v1",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Emergent Biological Capabilities in a Foundation Model for Molecular Interactions",
+      "source": "arXiv",
+      "date": "2026-11-10T18:53:01+00:00",
+      "updated": "2026-12-02T06:35:34+00:00",
+      "url": "http://arxiv.org/abs/2611.14504v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.14504v2",
+      "abstract": "Foundation models trained on large unlabeled corpora develop emergent capabilities, tasks that go beyond the training objective. We extend this paradigm to multimodal biology with Bonbon, a foundation model for molecular interactions trained on approximately 3.2 trillion tokens of paired protein-ligand sequences. From a single representation space, Bonbon exhibits three zero-shot emergent capabilities at hierarchical levels of resolution: functional (mechanism of action), residue (binding site localization, including orthosteric/allosteric discrimination), and bond (covalent versus non-covalent engagement). All three capabilities generalize to out-of-distribution complexes. Bonbon was trained on protein-ligand sequences alone, without any task-specific supervision and without structural coordinates. We conducted controlled scaling experiments across six model scales from 42M to 1.6B parameters; every capability evaluated shows a sharp jump at the largest scale on continuous metrics, even as pretraining loss decreases smoothly. This demonstrates that loss-based scaling laws alone are insufficient to predict when zero-shot emergent capabilities become available. The capabilities reported here emerge after training at a 1:2,000 parameter-to-token ratio to accommodate the sparsity of paired biological interaction data. The same frozen representations achieve state-of-the-art binding and affinity prediction at five orders of magnitude greater speed than co-folding methods. In prospective wet-lab validation across nine disease targets spanning seven protein families, Bonbon achieves a 61.5% dose-response hit rate on de novo compounds, yielding structurally novel molecules not previously reported to inhibit these proteins, including for out-of-distribution targets.",
+      "authors": [
+        "Adi Mashiach"
+      ],
+      "doi": "",
+      "arxiv_id": "2611.14504v2",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Towards Trustworthy Biological Alignment in TabPFN-Probed Pathology Foundation Models",
+      "source": "arXiv",
+      "date": "2026-08-25T05:09:29+00:00",
+      "updated": "2026-12-01T23:52:55+00:00",
+      "url": "http://arxiv.org/abs/2609.29523v2",
+      "pdf_url": "https://arxiv.org/pdf/2609.29523v2",
+      "abstract": "Histology and transcriptomics provide complementary views of tissue biology, capturing spatial morphology and molecular activity, respectively. Pathology foundation models (PFMs) learn rich morphological representations from H&E images, yet strong downstream performance alone does not establish whether these representations encode biologically meaningful and robust molecular information. We present a **training-free framework for auditing biological alignment in frozen PFMs** using spatially paired histology and transcriptomics from HEST-1k, evaluated on **240 samples spanning three organs**. Multiple frozen PFMs are used to extract H&E representations, while gene expression is aggregated into biologically interpretable pathway-level programs. We use TabPFN as a pretrained probe to quantify the extent to which these molecular programs can be decoded from frozen image representations without task-specific gradient updates. Beyond predictive performance, our audit examines whether pathway decodability generalizes across tissue sections, patient groups, and tissue types; whether representations exhibit section-level or other shortcut dependencies; and whether predictions remain stable under small image perturbations and context resampling. This multi-tissue evaluation distinguishes molecular programs that are consistently encoded from those that are tissue-specific, unstable, or shortcut-sensitive. Our framework therefore provides a systematic approach for assessing not only **what biological information pathology foundation models encode, but also how reliably that information persists under clinically relevant sources of variation**.",
+      "authors": [
+        "Ushashi Bhattacharjee",
+        "Alloy Das",
+        "Saria Hannan",
+        "Tirtho Roy",
+        "Koushik Howlader",
+        "Soumik Sarkar"
+      ],
+      "doi": "",
+      "arxiv_id": "2609.29523v2",
+      "pubmed_id": ""
+    },
+    {
+      "title": "The Syncytial Mesh Model: Identifying Independent Astroglial Transport Geometry in Neuronal-Ionic Dynamics",
+      "source": "arXiv",
+      "date": "2024-11-29T10:52:48+00:00",
+      "updated": "2026-12-01T23:34:12+00:00",
+      "url": "http://arxiv.org/abs/2412.12106v4",
+      "pdf_url": "https://arxiv.org/pdf/2412.12106v4",
+      "abstract": "Astroglial networks regulate neuronal excitability, but whether their transport geometry can be distinguished from extracellular transport remains an open inverse problem. The first foundational study of the Syncytial Mesh Model (SMM-I) formulates this question in terms of independent spatial operators. In calibrated passive dynamics, complete extracellular potassium transfers uniquely determine the weighted glial operator, despite severe practical ill-conditioning. Chemical transport and quasi-static electrical buffering exhibit intermediate topology-sensitive mobility regimes. Conservative electrodiffusive simulations identify axial electrical migration as a determinant of the sensitivity window; an independently motivated conductivity estimate predicts a conditional short-pulse maximum near 30 micrometres, corroborated by the full model. In a separate neutral KCl challenge, twelve-weight shared-support rivals fitted at four sites retain potassium and neuronal-voltage RMS discrepancies of 0.044-0.059 mM and 0.032-0.035 mV at three withheld sites under native mobility, and 0.112-0.121 mM and 0.079-0.098 mV at reduced mobility. Heterogeneous shared-support controls are recovered nearly exactly. Residuals persist in all-site fits; all four independent-target fits meet a strict numerical stationarity criterion and have positive-definite estimated objective Hessians, independently audited against forward simulations. Redistributing fixed total glial edge weight reveals topology sensitivity even with weak additional edges. Aggregate CA1 screening underestimates experimental uncoupling effects. Together these results establish conditional mathematical identifiability and a computational discrimination protocol for a falsifiable hypothesis of independent astroglial transport, not its biological confirmation.",
+      "authors": [
+        "Andreu Ballús Santacana"
+      ],
+      "doi": "",
+      "arxiv_id": "2412.12106v4",
+      "pubmed_id": ""
+    },
+    {
+      "title": "DUET: A Dual Horizon Pipeline for Uncertainty-Aware Tumor Segmentation",
+      "source": "arXiv",
+      "date": "2026-12-01T22:22:52+00:00",
+      "updated": "2026-12-01T22:22:52+00:00",
+      "url": "http://arxiv.org/abs/2612.02849v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02849v1",
+      "abstract": "Reliable tumor segmentation in digital pathology demands not only high pixel-wise accuracy on target tissue, but also rigorous detection of out-of-distribution (OOD) failure modes. We present DUET, a framework that flags two distinct failure modes of a deployed segmentation model from its own encoder embeddings. We evaluate DUET on annotated whole-slide images of oral squamous cell carcinoma and assess its generalization across multiple unseen cohorts using three encoders: an ImageNet-pretrained ResNet34, a general-purpose foundation model DINOv2 ViT-L, and the pathology foundation model UNI2-h. Even with foundation-model encoders, segmentation performance degrades under unmodeled biological shifts and on rare morphologies underrepresented in the training data. To address this, we distinguish OOD inputs, that range from stain and scanner shifts to different tumor morphologies and different organs, from in-distribution errors on rare morphologies of the same cancer type, and propose a complementary two-branch detector. First, we characterize the training distribution in the segmentation encoder's embedding space with a Gaussian Mixture Model and score each patch by its negative log-likelihood under it, outperforming an MC-dropout uncertainty baseline across encoders. Second, since rare morphological variants lie within the training distribution yet induce localized segmentation failure, we learn to predict per-patch false-positive and false-negative fractions directly from the same embeddings. Across the three encoders, we observe that the gain from domain-specific pretraining (UNI2-h) is far more pronounced in OOD detection than in segmentation accuracy. Together, our segmentation model and the two detectors form a pipeline that segments tumor, while also indicating when its output should not be trusted. Our work thus serves as a step toward uncertainty-aware computational pathology.",
+      "authors": [
+        "Harshit Kalra",
+        "Parvathy S. Nath",
+        "Saurabh R. Nagar",
+        "Washim Saahil",
+        "Sandip P. Trivedi",
+        "Shravan Hanasoge",
+        "Nilmani Mathur",
+        "Rajdeep Sensarma",
+        "Swapnil Rane",
+        "Piyush Srivastava",
+        "Tripti Bameta"
+      ],
+      "doi": "",
+      "arxiv_id": "2612.02849v1",
+      "pubmed_id": ""
+    },
     {
       "title": "What and Where: Side-Decoupled Language-Image Pre-Training",
       "source": "arXiv",
@@ -23,37 +115,96 @@
       "pubmed_id": ""
     },
     {
-      "title": "RIBOSPAN: A Long-Context RNA Foundation Model for Versatile RNA Modeling",
+      "title": "RACE: Rule-evolving Agentic Context Engineering",
       "source": "arXiv",
-      "date": "2026-08-24T06:30:00+00:00",
-      "updated": "2026-11-30T18:00:02+00:00",
-      "url": "http://arxiv.org/abs/2608.22849v4",
-      "pdf_url": "https://arxiv.org/pdf/2608.22849v4",
-      "abstract": "Full-length RNAs, particularly messenger RNAs, often exceed the context lengths used to pretrain existing RNA foundation models, limiting complete-transcript modeling at single-nucleotide resolution. We present RIBOSPAN, a 1.61-billion-parameter bidirectional RNA foundation model natively pretrained with context lengths up to 10,240 nt, combining dense bidirectional self-attention with single-nucleotide tokenization. On a controlled long-context benchmark, native long-context pretraining maintains well-organized, context-specific representations across full transcripts, an advantage that inference-time extension of short-context models does not recover. RIBOSPAN learns state-of-the-art frozen RNA representations, and is the strongest encoder-only RNA foundation model in full-transcript property prediction and zero-shot mutation-fitness modeling. Without structural supervision during pretraining, its frozen backbone outperforms a fully fine-tuned structure-guided model on secondary structure prediction. Building on the same backbone, we develop a conditional discrete-diffusion framework for full-length mRNA generation and redesign. Together, RIBOSPAN establishes a powerful long-context foundation for transferable RNA representation learning, biological prediction, and full-transcript mRNA design.",
+      "date": "2026-12-02T08:10:07+00:00",
+      "updated": "2026-12-02T08:10:07+00:00",
+      "url": "http://arxiv.org/abs/2612.03366v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.03366v1",
+      "abstract": "Large language model agents can solve increasingly complex tool-using tasks, yet adapting them to specialized domains remains difficult when model weights are fixed and task-specific supervision is limited. Recent context optimization methods improve agents by updating external prompts or playbooks based on past executions. However, existing methods often either rewrite monolithic playbooks, which risks eroding domain knowledge, or accumulate new guidance in an append-only manner, which inflates context length and dilutes relevant guidance. We introduce \\textsc{RACE} (Rule-evolving Agentic Context Engineering), a framework that reconceptualizes playbook maintenance as rule-level evolutionary optimization: each rule is treated as an individual with empirically estimated utility, and the playbook evolves through principled variation, evaluation, and selection. Concretely, tree-structured rollouts expose contrastive behavioral evidence across execution branches for extracting reusable rule-level insights, an Upper Confidence Bound (UCB)-guided leave-out valuation estimates each rule's empirical utility, and a gated protocol ensures that only beneficial edits survive. We evaluate \\textsc{RACE} on three specialized tasks: our newly introduced \\textsc{GDVBench}, a benchmark grounded in Gene-Disease Validity curation that requires agents to extract experimental evidence from scientific papers following expert-defined criteria; biomedical search-based question answering, where agents retrieve evidence from biomedical sources to answer domain-specific questions; and retrosynthesis planning, where agents use an available product library and a single-step retrosynthesis model to construct feasible synthesis routes. Across these tasks, \\textsc{RACE} improves task performance while maintaining compact guidance, yielding a favorable trade-off between performance and context length.",
       "authors": [
-        "Ziyuan Wang",
-        "Bohao Tang",
-        "Fei Zhang",
-        "Shuo Han",
-        "Pengfei Liu"
+        "Zihao Chen",
+        "Xiangyue Zhao",
+        "Peilin Zhao"
       ],
       "doi": "",
-      "arxiv_id": "2608.22849v4",
+      "arxiv_id": "2612.03366v1",
       "pubmed_id": ""
     },
     {
-      "title": "Probabilistic Output-Space Multimodal Alignment for Biological Foundation Models",
+      "title": "MDGYM: Benchmarking AI Agents on Molecular Simulations",
       "source": "arXiv",
-      "date": "2026-11-30T06:50:04+00:00",
-      "updated": "2026-11-30T06:50:04+00:00",
-      "url": "http://arxiv.org/abs/2611.40569v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.40569v1",
-      "abstract": "Masked language modeling (MLM) has transformed biological sequence modeling by learning conditional token distributions. However, continuous biological measurements are often modeled through pointwise regression or numerical tokenization, limiting structured probabilistic inference. We introduce Probabilistic Output-Space Multimodal Alignment (POMA), a framework that unifies categorical MLM and mean squared error as special cases of a generalized masked likelihood objective over native observation spaces. By retaining predictive distributions, POMA connects heterogeneous pretrained foundation models through unit-invariant, reference-centered likelihood ratios. The statistical structure of these distributions naturally enables correlation-aware scoring, analytical conditioning, and Bayesian evidence propagation across biological candidates, supporting concurrent prediction, experimental acquisition, and property-conditioned generation. Extensive evaluations across molecules, spectroscopy, protein engineering, antibody design, single-cell multi-omics, and regulatory genomics demonstrate the versatility of this framework. POMA thus establishes native predictive distributions as a reusable interface for multimodal probabilistic reasoning and uncertainty-aware biological discovery.",
+      "date": "2026-05-09T13:21:51+00:00",
+      "updated": "2026-12-02T06:49:28+00:00",
+      "url": "http://arxiv.org/abs/2605.08941v2",
+      "pdf_url": "https://arxiv.org/pdf/2605.08941v2",
+      "abstract": "The promise of AI-driven scientific discovery hinges on whether AI agents can autonomously design and execute the computational workflows that underpin modern science. Molecular dynamics (MD) simulation presents a natural test bed to stress-test this claim; it requires translating physical intuition into syntactically and semantically correct input scripts, reasoning about initial and boundary conditions, diagnosing numerically unstable trajectories, and interpreting outputs against known physical behavior and laws. We introduce MDGYM, a benchmark of 169 expert-curated MD simulations spanning LAMMPS and GROMACS, two widely used MD packages, across three increasing difficulty levels. We evaluate three agentic frameworks -- Claude Code, Codex, and OpenHands -- with four LLMs, and find that all perform poorly: even the strongest agent solves only 21\\% of easy-level tasks, with less than 10\\% at higher difficulties. Trajectory analysis reveals a characteristic pattern of failure -- agents successfully invoke simulation machinery but produce physically unstable configurations, fabricate numerical outputs without executing the underlying computation, or abandon tasks prematurely rather than iterating through simulation-specific errors. These failure modes are qualitatively distinct from those observed in general software engineering benchmarks, indicating that fluent code generation does not transfer to grounded physical reasoning.",
       "authors": [
-        "Aurelien Pelissier"
+        "Vinay Kumar",
+        "Satyendra Rajput",
+        "Mausam",
+        "N. M. Anoop Krishnan"
       ],
       "doi": "",
-      "arxiv_id": "2611.40569v1",
+      "arxiv_id": "2605.08941v2",
+      "pubmed_id": ""
+    },
+    {
+      "title": "AgentDiscover: Autonomous Discovery with Minimal Search Scaffolding",
+      "source": "arXiv",
+      "date": "2026-10-04T15:55:47+00:00",
+      "updated": "2026-12-02T04:12:46+00:00",
+      "url": "http://arxiv.org/abs/2610.05334v2",
+      "pdf_url": "https://arxiv.org/pdf/2610.05334v2",
+      "abstract": "Frameworks that use large language models for scientific discovery typically rely on a fixed, human-designed algorithm that decides what the model sees at each step, leaving the model only the role of proposer. The model knows nothing of the search beyond what it is shown. As models grow more capable, a question arises: does a search strategy chosen by a human before the run scale better than promoting the model from proposer to planner and letting it own the search? The Bitter Lesson suggests that choosing the strategy in advance is the kind of hand-designed structure that general methods eventually outscale. We introduce AgentDiscover, in which a coding agent plans the search using its context as working memory, runs experiments, and records every attempt in a database of ideas, candidates, and their relations. This database serves as the agent's long-term memory and is structured so that the selection rules of classical algorithms such as MAP-Elites and Monte Carlo tree search each reduce to a single query, which the agent is free to use, combine, or replace. A server maintains the database and steers the agent after every submission, keeping it on course over long runs. In our experiments, AgentDiscover is more cost-efficient than existing frameworks, reaching better scores at lower cost. On tasks in kernel engineering, biology, algorithm design, and mathematics, AgentDiscover outperforms prior discovery frameworks. Its programs would have placed first among human competitors in seven past AtCoder heuristic contests, and on eleven mathematical and systems optimization tasks it matches or exceeds every baseline that uses the same model. Our code is available at https://github.com/mhdfb/AgentDiscover.",
+      "authors": [
+        "Mahdi Farahbakhsh",
+        "Ilan Sela",
+        "Fatemeh Doudi",
+        "Vishnu Teja Kunde",
+        "Krishna Narayanan",
+        "Jean-Francois Chamberland",
+        "Dileep Kalathil"
+      ],
+      "doi": "",
+      "arxiv_id": "2610.05334v2",
+      "pubmed_id": ""
+    },
+    {
+      "title": "AMSAgent: An End-to-End Framework for Blood-Culture Review and Antimicrobial Stewardship",
+      "source": "arXiv",
+      "date": "2026-12-02T02:45:54+00:00",
+      "updated": "2026-12-02T02:45:54+00:00",
+      "url": "http://arxiv.org/abs/2612.03028v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.03028v1",
+      "abstract": "Review of positive blood cultures for treatment advice and antimicrobial stewardship (AMS) requires clinicians to combine microbiology findings with longitudinal patient records and clinical guidance. Existing clinical LLM applications often address individual questions rather than the complete review workflow. We present AMSAgent, an end-to-end framework that adapts heterogeneous clinical data and supports blood-culture review through either task-level LLM Reasoning or tool-using Agentic Reasoning. Both modes follow a shared 24-task specification and produce a structured Clinical Review Report. A clinician-facing interface allows reviewers to inspect patient evidence and Clinical Knowledge citations, record task-level clinical assessments, and examine execution diagnostics. We evaluate AMSAgent on 100 retrospective cases: 50 from MIMIC-IV and 50 from Alfred data. Both modes achieved high patient-evidence factuality and task completeness. In a preliminary clinician assessment of the Alfred cases, Agentic Reasoning achieved higher agreement than LLM Reasoning on antimicrobial coverage (88% vs. 70%) and the need for treatment changes (94% vs. 86%).",
+      "authors": [
+        "Minghan Wang",
+        "Ye Bai",
+        "Kirsty Sim",
+        "Philip Rawson-Harris",
+        "Yasmeen George",
+        "Iain Abbott"
+      ],
+      "doi": "",
+      "arxiv_id": "2612.03028v1",
+      "pubmed_id": ""
+    },
+    {
+      "title": "EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents",
+      "source": "arXiv",
+      "date": "2026-12-01T21:05:59+00:00",
+      "updated": "2026-12-01T21:05:59+00:00",
+      "url": "http://arxiv.org/abs/2612.02770v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02770v1",
+      "abstract": "Agentic discovery systems choose experiments and revise hypotheses, making it difficult to tell whether a claim was tested on evidence that influenced its formulation. While e-processes allow sequential testing, optional stopping, replication, and online claims, their guarantees require each test and error level to be fixed before its outcome is revealed, an order not enforced in agent workflows. We introduce EvidenceTree, an auditable confirmation harness based on e-values that supplies this control through typed Model Context Protocol (MCP) tools: the LLM may explore freely, but credentials and held-out outcomes stay behind a host-side provider interface until a claim is registered. Its compiler, a deterministic schema-checked routine, lowers typed claim, provider, and host-policy records into versioned intermediate representations and rejects incompatible plans. The ledger service then binds the plan to a resource and error level, retains every result, and replays its history exactly. In an all-null adaptive-search audit, retaining every result keeps false support below the declared level as retries grow, whereas an ablation that resets the e-value after inconclusive evidence does not. In a live hyperparameter search where every observation is a fresh training run, claims confirmed through EvidenceTree produced no false support in 150 matched episodes.",
+      "authors": [
+        "Pierre-Luc Bacon",
+        "Vincent Taboga",
+        "Jean-Maxime Larouche"
+      ],
+      "doi": "",
+      "arxiv_id": "2612.02770v1",
       "pubmed_id": ""
     },
     {
@@ -321,68 +472,55 @@
       "pubmed_id": ""
     },
     {
-      "title": "BioMed Harness: A Traceable, Self-Improving Agentic Platform for Liquid-Biopsy Biomarker Discovery and Patient Data Analytics",
+      "title": "Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction",
       "source": "arXiv",
-      "date": "2026-11-30T14:34:29+00:00",
-      "updated": "2026-11-30T14:34:29+00:00",
-      "url": "http://arxiv.org/abs/2611.41288v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.41288v1",
-      "abstract": "Objective: To build a traceable multi-agent platform for breast-cancer liquid-biopsy research that supports biomarker discovery, evidence-grounded interpretation, controlled execution, and measured self-improvement of its own workflow. Methods: Biomarker-discovery agents coordinate modality-specific preprocessing, candidate screening, sparse modeling and evidence-based interpretation. A knowledge system combines a large-language-model wiki with keyword, vector and graph retrieval. A harness manages tools, execution state and provenance, and a regularized recursive self-improvement procedure revises the harness through bounded edits and measured retention. Patient-analysis agents link matched molecular and clinical records into research reports for physician review. Results: Three public cohorts comprising 821 samples or individual records were analyzed. Semantic-understanding accuracy of the knowledge system was 92.5%, compared with approximately 66.5% for a conventional knowledge base. In an expanded evaluation, self-improvement raised execution scores by approximately 23%, 41% and 47% on development, held-out and out-of-distribution tasks. The patient-analysis agents produced 78 research reports from three matched-patient cohorts. Conclusions: The platform combines biomarker investigation, source-linked interpretation, traceable execution and measured workflow improvement, and establishes methodological feasibility. Clinical validity is not claimed. Significance: The work shows how agent workflows for biomedical discovery can be made inspectable and improvable without changing the analytical tools or the underlying model.",
+      "date": "2026-12-02T18:38:22+00:00",
+      "updated": "2026-12-02T18:38:22+00:00",
+      "url": "http://arxiv.org/abs/2612.04304v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04304v1",
+      "abstract": "Understanding and predicting protein fitness is central to basic biology and protein design. In nature, protein fitness landscapes are probed by random mutations, genetic drift, and selection. Experimentally, deep mutational scanning maps local fitness landscapes under controlled conditions. Protein language models provide a computational route for estimating hidden regions of these landscapes. Masked-token objectives are well suited for modeling amino acid substitutions, whereas insertions and deletions are challenging to represent as they alter sequence length. We show that continued training of a protein language model with a new permuted homologous sequence-to-sequence denoising objective substantially improves zero-shot variant effect prediction on the ProteinGym benchmarks relative to baseline ProtT5. For substitutions, the Spearman correlation increased from 0.397 to 0.432, surpassing the strongest single-sequence model, ESM2 at 0.414. Gains were even more pronounced for indels, increasing from 0.215 to 0.491, falling short of the best predictor, PoET at 0.517, while outperforming it in 7 out of 11 subcategories.",
       "authors": [
-        "Sophia Y. Liu",
-        "Xiang Li"
+        "Saar Shoer",
+        "Etowah Adams",
+        "Robert Steele",
+        "Mohammed AlQuraishi"
       ],
       "doi": "",
-      "arxiv_id": "2611.41288v1",
+      "arxiv_id": "2612.04304v1",
       "pubmed_id": ""
     },
     {
-      "title": "InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research",
+      "title": "Inter-Model Semantic Hub: Training-Free Latent Transfer from a DNA Model into Frozen Language Models",
       "source": "arXiv",
-      "date": "2026-11-30T11:40:51+00:00",
-      "updated": "2026-11-30T11:40:51+00:00",
-      "url": "http://arxiv.org/abs/2611.40962v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.40962v1",
-      "abstract": "Research ideation is a pivotal first step toward autonomous scientific discovery. Human researchers often identify important problems in accumulated literature knowledge and connect insights within or across fields to propose new explanations or mechanisms for solving problems. Inspired by this process, we combine reusable external knowledge organization with reasoning in an agent's limited working context. We introduce InsightPro, a literature database that synthesizes AI research into compact insights and problems linked to supporting papers, enabling agents to access a field's accumulated research knowledge before ideation. We use this resource to guide agents in selecting problems, connecting insights, developing mechanisms, and checking contributions against prior work. Across 38 research domains and five generation models, single-agent and multi-agent prompting workflows based on this database lead adapted research ideation baselines in contribution, importance, novelty, and literature novelty under two independent LLM judges, and are in the first tier in soundness and proposal quality. These results support a human-inspired approach to automated research ideation: organizing accumulated knowledge into an inspectable external structure and using it to guide problem selection and mechanism design.",
+      "date": "2026-10-16T19:55:12+00:00",
+      "updated": "2026-12-02T13:32:32+00:00",
+      "url": "http://arxiv.org/abs/2611.05401v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.05401v2",
+      "abstract": "The semantic hub hypothesis holds that a language model shares one internal representation across languages and modalities; the Platonic representation hypothesis, that the representations of different models converge. We extend them: latent-level information can be transferred into a language model's hub from another model of another modality, with neither model trained. We test this between a DNA model and language models that have only read text. A single linear map, fitted in closed form, carries the DNA model's latent representation of a gene into the language model's own latent representation of that gene's name and description; written into the language model's hidden states, it lets the model answer questions about genes it sees only as DNA. In a single pre-registered test on four language models, accuracy on five-option questions about held-out genes rises from chance (20%) to 37-46%, while shuffled DNA and every other control stay at chance, and the transfer is comparable to a trained connector. A second map of the same kind, fitted on text alone, carries the transferred information on from one language model to another at a cost below 1%. What crosses over is the gene's identity, after which the language model answers from what it already knows; the models cannot read the same DNA as text. Exploratory checks show that the transfer follows the DNA string rather than the protein, reaches yeast, plant and bacterial genes with no human relative, and across modalities needs more than the rotation that suffices between two language models.",
       "authors": [
-        "Hanzuo Liu",
-        "Kaicheng Yang",
-        "Junfeng Tian",
-        "Defeng Zhou",
-        "Zhihan Shan",
-        "Xianglong Yan",
-        "Yibai Chen",
-        "Xin Yan",
-        "Wenyi Li",
-        "Chunyu Liu",
-        "Yizhe Chi",
-        "Yong Yan",
-        "Youjie Zheng",
-        "Zheng Jiang",
-        "Calvin Xiao",
-        "Kaisen Yang",
-        "Huan-ang Gao"
+        "Arash Fatehi"
       ],
       "doi": "",
-      "arxiv_id": "2611.40962v1",
+      "arxiv_id": "2611.05401v2",
       "pubmed_id": ""
     },
     {
-      "title": "OpenNeuroPD: Uncertainty-Aware Differential Diagnosis of Parkinson's Disease from Blood Transcriptomes with Disentangled Representations and Conformal Abstention",
+      "title": "InstructPro2: Natural Language and Biological Grounding Guided De Novo Protein Design",
       "source": "arXiv",
-      "date": "2026-11-30T21:33:16+00:00",
-      "updated": "2026-11-30T21:33:16+00:00",
-      "url": "http://arxiv.org/abs/2612.00401v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.00401v1",
-      "abstract": "Blood transcriptomic signatures can separate idiopathic Parkinson's disease (PD) from healthy controls, but the largest study's signature also scored other neurodegenerative disorders (NDDs), namely Huntington's disease (HD), multiple system atrophy (MSA) and progressive supranuclear palsy (PSP), like PD ($p=0.58$). These mimics drive misdiagnosis, so such a biomarker answers the wrong question. We present OpenNeuroPD, a hierarchical open-world system that (i) learns a shared neurodegeneration latent and a PD-specific latent, decorrelated by a cross-covariance penalty; (ii) composes two calibrated stages (is the profile pathological? is the evidence PD-specific?) into a three-way differential; and (iii) abstains through split conformal prediction when evidence is insufficient. On GSE99039 (233 controls, 205 PD, 47 other NDD), under repeated cross-batch and within-batch validation, we reproduce the specificity failure of closed-world classifiers (PD-vs-NDD AUROC 0.49-0.56). OpenNeuroPD matches the best baseline on PD-versus-control AUROC (0.61 cross-batch, 0.70 within-batch) while raising PD-vs-NDD AUROC to 0.56 and 0.63 ($p=0.001$), halving the NDD false-positive rate at 90% control specificity (0.07 vs. 0.17), and, at matched decision rates, giving 4-6 times fewer MSA, PSP and HD patients a confident PD label than a binary classifier. Held-out-batch calibration restores nominal coverage, and a rule-in/rule-out/refer reading of the prediction sets turns abstention into clinical triage.",
+      "date": "2026-10-14T05:09:19+00:00",
+      "updated": "2026-12-02T01:37:27+00:00",
+      "url": "http://arxiv.org/abs/2610.19592v2",
+      "pdf_url": "https://arxiv.org/pdf/2610.19592v2",
+      "abstract": "The ability to generate proteins with desired functions is a central goal of computational biology. Although natural language can express diverse design objectives, existing protein generation methods often support only narrow tasks or make limited use of biological constraints. We develop InstructPro2 to translate natural-language design objectives into protein sequences while incorporating task-specific biological context. A text encoder captures the design instructions, while dedicated ligand and antigen encoders provide biological context to the sequence-generating decoder. For pretraining, we assemble InstructPro2Bench, comprising 205.7 million <function description, protein> pairs from UniProtKB. We subsequently adapt the model to ligand-binding protein and antibody design. On functional protein generation benchmarks, InstructPro2 outperforms Pinal, the strongest baseline, achieving a functional recovery F1 of 74.8 versus 62.2 and lowering global RMSD from 5.33A to 3.04A. For antibody design, the model obtains a DockQ score of 0.39, while ligand-binding protein design reaches a docking success rate of 72.6%. These findings highlight how integrating language-based instructions with biological conditioning can extend protein generation to distinct design settings.",
       "authors": [
-        "Yassine Himeur",
-        "Khadija Slimani",
-        "Mohammad Abbadi",
-        "Shadi Atalla"
+        "Charles Novak",
+        "Zhenqiao Song",
+        "Chuan Li",
+        "Jianwen Xie",
+        "Lei Li"
       ],
       "doi": "",
-      "arxiv_id": "2612.00401v1",
+      "arxiv_id": "2610.19592v2",
       "pubmed_id": ""
     },
     {
@@ -428,42 +566,414 @@
       "pubmed_id": ""
     },
     {
-      "title": "MorphoCLIP: Text-Supervised Contrastive Learning for Perturbation Matching in Cell Painting Images",
+      "title": "Standing on the Shoulders of Giants: Bug-Aware Automated GUI Testing via Retrieval Augmentation",
       "source": "arXiv",
-      "date": "2026-08-24T01:04:39+00:00",
-      "updated": "2026-11-30T19:05:24+00:00",
-      "url": "http://arxiv.org/abs/2608.22690v2",
-      "pdf_url": "https://arxiv.org/pdf/2608.22690v2",
-      "abstract": "Cell Painting microscopy captures how cells change after a chemical or genetic perturbation. Connecting these images to the perturbations that produced them could make large imaging screens easier to search and interpret, but the task remains difficult because biological effects are subtle and technical variation is substantial. We introduce MorphoCLIP, a contrastive model that links Cell Painting profiles with text descriptions of compounds, CRISPR knockouts, and ORF overexpressions. The model keeps its vision and language backbones frozen and trains only a compact cross-channel module and projection layers, so it can be trained on a single consumer GPU. On held-out CPJUMP1 data, MorphoCLIP searches in both directions: from a cell image to its perturbation description and from a description to matching cell images. In both cases, a correct match appears among the top ten results much more often than expected by chance. Adding a replicate-alignment loss makes profiles from repeated experiments more consistent, although this improvement does not yet translate into reliable gene-compound matching. Gene-aware labels and plate correction also show no consistent retrieval benefit. These findings suggest that text supervision can help organize chemical and genetic Cell Painting data. Matching compounds with genetic perturbations, however, remains an open problem.",
+      "date": "2026-12-02T16:35:06+00:00",
+      "updated": "2026-12-02T16:35:06+00:00",
+      "url": "http://arxiv.org/abs/2612.04126v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04126v1",
+      "abstract": "In software development, similar apps often encounter similar bugs due to shared functionalities and implementation methods. However, current automated GUI testing methods mainly focus on generating test scripts to cover more pages by analyzing the internal structure of the app, without targeted exploration of paths that may trigger bugs, resulting in low efficiency in bug discovery. Considering that a large number of bug reports on open source platforms can provide external knowledge for testing, this paper proposes BugHunter, a novel bug-aware automated GUI testing approach that generates exploration paths guided by bug reports from similar apps, utilizing a combination of Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG). Instead of focusing solely on coverage, BugHunter dynamically adapts the testing process to target bug paths, thereby increasing bug detection efficiency. BugHunter first builds a high-quality bug knowledge base from historical bug reports. Then it retrieves relevant reports from this large bug knowledge base using a two-stage retrieval process, and generates test paths based on similar apps' bug reports. BugHunter also introduces a local and global path-planning mechanism to handle differences in functionality and UI design across apps, and the ambiguous behavior or missing steps in the online bug reports. We evaluate BugHunter on 121 bugs across 71 apps and compare its performance against 16 state-of-the-art baselines. BugHunter achieves 60% improvement in bug detection over the best baseline, with comparable or higher coverage against the baselines. Furthermore, BugHunter successfully detects 49 new crash bugs in real-world apps from Google Play, with 33 bugs fixed, 9 confirmed, and 7 pending feedback.",
       "authors": [
-        "Sukhrobbek Ilyosbekov",
-        "Shubham Gajjar",
-        "Rongfei Jin"
+        "Mengzhuo Chen",
+        "Zhe Liu",
+        "Chunyang Chen",
+        "Junjie Wang",
+        "Boyu Wu",
+        "Jun Hu",
+        "Qing Wang"
       ],
-      "doi": "",
-      "arxiv_id": "2608.22690v2",
+      "doi": "10.1145/3715755",
+      "arxiv_id": "2612.04126v1",
       "pubmed_id": ""
     },
     {
-      "title": "TerminalWorld Multimodal: Agentic Terminal Use Is Visual",
+      "title": "Explainable Innovation Engine: Dual-Tree Agent-RAG with Methods-as-Nodes and Verifiable Write-Back",
       "source": "arXiv",
-      "date": "2026-11-30T19:01:30+00:00",
-      "updated": "2026-11-30T19:01:30+00:00",
-      "url": "http://arxiv.org/abs/2612.00173v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.00173v1",
-      "abstract": "Terminals play a central role in computer use, yet they have been largely overlooked by existing multimodal research. One might assume that terminal interaction is simply a textual sequence-to-sequence problem, naturally suited to a language model issuing shell commands and reading character streams. Yet we argue that the terminal is inherently a visually rich environment: modern Terminal User Interface (TUI) applications render complex two-dimensional displays and animations, supporting tasks across 3D modeling (e.g., CAD design, mesh segmentation), scientific research (e.g., protein structure analysis, gene sequence alignment), and real-time control (e.g., strategy gaming, cluster monitoring). In this work, we introduce TerminalWorld Multimodal, a benchmark of 365 tasks across 60 TUI applications in 12 categories, in which an agent must accomplish a terminal goal by observing the rendered screen and acting through keystrokes and mouse input. Comprehensive experiments across 12 frontier multimodal models on the hard subset of 200 tasks show that current agents still struggle: the strongest proprietary model, GPT-6 Astra, solves only 45.5% overall, and open-weight models reach at most 12.0%. Although most models already handle routine software and system tasks well (up to 70.0%), even the best model solves fewer than half of the scientific tasks (47.8%), and its success rate drops further when tasks span multiple applications (31.8%) or require real-time control (23.3%). Project page: https://terminalworld.ai/multimodal. Code and benchmark data are available at https://github.com/terminalworld/TerminalWorld-Multimodal.",
+      "date": "2026-03-10T05:04:28+00:00",
+      "updated": "2026-12-02T16:29:24+00:00",
+      "url": "http://arxiv.org/abs/2603.09192v2",
+      "pdf_url": "https://arxiv.org/pdf/2603.09192v2",
+      "abstract": "Retrieval-augmented generation (RAG) improves factual grounding, yet most systems rely on flat chunk retrieval and provide limited control over multi-step synthesis. We propose an Explainable Innovation Engine that upgrades the knowledge unit from text chunks to methods-as-nodes. The engine maintains a weighted method provenance tree for traceable derivations and a hierarchical clustering abstraction tree for efficient top-down navigation. At inference time, a strategy agent selects explicit synthesis operators (e.g., induction, deduction, analogy), composes new method nodes, and records an auditable trajectory. A verifier-scorer layer then prunes low-quality candidates and writes validated nodes back to support continual growth. Expert evaluation across six domains and multiple backbones shows consistent gains over a vanilla baseline, with the largest improvements on derivation-heavy settings, and ablations confirm the complementary roles of provenance backtracking and pruning. These results suggest a practical path toward controllable, explainable, and verifiable innovation in agentic RAG systems. Code is available at the project GitHub repository https://github.com/xiaolu-666113/Dual-Tree-Agent-RAG.",
       "authors": [
-        "Zhaoyang Chu",
-        "Tianyi Zhao",
-        "Shuaiting Li",
-        "Peter O'Hearn",
-        "Mark Harman",
-        "Earl T. Barr",
-        "Federica Sarro",
-        "He Ye"
+        "Renwei Meng"
       ],
       "doi": "",
-      "arxiv_id": "2612.00173v1",
+      "arxiv_id": "2603.09192v2",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Beyond Pseudo-Labeling: Retrieval-Augmented Visual Tuning for Semi-Supervised Learning in the Wild",
+      "source": "arXiv",
+      "date": "2026-12-02T14:56:14+00:00",
+      "updated": "2026-12-02T14:56:14+00:00",
+      "url": "http://arxiv.org/abs/2612.03958v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.03958v1",
+      "abstract": "Semi-supervised learning (SSL) commonly exploits unlabeled data via confidence-thresholded pseudo-labeling, assuming that high confidence implies correctness. This assumption often fails in \\emph{in-the-wild} regimes with strong distribution mismatch, where thresholding induces \\emph{two-sided} selection bias (admitting high-confidence errors while discarding informative low-confidence samples) and shift further aggravates confidence \\emph{miscalibration}. Their coupling makes single-threshold heuristics brittle, leading to confirmation bias and even the ``unlabeled hurts'' phenomenon. We propose \\textbf{Retrieval-Augmented Visual Tuning (RAVT)}, which replaces pointwise pseudo-label acceptance with \\emph{evidence-backed neighborhoods} conditioned on labeled queries. RAVT constructs reliable neighborhoods through hybrid retrieval that combines global semantic recall with patch-level ranking, and strengthens semantic consistency using implicit textual cues. Learning is driven by non-local neighborhood evidence and followed by supervised anchored tuning to stabilize representations. Across four progressively harder mismatch settings, RAVT is particularly effective in in-the-wild regimes, including cross-dataset and multi-source heterogeneous unlabeled pools, where it consistently mitigates negative transfer and delivers more stable cross-distribution generalization, achieving substantial gains over strong pseudo-labeling baselines. In standard near-i.i.d. SSL settings, RAVT can also serve as a plug-in component for existing pseudo-labeling methods and further improve their performance.",
+      "authors": [
+        "Jing Wang",
+        "Lechao Cheng",
+        "Shengeng Tang",
+        "Yaxiong Wang",
+        "Nan Pu",
+        "Zhun Zhong"
+      ],
+      "doi": "",
+      "arxiv_id": "2612.03958v1",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Benchmarking Small Language Models for Legal Retrieval-Augmented Generation: Structural Validity, Citation Compliance, and Inference Efficiency",
+      "source": "arXiv",
+      "date": "2026-12-01T06:57:58+00:00",
+      "updated": "2026-12-02T13:54:53+00:00",
+      "url": "http://arxiv.org/abs/2612.01130v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.01130v2",
+      "abstract": "Retrieval-augmented generation (RAG) can condition language-model responses on external evidence, but its usefulness in legal settings depends on more than fluent text generation. This study benchmarks five small language models (SLMs) in a local legal RAG pipeline using BM25 retrieval over the FIRE 2019 Artificial Intelligence for Legal Assistance (AILA) corpus and inference through llama$.$cpp. For each query, the system retrieves prior case documents, constructs a constrained prompt, and evaluates the generated response for structural usability, citation behaviour, and inference efficiency. Citation-grounded response rate is defined as the proportion of queries for which a structurally usable response contains at least one citation to a retrieved document; citation precision separately measures the proportion of extracted citations that refer to retrieved documents. Neither measure verifies whether a cited case substantively supports a legal claim. Qwen2.5-1.5B achieved a structural usability rate of 1.00 but a citation-grounded response rate of 0.16. Llama-3.2-1B achieved a structural usability rate of 0.92 and the highest mean end-to-end throughput (6.21 tokens/s), while Phi-3 Mini Q4 had the highest citation-grounded response rate (0.38) but the greatest mean time to first token (69.11 s). These results show that structural usability, citation behaviour, and inference efficiency are distinct properties of local SLM-based legal RAG. The study provides a controlled comparison under a shared retrieval and generation protocol and highlights the need to evaluate citation behaviour separately from fluency and latency.",
+      "authors": [
+        "Bhavya Yajush Awasthi",
+        "Amit Khaparde"
+      ],
+      "doi": "",
+      "arxiv_id": "2612.01130v2",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Can RAG-Based QA Stay Neutral? Selective Amplification of Informational Bias over Politically Framed Sources",
+      "source": "arXiv",
+      "date": "2026-11-28T07:01:50+00:00",
+      "updated": "2026-12-02T13:48:58+00:00",
+      "url": "http://arxiv.org/abs/2611.38590v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.38590v2",
+      "abstract": "Informational bias arises when media articles selectively include or emphasize facts to shape readers' interpretations. This poses risks for retrieval-augmented generation (RAG) systems: when retrieved articles present divergent political leanings, it remains unclear whether RAG systems exhibit selective bias by inheriting or amplifying informationally biased facts from particular sources. We introduce PoliFrameQA, a fact-level benchmark for analyzing informational bias in RAG-based question answering. Each question is paired with articles from different political leanings. For every leaning we obtain a reference answer grounded in that leaning's article alone, decompose it into atomic facts, and annotate which of those facts reflect informationally biased framing. To scale annotation, we propose a two-stage pipeline for identifying informationally biased facts. Experiments on RAG systems with open- and closed-source LLMs show that these systems inherit informational bias and selectively amplify bias from certain political leanings, while general bias mitigation methods yield no Pareto improvements in the coverage-bias trade-off.",
+      "authors": [
+        "Eason Lai",
+        "Xiandong Zou",
+        "Yujia Hu",
+        "Michael Sejr Schlichtkrull",
+        "Wei Gao",
+        "Rui Cao"
+      ],
+      "doi": "",
+      "arxiv_id": "2611.38590v2",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Same Trajectory, Different Knowledge: Information-State-Aware On-Policy Distillation for Search Agents",
+      "source": "arXiv",
+      "date": "2026-11-01T15:24:16+00:00",
+      "updated": "2026-12-02T12:51:49+00:00",
+      "url": "http://arxiv.org/abs/2611.01987v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.01987v2",
+      "abstract": "On-policy distillation trains search agents with teacher feedback on student-generated trajectories. Recent methods augment the teacher's context with supporting evidence, reference answers, or hindsight information. However, this privileged information may allow the teacher to rely on facts that the student cannot reliably recover from its current state. The resulting information-state mismatch can lead the teacher to undervalue retrieval that helps the student establish those facts. To address this mismatch, we introduce Information-State-Aware Distillation (ISA-Distill), which adapts teacher feedback to the student's factual recoverability. ISA-Distill estimates how reliably the student can recover action-relevant knowledge and derives teacher feedback for the same sampled action from two complementary views. The fact-use view supplies the teacher with the relevant fact, producing feedback that guides the student in using knowledge. The evidence-seeking view instead presents the information need, producing feedback that guides the student in acquiring supporting evidence. The two signals are weighted toward fact use when recoverability is high and toward evidence seeking when it is low, and the resulting feedback guides policy optimization. Experiments across diverse QA benchmarks and model scales demonstrate improved answer accuracy and retrieval efficiency.",
+      "authors": [
+        "Minhao Sun",
+        "Xian-Ling Mao",
+        "Eric Tao",
+        "Zi-Ao Ma",
+        "Zhijing Wu"
+      ],
+      "doi": "",
+      "arxiv_id": "2611.01987v2",
+      "pubmed_id": ""
+    },
+    {
+      "title": "The Curse of Helpfulness: Inverse Scaling Law in Robustness to Distractor Instructions via DistractionIF",
+      "source": "arXiv",
+      "date": "2026-05-28T07:18:15+00:00",
+      "updated": "2026-12-02T12:20:36+00:00",
+      "url": "http://arxiv.org/abs/2605.29491v3",
+      "pdf_url": "https://arxiv.org/pdf/2605.29491v3",
+      "abstract": "Large Language Models (LLMs) are increasingly deployed in agentic and retrieval-augmented generation (RAG) systems, where they must execute user-specified tasks over externally provided reference text. In practice, such context is often unstructured and contaminated with benign but instruction-like semantic noise, such as editorial comments and system traces, which should be treated strictly as data. We introduce DistractionIF, a benchmark designed to evaluate robustness against such distractor instructions in reference text. Across a broad range of models, we observe a consistent inverse scaling phenomenon: larger models are often less robust, with performance dropping by up to 30 points as scale increases. Mechanistically, our perplexity analysis reveals that scaling erodes the probabilistic boundary between robust and distracted behaviors, making models increasingly prone to over-interpreting noise as instructions. To address this, we demonstrate that reinforcement learning, specifically Group Relative Policy Optimization (GRPO), can restore this boundary, improving robustness by up to 15.5% without compromising general instruction-following capability. Our findings highlight a critical instruction-following robustness gap in reference-grounded tasks and establish reinforcement learning as a promising path for enforcing strict data-instruction separation at scale.",
+      "authors": [
+        "Zeli Su",
+        "Zhankai Xu",
+        "Tianlei Chen",
+        "Longfei Zheng",
+        "Xiaolu Zhang",
+        "Jun Zhou",
+        "Wentao Zhang"
+      ],
+      "doi": "",
+      "arxiv_id": "2605.29491v3",
+      "pubmed_id": ""
+    },
+    {
+      "title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training",
+      "source": "arXiv",
+      "date": "2026-12-02T11:51:15+00:00",
+      "updated": "2026-12-02T11:51:15+00:00",
+      "url": "http://arxiv.org/abs/2612.03679v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.03679v1",
+      "abstract": "Effective context compression for Retrieval-Augmented Generation (RAG) requires a careful balance among three competing objectives: preserving evidence for accurate answer generation, achieving substantial context reduction, and minimizing latency introduced by the compression process. However, existing approaches struggle to harmonize these aspects, relying either on heuristic supervision or on large language models (LLMs), which fail to serve sufficient compression and incur considerable latency overhead. In this paper, we introduce LEAN, a lightweight, goal-aligned context compression framework that optimizes this triad of objectives through a tailored reward design and document-level inference. LEAN undergoes supervised warm-up to establish an evidence-aware policy and achieves a favorable balance through goal-aligned reinforcement learning, which employs answer quality and compression rate as a unified feedback signal. Empirical evaluations across various setups show that LEAN consistently achieves competitive RAG performance with high compression rates and extremely low compression latency compared to major baselines. Notably, these benefits become more evident as retrieval depth increases, as it discards a large portion of irrelevant content while maintaining essential cues. Furthermore, evidence-level analyses demonstrate LEAN's capacity to discriminate between supporting evidence and misleading distractors in noise-intensive environments. Our code and model are available at https://github.com/dltmddbs100/LEAN.",
+      "authors": [
+        "Seungyoon Lee",
+        "Seongtae Hong",
+        "Sungbin Han",
+        "Jungseob Lee",
+        "Chanjun Park",
+        "Heuiseok Lim"
+      ],
+      "doi": "",
+      "arxiv_id": "2612.03679v1",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Web-to-Table: A Comparison of RAG Pipelines for Web-based Table Completion",
+      "source": "arXiv",
+      "date": "2026-12-02T11:09:41+00:00",
+      "updated": "2026-12-02T11:09:41+00:00",
+      "url": "http://arxiv.org/abs/2612.03623v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.03623v1",
+      "abstract": "Tables that describe entities by their attributes are a common way to collect and compare information, but the values needed to fill such tables are often spread over web pages that differ in format, recency and reliability. Retrieval-augmented generation (RAG) can fill table cells from the live web and link every value to the evidence that supports it, yet it is unclear how retrieval for this task is best organised. We compare three RAG pipelines within Web-to-Table, an evaluation framework in which all pipelines share entity matching, evidence-only extraction and deterministic data fusion, and differ mainly in their retrieval strategy. The value-wise pipeline searches once per cell, the record-wise pipeline once per entity, and the adaptive RAG pipeline performs additional searches, with queries written by the language model, wherever evidence remains insufficient. On W2T-Bench, a new benchmark of 1,200 cells on products, cities and athletes with multi-hop attributes and the reference sources excluded, the adaptive RAG pipeline was the most accurate on every dataset across three rounds. It reached 89.9% cell accuracy against 85.1% and 70.4%, while issuing 41% fewer searches and incurring approximately 26% lower cost than the value-wise pipeline. All pipelines achieved approximately 95% precision on filled cells, so they differed mainly in how many cells they could fill.",
+      "authors": [
+        "Thu-Huong Vu",
+        "Christian Bizer"
+      ],
+      "doi": "",
+      "arxiv_id": "2612.03623v1",
+      "pubmed_id": ""
+    },
+    {
+      "title": "ENCORE: Private Retrieval Beyond Vector Similarity",
+      "source": "arXiv",
+      "date": "2026-12-02T10:51:57+00:00",
+      "updated": "2026-12-02T10:51:57+00:00",
+      "url": "http://arxiv.org/abs/2612.03596v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.03596v1",
+      "abstract": "Information retrieval (IR) is widely used to obtain information relevant to a query, and a query reveals what its user intends to do; in retrieval-augmented generation (RAG), every user prompt becomes such a query. Private retrieval (PR) hides the query from the IR server, but so far at a large cost in retrieval quality: with the same encoder, Tiptoe, PACMANN and PILLAR reach only 30-47%, 54-77% and 73-91% of the nDCG@10 of non-private exhaustive search on seven text corpora. All three decide their final order by vector similarity. IR systems, in contrast, generally add a second stage that reranks the candidates with a stronger scorer, such as a cross-encoder, and adding such a stage to an existing PR protocol is not enough, since its candidates miss too many relevant documents. This paper presents ENCORE, a two-stage PR protocol that selects candidates with quantized embedding vectors and reranks them with a cross-encoder; the client fetches the records of both stages through private information retrieval (PIR). Because ranking is the cross-encoder's job, finer quantization buys almost nothing: on NQ, raising the bit budget from one to four bits per dimension lifts ANN recall@10 from 73.4% to 90.0% and moves final nDCG@10 by at most 0.75 points. With two bits, the first-stage database is 12.6-13.0 times smaller than at full precision, and ENCORE reaches 94-109% of the nDCG@10 of non-private exhaustive search on the seven text corpora. Across these corpora, of up to 32.9M passages, and two cross-modal workloads, ENCORE has the highest nDCG@10 on eight of the nine, even when the same cross-encoder reranks the other protocols' candidates. On the text corpora and costed on the same PIR, the two protocols closest to it in quality need 2.8-31.7 times its communication and 1.0-14.5 times its server computation.",
+      "authors": [
+        "Yunki Kim",
+        "Sunpill Kim",
+        "Hyunjung Son",
+        "Jae Hong Seo"
+      ],
+      "doi": "",
+      "arxiv_id": "2612.03596v1",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Machine Learning-Driven RAG System Design",
+      "source": "arXiv",
+      "date": "2026-11-26T14:24:27+00:00",
+      "updated": "2026-12-02T08:52:40+00:00",
+      "url": "http://arxiv.org/abs/2611.36150v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.36150v2",
+      "abstract": "Retrieval-Augmented Generation (RAG) has become a standard approach for grounding large language models in external knowledge, yet its performance depends critically on a large number of interacting design choices. Systematic optimization of these choices remains costly, as each configuration must be evaluated through full pipeline execution. In this work, we propose to treat RAG optimization as a prediction problem, using surrogate models to approximate the functional dependencies between configuration parameters and performance metrics. Using a stage-wise configurable RAG framework, we conduct large-scale experiments across three chemistry QA domains, systematically evaluating 648 configurations per domain and publicly releasing the resulting datasets of configurations and evaluation metrics. Surrogate models trained on this data achieve strong predictive accuracy ($R^2 \\geq 0.84$ across all metrics and domains), and SHAP-IQ-based analysis of the learned models reveals consistent parameter interaction patterns across domains, despite substantial differences in corpus characteristics. We exploit this cross-domain regularity in transfer experiments: surrogate predictions generalize to unseen domains without target-domain training data on two transfer-robust metrics, and achieve full transfer across all six metrics with as little as 10% of target-domain data for selected domain pairs. Finally, we apply surrogate models to optimize RAG configurations over an expanded search space of 61,152 candidates, recovering top-performing configurations in seconds rather than days, with gains of up to +0.09 in key retrieval and generation evaluation metrics. Together, these results demonstrate that RAG design spaces are structured, transferable, and efficiently optimizable via surrogate modeling.",
+      "authors": [
+        "Anastasia Orlova",
+        "Nina Gubina",
+        "Aleksei Dmitrenko",
+        "Arsen Sarkisyan",
+        "Nikita Vetoshkin",
+        "Anastasiia Gorbunova",
+        "Ivan Dubrovsky",
+        "Julia Razlivina",
+        "Bogdan Neterebskii",
+        "Andrei Dmitrenko"
+      ],
+      "doi": "",
+      "arxiv_id": "2611.36150v2",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Hypergraph Reasoning and Clustering-based Aspect Enhancement for Explainable Recommendation",
+      "source": "arXiv",
+      "date": "2026-12-02T08:48:05+00:00",
+      "updated": "2026-12-02T08:48:05+00:00",
+      "url": "http://arxiv.org/abs/2612.03416v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.03416v1",
+      "abstract": "Explainable recommendation requires identifying the aspect-level rationales that drive user preferences, yet most existing methods rely on shallow interaction graphs or coarse-grained embeddings and thus fail to capture heterogeneous, higher-order dependencies among users, items, and aspects. We present H-CLARE, a graph-based framework that unifies hypergraph reasoning with cluster-aware representation learning to improve both interpretability and scalability. H-CLARE constructs a user-item-aspect hypergraph to model triadic semantic relations and applies a dual-stage attention mechanism to propagate information between nodes and hyperedges, producing expressive aspect-level embeddings. To mitigate data sparsity and computational cost, a multi-scale clustering module groups users and items into semantically coherent clusters, enabling efficient retrieval of aspect descriptors. Retrieved cluster-level evidence is integrated into a retrieval-augmented fine-tuning pipeline for a large language model, aligning generation with verifiable aspect signals and reducing hallucination. Experimental results on Yelp, Amazon, and Google datasets show that H-CLARE improves explanatory quality by up to 12.09\\% in BERTScore-Precision and 20.88\\% in BARTScore, while maintaining competitive stability. These results demonstrate that modeling heterogeneous dependencies through hypergraph reasoning, coupled with clustering-enhanced scalability, offers a principled and effective path toward interpretable and efficient graph-based recommendation. Resources is publicly available at: \\href{https://github.com/L2R-UET/H-CLARE}{https://github.com/L2R-UET/H-CLARE}.",
+      "authors": [
+        "Quang-Huy Nguyen",
+        "Duc-Hoang Pham",
+        "Huy-Son Nguyen",
+        "Cam-Van Thi Nguyen",
+        "Duc-Trong Le",
+        "Hoang-Quynh Le"
+      ],
+      "doi": "10.1007/s10618-026-01289-6",
+      "arxiv_id": "2612.03416v1",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Navigate, Don't Generate: Making AI Mediated Access to Public Agricultural Data Citizen-Auditable",
+      "source": "arXiv",
+      "date": "2026-12-02T08:30:20+00:00",
+      "updated": "2026-12-02T08:30:20+00:00",
+      "url": "http://arxiv.org/abs/2612.03395v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.03395v1",
+      "abstract": "Agricultural decisions such as variety selection, fertilizer dosing, and scheme eligibility directly affect farmers' yields and livelihoods. Farmers increasingly turn to LLM-based assistants for these high-stakes decisions. However, these systems are stochastic, prone to hallucinations, and provide no claim-level provenance for their outputs. Retrieval augmentation grounds answers in documents but does not enforce structured constraints on eligibility, location, or source validity. We present India-Agri-KG, a nationwide knowledge-graph construction system based on the Navigate, Don't Generate paradigm. Ontology-guided LLM agents navigate heterogeneous government portals, APIs, and PDFs and propose candidate triples. A deterministic verification layer then checks each candidate for source registration, schema conformance, referential integrity, location anchoring, and provenance before permitting graph mutation. Applying the system across 784 Indian districts, the resulting graph contains 14,478 entities and 38,590 relations spanning 26 agricultural subdomains. An audit of 23,987 factual relations found that all resolve to a registered source; 31.5% carry explicit edge-level source metadata, while 2.6% also include an edge-level access date. The resulting knowledge substrate provides a reusable, source-linked foundation for downstream AI systems, while maintaining an explicit authority boundary in which LLMs propose knowledge but deterministic verification controls what becomes persistent graph state.",
+      "authors": [
+        "Pranav Dhiran",
+        "Venkatesan Nadimuthu",
+        "Vedant Maheshwari",
+        "Raviteja Bommireddy",
+        "Mitanshu Khandal",
+        "Archy Das",
+        "Anmol Nimmala",
+        "Amit Sheth"
+      ],
+      "doi": "",
+      "arxiv_id": "2612.03395v1",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Hierarchical Conditional Transition Memory for Generative Recommendation",
+      "source": "arXiv",
+      "date": "2026-12-02T06:27:58+00:00",
+      "updated": "2026-12-02T06:27:58+00:00",
+      "url": "http://arxiv.org/abs/2612.03251v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.03251v1",
+      "abstract": "Generative recommendation (GR) with Semantic-ID (SID) represents each item as a short sequence of semantic tokens. These tokens introduce dual-role dependencies: fine-grained token transitions capture reusable structures shared across instances, whereas next-item selection demands dynamic contextual inference over user history. Standard dense Transformers entangle both roles within uniform computations, lacking an explicit retrieval pathway for recurrent structural patterns. Our empirical investigation reveals that existing GR models fail to fully exploit such reusable transitions, hindering their representational capacity. To address this, we propose Hierarchical Conditional Transition Memory (HCTM), which decouples generation into retrieval-augmented transition lookup and context-dependent preference inference. HCTM integrates an encoder-side Item-Internal Token Memory with a decoder-side Prefix-Conditioned Transition Memory, fusing retrieved memories into hidden states via context-conditioned residual gating. Extensive experiments across three benchmark datasets demonstrate that HCTM consistently outperforms competitive baselines. In-depth analyses further confirm that the performance gains stem directly from selective transition retrieval, while the memory substantially accelerates training convergence.",
+      "authors": [
+        "Mingjia Yin",
+        "Hao Wang",
+        "Xinrui Miao",
+        "Luankang Zhang",
+        "Yawen Li",
+        "Feijiang Li",
+        "Peiwen Li",
+        "Xin Li",
+        "Enhong Chen"
+      ],
+      "doi": "",
+      "arxiv_id": "2612.03251v1",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Calibrating Answer Preferences with Evidence-Aware Rewardsin Video Retrieval-Augmented Generation",
+      "source": "arXiv",
+      "date": "2026-12-02T06:25:53+00:00",
+      "updated": "2026-12-02T06:25:53+00:00",
+      "url": "http://arxiv.org/abs/2612.03246v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.03246v1",
+      "abstract": "Video retrieval-augmented generation (Video-RAG) enables multimodal large language models to answer questions about long videos using retrieved segments. Existing studies largely focus on retrieval. Yet generation remains challenging even when the ground-truth evidence is retrieved, as visually similar distractors from the same video inevitably come with it. In a controlled Video-RAG setup that always includes the evidence and varies only the number of distractors, single-pass accuracy declines as more chunks are retrieved, while sampling several responses often recovers the correct answer. The correct answer is thus often among the generator's candidates but is not the one it prefers. We propose ANCHOR, an evidence-grounded preference calibration framework that ranks the candidates sampled for the same input by outcome-level correctness and by their grounding in the annotated evidence, and reinforces the higher-ranked ones. On two backbones, ANCHOR consistently improves accuracy under distractors without extra inference cost, and its gains extend to an out-of-distribution benchmark and to agentic Video-RAG pipelines.",
+      "authors": [
+        "Jisu Shin",
+        "Yuho Lee",
+        "Taewon Yun",
+        "Seunghwan Bang",
+        "Hwanjun Song"
+      ],
+      "doi": "",
+      "arxiv_id": "2612.03246v1",
+      "pubmed_id": ""
+    },
+    {
+      "title": "EvoMemState: Evolving Memory State for Personal Agents",
+      "source": "arXiv",
+      "date": "2026-11-02T02:42:04+00:00",
+      "updated": "2026-12-02T03:30:17+00:00",
+      "url": "http://arxiv.org/abs/2611.03743v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.03743v2",
+      "abstract": "Long-term memory enables large language model (LLM) agents to provide continuous personalized assistance by retaining user information across interactions. Existing systems support this process through fact extraction, organization, updating, and retrieval, but largely maintain memories as independent facts. This fact-centric paradigm may overlook how new facts update, constrain, or conflict with earlier ones, while leaving their applicability, role, and priority for the current request implicit. In this paper, we introduce EvoMemState, a state-centric framework that augments persistent facts with two complementary states: Relational States that capture how facts remain valid and relate to one another as memory evolves, and a Reasoning State that determines how these facts should be applied to the current request. Specifically, EvoMemState consists of three key components: (i) Ontology-Guided Memory State Induction extracts Persistent Facts and constructs Relational States that maintain their validity, scope, and evolving relations. (ii) RL-Based State Evolution internalizes memory-use experience into a policy through reinforcement learning to generate a request-specific Reasoning State. (iii) State-Aware Reasoning then combines the relevant facts with their Relational States and the generated Reasoning State to guide the personal agent. Extensive experiments on long-term dialogue and memory-use benchmarks demonstrate consistent improvements over existing memory systems in retrieval completeness and memory-grounded response accuracy. Our code and implementation details are available at https://github.com/XMUDeepLIT/EvoMemState.git.",
+      "authors": [
+        "Zhishang Xiang",
+        "Yunbo Tang",
+        "Zhongqiao Liu",
+        "Junkai Chen",
+        "Zerui Chen",
+        "Qingguo Hu",
+        "Yuxuan Zhang",
+        "William Grant",
+        "Qinggang Zhang",
+        "Jinsong Su"
+      ],
+      "doi": "",
+      "arxiv_id": "2611.03743v2",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Rethinking Document Indexing for LLM-based Analysis",
+      "source": "arXiv",
+      "date": "2026-11-23T23:10:00+00:00",
+      "updated": "2026-12-02T01:59:36+00:00",
+      "url": "http://arxiv.org/abs/2611.31679v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.31679v2",
+      "abstract": "Documents such as clinical records, legal contracts, and scientific papers are increasingly analyzed with large language models (LLMs). The naïve approach of prompting the model with the full text for every question is slow, expensive, prone to hallucination on long inputs, and reuses no work across questions. Retrieval-augmented generation (RAG) systems build reusable state to address this, but they store it as embedded chunks: slicing text into fragments can lose the meaning that spans them, and the resulting index is tied to one embedding model, so it must be rebuilt whenever that model changes. Answering many questions over a large body of data without a full rescan, however, is not a new problem: it is the problem database indexes have been solving for decades, and we argue that this accumulated index design knowledge is waiting to be revisited for LLM access. As a concrete starting point, we propose Periplus, a hierarchical plain-text index inspired by the classic B+ tree. It arranges a document into pages running from general summaries at the root to specific ones at the leaves, so that each level guides the search into the next. But it departs from the B+ tree in three ways suited to LLM access: content lives at every level, the pages are plain text rather than attribute values, and navigation follows the relevance of a page summary to the question rather than a key comparison. The structure itself is discovered per document by the LLM rather than hand-designed in advance. In a preliminary evaluation on narrative and contract corpora, Periplus comes within 0.1--0.9 percentage points of the strongest baseline's accuracy while consuming 70--72\\% fewer total tokens. These early results are encouraging, and they offer only a glimpse of what index design can bring to LLM-based analysis.",
+      "authors": [
+        "Donna Pham",
+        "Zhongwei Xu",
+        "Siyuan Dong",
+        "Haotian Gong",
+        "Lin Ma"
+      ],
+      "doi": "",
+      "arxiv_id": "2611.31679v2",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Jet-Long: Efficient Long-Context Extension with Dynamic Bifocal RoPE",
+      "source": "arXiv",
+      "date": "2026-07-08T06:23:42+00:00",
+      "updated": "2026-12-01T23:28:49+00:00",
+      "url": "http://arxiv.org/abs/2607.07740v5",
+      "pdf_url": "https://arxiv.org/pdf/2607.07740v5",
+      "abstract": "Modern LLMs are increasingly deployed in long-context applications such as retrieval-augmented generation, repository-level coding, and agentic workflows whose accumulated reasoning and tool traces routinely push the input an order of magnitude past the pretraining window, making zero-shot context extension the dominant deployment path for open-weight checkpoints. The dominant zero-shot methods (YaRN, Self-Extend, DCA) fix a single rescaling factor up front, so an aggressive factor sacrifices short-context fidelity while a conservative one breaks down at long contexts; recent length-aware variants adapt the mapping, but with a fitted or distance-dependent schedule. We propose Jet-Long, a tuning-free zero-shot method that pairs a local RoPE-faithful window with a long-range window whose rescaling factor adapts dynamically to the current sequence length via a parameter-free analytic schedule, recovering the base model exactly at short inputs while extrapolating cleanly at long ones. An inclusion-exclusion attention merge and on-the-fly RoPE correction enable a fused CuTe implementation. On H100 at 64K-128K, prefill retains 83-88% of FlashAttention-3 throughput across the evaluated Qwen3 sizes and 88-93% of a matched CuTe control; Qwen3-8B single-batch generation reaches 1.04-1.08 times FlashAttention-3 throughput. On Qwen3-1.7B/4B/8B up to 128K context, Jet-Long leads RULER by +4.79/+2.18/+2.03 percentage points over the strongest baseline at 1.7B/4B/8B, achieves the best overall accuracy on HELMET-RAG (a benchmark identified by HELMET as the most efficient predictor of downstream long-context performance) and attains the lowest PG-19 perplexity. Additional evaluations cover Meta-Llama-3-8B, post-trained Qwen3 checkpoints, and the hybrid Jet-Nemotron architecture, supporting broader applicability without retraining. The local-window hyperparameter remains robust across the tested settings.",
+      "authors": [
+        "Haozhan Tang",
+        "Zerui Wang",
+        "Yuxian Gu",
+        "Song Han",
+        "Han Cai"
+      ],
+      "doi": "",
+      "arxiv_id": "2607.07740v5",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation",
+      "source": "arXiv",
+      "date": "2026-12-01T23:04:31+00:00",
+      "updated": "2026-12-01T23:04:31+00:00",
+      "url": "http://arxiv.org/abs/2612.02878v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02878v1",
+      "abstract": "Scenario-based testing of automated driving systems must cover safety-critical corner cases, which are difficult to collect on real roads and laborious to script in simulation. Existing methods use language models to generate programs in Scenic, a human- and machine-readable domain-specific language for representing driving scenarios. However, generating diverse, executable scenarios that faithfully reflect the user's query remains challenging. We present Loop2Scenic, a self-refining agentic framework for multimodal driving scenario generation with closed-loop visual feedback, uniquely combining text, image, and video inputs with retrieval-augmented generation. Given a text, image, or video query, it retrieves a Scenic program as a seed and executes it in CARLA. A vision-language model critic evaluates rendered views and actor trajectories against query-derived criteria, guiding program acceptance, targeted repair, or regeneration. Further, we introduce a multimodal benchmark of 250 queries across five input modalities with human-written criteria for evaluating whether generated scenarios match their queries. On this benchmark, five-round Loop2Scenic achieves a compilation success rate (CSR) of 100% and framework accuracy (FA) of 80.2%, outperforming four state-of-the-art methods using the same underlying model. The strongest baseline achieves 65.2% CSR and 54.5% FA. Mean scenario quality rises from 70.5% at zero rounds to 79.0% at three and 80.2% at five. Further, Loop2Scenic achieves observed mean SafeBench scores 2.7-14.1% lower than the four baselines on matched queries, averaged over three reinforcement learning policies, indicating more critical scenarios. We further evaluate driving systems on the generated scenarios, extending Scenic-based closed-loop testing from modular systems to vision-language-action driving stacks and from non-reactive to reactive traffic.",
+      "authors": [
+        "Yuan Gao",
+        "Chen Li",
+        "Lim Yung Loon",
+        "Finn Rasmus Schäfer",
+        "Felix Jahncke",
+        "Mattia Piccinini",
+        "Qunying Song",
+        "Sebastian Schmidt",
+        "Johannes Betz"
+      ],
+      "doi": "",
+      "arxiv_id": "2612.02878v1",
+      "pubmed_id": ""
+    },
+    {
+      "title": "LLM-Compiled Wiki versus RAG for Classroom Question Answering",
+      "source": "arXiv",
+      "date": "2026-12-01T22:23:37+00:00",
+      "updated": "2026-12-01T22:23:37+00:00",
+      "url": "http://arxiv.org/abs/2612.02851v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02851v1",
+      "abstract": "LLMs are increasingly deployed as course-specific tutors, but their usefulness depends on grounding in vetted course materials that change during the semester. Our prior work built a multimodal retrieval-augmented generation, or RAG, system for a machine learning course, DS3001 Foundations of Machine Learning, and found that retrieval improved grounding but that fixed retrieval strategies were suboptimal, since performance depended on question specificity and context composition. That result motivates a different question: whether how a corpus is structured at ingest time matters more than how much is retrieved at query time. We compare two knowledge representations over the full DS3001 course and its companion online text, 81 documents and about 235k tokens: vector RAG, configured as in our prior study, and an LLM-compiled wiki, following Karpathy's proposal, whose linked concept pages cite their sources and are navigated at question time. Five conditions separate representation from context volume: closed-book generation, bounded RAG retrieval, the RAG corpus in full context, bounded wiki navigation, and the full wiki in context. Navigation and retrieval are also evaluated at two token budgets. We evaluate 100 single-topic, cross-topic, and unanswerable questions, scored by an LLM judge for correctness, context recall and groundedness in course material. At a matched token budget the two representations trade places. Wiki navigation is more accurate on questions that link several course topics, 9.96 vs. 9.49 out of 10 with a 95% CI on the difference of 0.24 to 0.73, because it more often brings every needed source into context. RAG retrieval is slightly ahead on single-topic questions, 9.93 vs. 9.73, where wiki summaries can omit details the raw files contain. For instructors, the results favor a compiled, navigable wiki for robust answers that connect across course topics.",
+      "authors": [
+        "Brian Wright"
+      ],
+      "doi": "",
+      "arxiv_id": "2612.02851v1",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Generating Assignments for Domain-Specific Programming Languages with Retrieval-Augmented Generation",
+      "source": "arXiv",
+      "date": "2026-12-01T19:41:04+00:00",
+      "updated": "2026-12-01T19:41:04+00:00",
+      "url": "http://arxiv.org/abs/2612.02668v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02668v1",
+      "abstract": "Large language models (LLMs) can help instructors quickly draft programming assignments, but it can be challenging to ensure that these assignments are fully aligned with course goals, course-specific software, and programming patterns. This is especially true when instructors use pedagogical libraries or teaspoon languages. We investigate the use of retrieval-augmented generation (RAG) to generate assignments based on BRIDGES, a research toolkit and API designed to support the visualization of data structures. Results show that RAG reduces both the iterations needed to produce functional assignments and the hallucination rate, although some hallucinations persist. These preliminary results suggest that RAG may help streamline assignment creation for libraries and languages that are not well represented in LLM training data.",
+      "authors": [
+        "Rahad Arman Nabid",
+        "Jeni Sorathiya",
+        "Stephen MacNeil"
+      ],
+      "doi": "10.1145/3857223.3863002",
+      "arxiv_id": "2612.02668v1",
       "pubmed_id": ""
     },
     {
@@ -641,27 +1151,6 @@
       "pubmed_id": ""
     },
     {
-      "title": "The Curse of Helpfulness: Inverse Scaling Law in Robustness to Distractor Instructions via DistractionIF",
-      "source": "arXiv",
-      "date": "2026-05-28T07:18:15+00:00",
-      "updated": "2026-12-01T12:32:50+00:00",
-      "url": "http://arxiv.org/abs/2605.29491v2",
-      "pdf_url": "https://arxiv.org/pdf/2605.29491v2",
-      "abstract": "Large Language Models (LLMs) are increasingly deployed in agentic and retrieval-augmented generation (RAG) systems, where they must execute user-specified tasks over externally provided reference text. In practice, such context is often unstructured and contaminated with benign but instruction-like semantic noise, such as editorial comments and system traces, which should be treated strictly as data. We introduce DistractionIF, a benchmark designed to evaluate robustness against such distractor instructions in reference text. Across a broad range of models, we observe a consistent inverse scaling phenomenon: larger models are often less robust, with performance dropping by up to 30 points as scale increases. Mechanistically, our perplexity analysis reveals that scaling erodes the probabilistic boundary between robust and distracted behaviors, making models increasingly prone to over-interpreting noise as instructions. To address this, we demonstrate that reinforcement learning, specifically Group Relative Policy Optimization (GRPO), can restore this boundary, improving robustness by up to 15.5% without compromising general instruction-following capability. Our findings highlight a critical instruction-following robustness gap in reference-grounded tasks and establish reinforcement learning as a promising path for enforcing strict data-instruction separation at scale.",
-      "authors": [
-        "Zeli Su",
-        "Zhankai Xu",
-        "Tianlei Chen",
-        "Longfei Zheng",
-        "Xiaolu Zhang",
-        "Jun Zhou",
-        "Wentao Zhang"
-      ],
-      "doi": "",
-      "arxiv_id": "2605.29491v2",
-      "pubmed_id": ""
-    },
-    {
       "title": "Bayesian Graphical Memory for Active Evidence Retrieval in Large Language Models",
       "source": "arXiv",
       "date": "2026-12-01T11:50:48+00:00",
@@ -678,410 +1167,13 @@
       "doi": "",
       "arxiv_id": "2612.01614v1",
       "pubmed_id": ""
-    },
-    {
-      "title": "SEMA-RAG: A Self-Evolving Multi-Agent Retrieval-Augmented Generation Framework for Medical Reasoning",
-      "source": "arXiv",
-      "date": "2026-05-16T18:09:47+00:00",
-      "updated": "2026-12-01T10:26:36+00:00",
-      "url": "http://arxiv.org/abs/2605.17101v3",
-      "pdf_url": "https://arxiv.org/pdf/2605.17101v3",
-      "abstract": "Retrieval-Augmented Generation (RAG) is widely employed to mitigate risks such as hallucinations and knowledge obsolescence in medical question answering, yet its predominantly single-round, static retrieval paradigm misaligns with the multi-stage process of clinical reasoning. This compressed workflow induces two structural deficiencies: question-to-query translation often lacks clinically grounded semantic interpretation, and retrieval lacks iterative sufficiency feedback, making it difficult to form reliable evidence chains. We argue that both issues stem from a deeper cause: overloading a single reasoning chain with heterogeneous tasks of interpretation, exploration, and adjudication. The remedy is to reconstruct the workflow via task decoupling and dynamic multi-round exploration. To this end, we propose SEMA-RAG, a Self-Evolving Multi-Agent RAG framework for medical question answering, which assigns these roles to three specialist agents: the Interpreter Agent for clinical schema interpretation, the Explorer Agent for sufficiency-driven self-evolving retrieval, and the Arbiter Agent for evidence adjudication and answer selection. Across five benchmarks and five LLM backbones, SEMA-RAG improves the strongest baseline by +6.46 accuracy points on average, measured per backbone. Our code is publicly available at https://github.com/cheryyy710/SEMA-RAG.",
-      "authors": [
-        "Yongfeng Huang",
-        "Ruiying Chen",
-        "James Cheng"
-      ],
-      "doi": "",
-      "arxiv_id": "2605.17101v3",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Retrieval Fairness vs. Generation Fairness: An Analysis with Fair Ranking Data from NTCIR and TREC",
-      "source": "arXiv",
-      "date": "2026-12-01T09:11:17+00:00",
-      "updated": "2026-12-01T09:11:17+00:00",
-      "url": "http://arxiv.org/abs/2612.01339v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.01339v1",
-      "abstract": "Fairness in Information Retrieval (IR) is typically evaluated over retrieved rankings, but Retrieval-Augmented Generation (RAG) changes how retrieved information is ultimately presented to users. Recent work has shown that generation-stage fairness can differ from retrieval-stage fairness, yet it remains unclear whether fairness relationships among retrieval runs are preserved after generation. We study this question using participant runs from the NTCIR FairWeb-1/2 tasks and the TREC 2021/2022 Fair Ranking tracks. Using the Group Fairness and Relevance (GFR) framework, we measure group fairness (GF) at both the retrieval and generation stages across 14 open-source generators from five model families. Topics with higher retrieval-stage GF generally have higher generation-stage GF, but generation-stage GF is lower on average across all datasets. Moreover, generation can change the fairness-based ordering of retrieval runs, such that a run that is fairer at retrieval is not always fairer after generation. The retrieval--generation GF gap also varies with model size, but larger models do not consistently yield smaller gaps. These findings show that retrieval-stage fairness alone is insufficient to characterize the fairness of RAG outputs.",
-      "authors": [
-        "Hanpei Fang",
-        "Sijie Tao",
-        "Tetsuya Sakai"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.01339v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Hybridizing Large Language Models and Ontologies for the Automated Generation of XR Learning Scenarios",
-      "source": "arXiv",
-      "date": "2026-12-01T08:59:34+00:00",
-      "updated": "2026-12-01T08:59:34+00:00",
-      "url": "http://arxiv.org/abs/2612.01304v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.01304v1",
-      "abstract": "The growing adoption of eXtended Reality (XR) in the field of training has sparked interest in automating the creation of pedagogically grounded, semantically structured learning scenarios in order to overcome the technical limitations of users who do not have programming skills. As existing authoring tools often fall short of meeting the needs of educators, however the emergence of generative Artificial Intelligence (GenAI), when combined with structured data such as knowledge graphs and ontologies, offers a promising path toward the automated generation of XR learning scenarios prior to activity implementation. To investigate how this process can be conducted effectively, this study explores the hybridization of Large Language Models (LLMs) and ontologies as a means to automatically generate knowledge graphs tailored to XR training use cases. We compare three approaches, prompt engineering, retrieval-augmented generation, and fine-tuning, using structured prompts about the description of the learning context and a brief description of the output expectation. The generated ontologies are evaluated qualitatively (based on domain-specific modeling criteria). The results suggest retrieval-augmented generation improves semantic fidelity and structural coherence, with implications for AI-assisted authoring tools in immersive learning environments.",
-      "authors": [
-        "Gabrielle Caneval",
-        "Alex Gabriel"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.01304v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "CARVE: Efficient Cache-Fused RAG with Task-Aware Recomputation and KV-Scaling",
-      "source": "arXiv",
-      "date": "2026-12-01T08:49:35+00:00",
-      "updated": "2026-12-01T08:49:35+00:00",
-      "url": "http://arxiv.org/abs/2612.01288v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.01288v1",
-      "abstract": "Retrieval-augmented generation (RAG) improves LLM generation quality by incorporating retrieved context into prompts. However, full-prompt prefill, which processes the complete RAG prompt, becomes increasingly expensive as the retrieved context grows, increasing time-to-first-token (TTFT). Existing systems reduce this cost by prefilling retrieved chunks independently and stitching their cached KV states at request time, but this omits cross-chunk interactions. Recent systems partially repair these interactions through token-level selective recomputation, recomputing a subset of token positions while reusing the remaining cached KV states. However, such position-wise selection may miss task-relevant cross-chunk interactions. It can also fragment coherent context, while reused content can distract generation. To address these limitations, we present CARVE, a KV-cache reuse system that performs task-aware cross-chunk repair at chunk-pair granularity. CARVE uses Entity-Linked Planner, which consists of an offline entity--chunk graph and an online query-conditioned planner, to identify and recompute task-relevant repair pairs, while Position-Aware KV Scaling is leveraged to scale reused VALUE vectors to reduce the distracting influence of reused content on generation. Chunk reordering and pipelined execution further reduce serving overhead. Across three datasets and five models, CARVE improves F1 over CacheBlend by 4.1 points on average at a comparable recomputation ratio and achieves an 8.71--62.31$\\times$ TTFT speedup over full-prompt prefill.",
-      "authors": [
-        "Yanting Chen",
-        "Shijie Yu",
-        "Leyi Yang",
-        "Honyi Li",
-        "Sen Liu",
-        "Jie Wu"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.01288v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "LLM-driven power system transient stability assessment: From automated simulation to neural architecture design",
-      "source": "arXiv",
-      "date": "2025-11-25T13:05:02+00:00",
-      "updated": "2026-12-01T07:45:56+00:00",
-      "url": "http://arxiv.org/abs/2511.20276v3",
-      "pdf_url": "https://arxiv.org/pdf/2511.20276v3",
-      "abstract": "This paper presents an LLM-driven, end-to-end workflow that addresses the lack of automation and intelligence in power system transient stability assessment (TSA). The proposed agentic framework integrates large language models (LLMs) with a professional simulator (ANDES) to automatically generate and filter disturbance scenarios from natural language, and employs an LLM-driven Neural Network Design (LLM-NND) pipeline to autonomously design and optimize TSA models through performance-guided, closed-loop feedback. On the IEEE 39-bus system, the LLM-NND models achieve 93.71% test accuracy on four-class TSA with only 4.78M parameters, while maintaining real-time inference latency (less than 0.95 ms per sample). Compared with a manually designed DenseNet (25.9M parameters, 80.05% accuracy), the proposed approach jointly improves accuracy and efficiency. Ablation studies confirm that the synergy among domain-grounded retrieval, reasoning augmentation, and feedback mechanisms is essential for robust automation. The results demonstrate that LLM agents can reliably accelerate TSA research from scenario generation and data acquisition to model design and interpretation, offering a scalable paradigm that is readily extensible to other power system tasks such as optimal power flow, fault analysis, and market operations.",
-      "authors": [
-        "Lianzhe Hu",
-        "Yu Wang",
-        "Bikash Pal"
-      ],
-      "doi": "10.1016/j.seta.2026.105129",
-      "arxiv_id": "2511.20276v3",
-      "pubmed_id": ""
-    },
-    {
-      "title": "EGBO: Execution-Grounded Blueprint Optimization via Reinforcement Learning for RAG",
-      "source": "arXiv",
-      "date": "2026-12-01T07:43:49+00:00",
-      "updated": "2026-12-01T07:43:49+00:00",
-      "url": "http://arxiv.org/abs/2612.01200v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.01200v1",
-      "abstract": "Retrieval-augmented generation (RAG) depends on effective use of retrieved evidence. Once evidence availability is fixed, how that evidence is organized becomes a distinct, reasoner-dependent optimization target. We hold retrieved evidence and the downstream reasoner fixed, optimizing only a compact planner that generates structured reasoning blueprints. Useful blueprints are non-unique, making single-reference supervision incomplete, while evaluating each rollout requires costly frozen-reasoner execution. We propose Execution-Grounded Blueprint Optimization (EGBO), an RL framework that decouples one-time execution calibration from repeated policy optimization. Before RL, an SFT-initialized planner samples candidate blueprints for each training question; the frozen reasoner executes each candidate once, and the realized utilities form a static, question-local cache. During RL, question-local similarity matching transfers these cached utilities to new rollouts as an execution-grounded proxy reward, combined with task and structure signals under standard GRPO. This design updates only the planner and requires no additional reasoner calls inside the policy-optimization loop. Across six QA datasets and two frozen reasoners, EGBO achieves the strongest aggregate performance among the evaluated RAG pipelines and improves macro-average EM and F1 over the strictly matched Base-GRPO control under both reasoners. Under controlled HotpotQA distractor injection, EGBO maintains higher answer accuracy and produces shorter complete planner outputs. At ten distractors, automatic reference-alignment diagnostics detect fewer positive distractor references for EGBO than Base-GRPO (0.86 vs. 2.33 per example), with high annotated support-chain retention (0.980 vs. 0.991). These observations concern complete blueprints, which include planner-generated answers as well as structured evidence.",
-      "authors": [
-        "Yujun Lin",
-        "Pengfei Jiao",
-        "Dalin Zhang",
-        "Yuling Wang"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.01200v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "ADMIT: Few-Shot Knowledge Poisoning Attacks on RAG-Based Fact-Checking",
-      "source": "arXiv",
-      "date": "2025-10-11T14:50:40+00:00",
-      "updated": "2026-12-01T07:36:22+00:00",
-      "url": "http://arxiv.org/abs/2510.13842v4",
-      "pdf_url": "https://arxiv.org/pdf/2510.13842v4",
-      "abstract": "Knowledge poisoning injects malicious content into the knowledge base of a Retrieval-Augmented Generation (RAG) system to manipulate its outputs. Prior work often assumes that poisoned passages dominate the retrieved context. In real-world fact-checking, however, systems draw on reliable knowledge sources and are expected to justify their verdicts. To examine whether such systems remain vulnerable under these conditions, we propose ADMIT (ADversarial Multi-Injection Technique), a black-box attack that injects only a few passages into the knowledge base, a setting we call few-shot knowledge poisoning. ADMIT-generated misinformation can mislead fact-checkers even in the presence of credible evidence, with incorrect verdicts also appearing in their justifications. Such misinformation is also textually similar to clean evidence. Extensive experiments on four fact-checking benchmarks show that ADMIT is effective across domains, transfers across LLMs, achieves high recall across retrievers, and remains effective against existing defenses. Our code is available at https://github.com/wuyoscar/ADMIT.",
-      "authors": [
-        "Yutao Wu",
-        "Xiao Liu",
-        "Yinghui Li",
-        "Yifeng Gao",
-        "Yifan Ding",
-        "Jiale Ding",
-        "Xiang Zheng",
-        "Xingjun Ma"
-      ],
-      "doi": "",
-      "arxiv_id": "2510.13842v4",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Mitigating Knowledge Conflicts in Retrieval-Augmented Generation via Inference-Time Representation Editing",
-      "source": "arXiv",
-      "date": "2026-12-01T06:58:53+00:00",
-      "updated": "2026-12-01T06:58:53+00:00",
-      "url": "http://arxiv.org/abs/2612.01132v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.01132v1",
-      "abstract": "Retrieval-Augmented Generation (RAG) has been widely adopted to enable Large Language Models (LLMs) to ground their responses in external knowledge sources. Nonetheless, recent studies show that conflicts between the retrieved external knowledge and the model's parametric knowledge can lead to hallucinatory outputs, and this problem is exacerbated when the retrieved documents contain noise. In this work, we propose Conflict-Aware Representation Editing (CARE), an inference-time representation editing method for improving LLM robustness under noisy knowledge conflict settings. CARE learns a latent editing direction from intermediate representations associated with evidence-aligned and conflict-associated erroneous generations, and uses this direction to mitigate conflict-associated activation patterns during inference. We evaluate CARE across Question Answering (QA) benchmarks and LLMs, showing improvements over retrieval-based and conflict-mitigation baselines, especially under noisy retrieval conditions.",
-      "authors": [
-        "Dahyun Jung",
-        "Jaehyung Seo",
-        "Heuiseok Lim"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.01132v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Benchmarking Small Language Models for Legal Retrieval-Augmented Generation: Structural Validity, Citation Compliance, and Inference Efficiency",
-      "source": "arXiv",
-      "date": "2026-12-01T06:57:58+00:00",
-      "updated": "2026-12-01T06:57:58+00:00",
-      "url": "http://arxiv.org/abs/2612.01130v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.01130v1",
-      "abstract": "Retrieval-augmented generation (RAG) can condition language-model responses on external evidence, but its usefulness in legal settings depends on more than fluent text generation. This study benchmarks five small language models (SLMs) in a local legal RAG pipeline using BM25 retrieval over the FIRE 2019 Artificial Intelligence for Legal Assistance (AILA) corpus and inference through llama.cpp. For each query, the system retrieves prior case documents, constructs a constrained prompt, and evaluates the generated response for structural usability, citation behaviour, and inference efficiency. Citation-grounded response rate is defined as the proportion of queries for which a structurally usable response contains at least one citation to a retrieved document; citation precision separately measures the proportion of extracted citations that refer to retrieved documents. Neither measure verifies whether a cited case substantively supports a legal claim. Qwen2.5-1.5B achieved a structural usability rate of 1.00 but a citation-grounded response rate of 0.16. Llama-3.2-1B achieved a structural usability rate of 0.92 and the highest mean end-to-end throughput (6.21 tokens/s), while Phi-3 Mini Q4 had the highest citation-grounded response rate (0.38) but the greatest mean time to first token (69.11 s). These results show that structural usability, citation behaviour, and inference efficiency are distinct properties of local SLM-based legal RAG. The study provides a controlled comparison under a shared retrieval and generation protocol and highlights the need to evaluate citation behaviour separately from fluency and latency.",
-      "authors": [
-        "Bhavya Yajush Awasthi",
-        "Amit Khaparde"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.01130v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "SPAR: Sparse-space Poisoning Attack on Retrieval-Augmented Generation Systems",
-      "source": "arXiv",
-      "date": "2026-12-01T03:46:45+00:00",
-      "updated": "2026-12-01T03:46:45+00:00",
-      "url": "http://arxiv.org/abs/2612.00859v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.00859v1",
-      "abstract": "Retrieval-Augmented Generation (RAG) mitigates large language model hallucinations and provides up-to-date and domain-specific knowledge by retrieving facts from external databases, but this architecture introduces a severe attack surface for knowledge poisoning. To ensure a more secure deployment of RAG systems, it is crucial to explore the boundaries of the vulnerability. However, existing poisoning attacks suffer from a dilution effect, where co-retrieved clean relevant documents provide factual information that overrides poisoned content during the generation, neutralizing the attack. This forces existing attacks to inject more poisoned documents to remain effective. Beyond the dilution effect, placing poisoned payloads within crowded semantic clusters exposes existing attacks to higher rates of unintended recall, as semantically related but distinct non-target queries frequently fetch these poisoned documents, significantly compromising their stealthiness. We introduce a Sparse-space Poisoning Attack on RAG Systems, an approach that exploits the inherent sparsity of high-dimensional embedding spaces for adversarial RAG poisoning. By isolating these poisoned documents into sparse regions in the embedding space with minimal relevant clean documents, SPAR effectively mitigates the dilution effect while reducing unintended recall. SPAR outperforms baselines by an average of 22% in attack success rate under the highly challenging single-document injection setting and maintains an 8% lead in multi-document settings. Notably, the adversarial payloads demonstrate strong transferability to unseen black-box retrievers. We also evaluate several existing defenses, revealing that SPAR remains highly effective and exposing the need for new defense methods.",
-      "authors": [
-        "Qingyuan Zheng",
-        "Min Ren",
-        "Saihui Hou",
-        "Huijia Wu",
-        "Weidong Liu",
-        "Zhaofeng He"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.00859v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "How Does Soft Context Compression Adapt to New Knowledge? Test-Time Refinement on Top of Supervised Training",
-      "source": "arXiv",
-      "date": "2026-12-01T03:16:35+00:00",
-      "updated": "2026-12-01T03:16:35+00:00",
-      "url": "http://arxiv.org/abs/2612.00825v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.00825v1",
-      "abstract": "Retrieval-augmented generation is particularly important when answering questions that require up-to-date or previously unseen information. Soft context compression represents each retrieved passage with a small set of vectors and can approach raw-passage performance on standard Wikipedia QA benchmarks. However, it remains unclear how well these compressors handle new information and unfamiliar sources. We evaluate compressors on three kinds of new information, namely knowledge updates, newly emerging real-world events, and unfamiliar web sources. Across these settings, compression loses the entities a correct answer needs, and the published PISCO trails its raw-passage reader by 22--28 percentage points, while xRAG shows gaps exceeding 50 points. We compare three approaches to closing this gap, namely additional training on familiar data, supervised training on labeled examples from new data, and test-time refinement. The latter performs a few gradient steps on each passage's stored vectors using the original generator's reconstruction loss, requiring neither labels nor updates to the generator. Increasing familiar-data training by four times improves new-data scores by 6--12 points. Supervised training on new data continues to improve with additional labels, up to 20k questions, while refinement adds a further 2.1--6.8 points at every training scale; training on 1k new-data questions and refining matches training on 5--10k. Wherever compression leaves a gap, refinement recovers about a fifth of it, on familiar and new data alike, and most of this gain traces to the answer's tokens, whose reconstruction gradient is aligned with the reader's QA gradient. Finally, applying refinement to the published PISCO, xRAG, and ICAE recovers 17--57% of the gap on every new-information test set. We release the four test sets we built and our code.",
-      "authors": [
-        "Yu-Chi Lin",
-        "Pin-Zu Li",
-        "Keng-Chi Liu",
-        "Yun-Nung Chen"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.00825v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Tree-Constrained Adaptive Coverage Search for Knowledge Extraction Attacks against Retrieval-Augmented Generation",
-      "source": "arXiv",
-      "date": "2026-12-01T02:54:39+00:00",
-      "updated": "2026-12-01T02:54:39+00:00",
-      "url": "http://arxiv.org/abs/2612.00801v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.00801v1",
-      "abstract": "Retrieval-augmented generation (RAG) enhances the reliability of large language models by grounding their outputs in external knowledge bases. However, the same retrieval interface can be exploited by knowledge extraction attacks (KEAs) to systematically recover sensitive corpus content. Existing KEAs often assume prior knowledge of corpus topics and lack an effective mechanism for balancing broad exploration with focused exploitation, leaving long-tail knowledge poorly covered under limited query budgets. To address these limitations, we propose Tree-Constrained Adaptive Coverage Search (TCACS), a black-box extraction framework that probes a dataset-agnostic taxonomy and uses semantic discrepancies between target and retrieval-free shadow responses to identify corpus-relevant branches. TCACS then performs feedback-aware frontier search, combining structural priors with novelty--redundancy signals to prioritize promising regions and progressively refine saturated nodes. Experiments across three datasets and three commercial RAG backbones show that TCACS achieves the best or tied-best results in 24 of 27 settings, improving the Chunk Recovery Rate by up to 12.07% over the strongest baseline. Its resilience to defenses at different RAG stages further exposes the difficulty of preventing cumulative leakage through natural interactions, highlighting practical privacy risks in deployed RAG systems.",
-      "authors": [
-        "Wenyun Li",
-        "Guiping Cao",
-        "Xiangyuan Lan",
-        "Zheng Zhang"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.00801v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "TabDivER: A Diversity-Enhanced Retrieval Framework for Tabular Foundation Models",
-      "source": "arXiv",
-      "date": "2026-11-27T11:34:11+00:00",
-      "updated": "2026-12-01T02:04:11+00:00",
-      "url": "http://arxiv.org/abs/2611.37302v2",
-      "pdf_url": "https://arxiv.org/pdf/2611.37302v2",
-      "abstract": "Tabular data is one of the most ubiquitous sources of information worldwide, spanning a broad spectrum of domains. The inherent heterogeneity makes generalizing across tables a fundamental bottleneck that has significantly hindered the development of Tabular Foundation Models (TFMs). Recently, in-context learning (ICL) has emerged as a promising solution for TFMs, leveraging a small set of contextual samples to facilitate cross-table inference. Existing ICL-based TFMs generally follow two distinct implementation paradigms: retrieval-augmented models and non-retrieval models. However, both paradigms suffer from extremely severe inherent limitations: retrieval-augmented models become overly reliant on highly homogeneous contexts, while non-retrieval models process the full context indiscriminately. Consequently, the inference pipeline becomes entangled with either informational redundancy or semantic noise. The overall performance of ICL-based TFMs remains critically constrained by the quality of context. To address these challenges, we propose TabDivER, a plug-and-play diversity-enhanced retrieval framework. Specifically, it first constructs a geometry-preserving retrieval space and builds an efficient index for fast candidate retrieval. It then reranks the candidates with a tabular-specific diversity-adaptive component, balancing query similarity with contextual diversity, thereby mitigating distributional bias in the context. Extensive experiments on four established TFMs across three benchmarks (CC18 with 72 tasks, CTR23 with 30 tasks, and Reg_num with 16 tasks) demonstrate that TabDivER consistently improves TFMs' performance on both classification and regression tasks.",
-      "authors": [
-        "Haotian Gu",
-        "Hao Liu",
-        "Jiaying Ma",
-        "Jingjun Wang",
-        "Hanqing Zhang",
-        "Haolong Xiang",
-        "Wei Wang",
-        "Wenwen Gong"
-      ],
-      "doi": "",
-      "arxiv_id": "2611.37302v2",
-      "pubmed_id": ""
-    },
-    {
-      "title": "From Structured Records to Patient Narratives: Preserving Clinical Alignment in LLM-Generated Health Summaries",
-      "source": "arXiv",
-      "date": "2026-10-22T15:58:57+00:00",
-      "updated": "2026-12-01T00:03:40+00:00",
-      "url": "http://arxiv.org/abs/2610.31467v3",
-      "pdf_url": "https://arxiv.org/pdf/2610.31467v3",
-      "abstract": "As wearable and digital health systems increasingly generate longitudinal physiological records, communicating these observations in patient-accessible language remains a significant challenge. Large Language Models (LLMs) offer a promising mechanism for translating structured clinical information into readable narratives, but this process may introduce semantic drift, where clinically precise meaning is distorted during simplification. We present a controlled study of semantic consistency between semi-synthetic menstrual-health records and the patient-facing summaries LLMs generate from them. Evidence-grounding constraints are expressed as prompt instructions and optionally combined with lay-term definitions retrieved via Retrieval-Augmented Generation (RAG). We evaluate alignment with the source record using automatic evaluation metrics based on Natural Language Inference (NLI) and atomic factuality, alongside readability measures. Across three LLMs and 4,500 generated summaries, explicit grounding constraints consistently improve alignment with the source record, particularly uncertainty preservation; faithfulness, evaluated against the record and the retrieved definitions, is generally preserved or improved, while effects on omission remain model-dependent. Improved alignment comes at the cost of increased reading difficulty and more technical language. As the records are semi-synthetic and the metrics are not yet validated against expert judgment, these findings characterize semantic consistency rather than clinical validity. They highlight the need to jointly evaluate faithfulness, uncertainty preservation, and readability when developing patient-facing medical LLM systems.",
-      "authors": [
-        "Bayram Ayadi",
-        "Florian Geissler",
-        "Johanna Schmidhuber"
-      ],
-      "doi": "",
-      "arxiv_id": "2610.31467v3",
-      "pubmed_id": ""
-    },
-    {
-      "title": "GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution",
-      "source": "arXiv",
-      "date": "2026-11-30T20:34:49+00:00",
-      "updated": "2026-11-30T20:34:49+00:00",
-      "url": "http://arxiv.org/abs/2612.00323v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.00323v1",
-      "abstract": "Public map services change over time, and their catalog descriptions often omit the field names and values needed to answer a spatial question. We present GLIMPSE, a system in which large language model agents search a catalog of 730 ArcGIS layers, inspect live schemas, sample stored values, and test filters. A deterministic verifier guides revisions to each spatial query plan. We evaluate GLIMPSE on GeoPlan-Bench, a benchmark of 291 requests, including 255 generated from executed reference plans. On the 286 answerable requests, GLIMPSE achieves execution accuracy ranging from 86.7 to 88.8 percent. A single-pass retrieval-augmented generation baseline achieves 11.2 percent with its original model and 26.6 percent with gpt-5.5. With the same model and dense retriever, accuracy rises from 26.6 to 88.8 percent when agents can inspect and query the services. By contrast, verifier feedback without tools does not significantly improve the original baseline. Removing value sampling reduces accuracy from 87.4 to 72.7 percent for gpt-5.4-mini. On this benchmark, checking what a service actually stores is more useful than revising a plan from error feedback alone.",
-      "authors": [
-        "Marzieh Mehdizadeh",
-        "Nathan Brown",
-        "Ricardo Castro Garcia"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.00323v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience",
-      "source": "arXiv",
-      "date": "2026-11-30T17:19:54+00:00",
-      "updated": "2026-11-30T17:19:54+00:00",
-      "url": "http://arxiv.org/abs/2611.41672v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.41672v1",
-      "abstract": "Vision-language-action (VLA) policies generate actions from current observations, which can be brittle under distribution shift due to the lack of reliable guidance about future interaction outcomes. World models provide such foresight by predicting future states, but add training or test-time cost. Retrieval offers a training-free alternative, yet memory-based methods often reuse recorded actions tied to the original scene geometry, while geometry-aware alternatives typically require heavier 3D perception. We observe that successful trajectories contain two distinct signals: a scene-specific motion path and the relative gripper--object geometry that defines successful interaction. The path may become invalid after scene and position changes, while the relative geometry can remain transferable and serve as a future target even in unseen cases. Based on this insight, we propose RAAG, a training-free framework that augments frozen VLAs with future targets retrieved from successful memories. RAAG retrieves geometrically compatible experience using gripper--object relations, retargets successful relations to the current scene, and gates guidance by policy risk and retrieval reliability. The frozen VLA still determines how to reach these targets, avoiding brittle action reuse. Across five benchmarks, two simulators, and a real robot, RAAG substantially improves frozen VLAs under distribution shifts, raising OpenVLA-OFT's success rate from 24.0% to 69.6% on ManiSkill3 OOD. These gains come with modest inference overhead of 38.6% additional latency on a single GPU and only 3.0 ms on dual GPUs, where retrieval runs in parallel with VLA inference. Code and data are available at https://github.com/JiaqiLi404/RAAG",
-      "authors": [
-        "Jiaqi Li",
-        "Guangming Wang",
-        "Shuntian Zheng",
-        "Zitong Zhang",
-        "Hoang Hai Pham",
-        "Yu Fang",
-        "Sai Gu",
-        "Hesheng Wang",
-        "Yu Guan"
-      ],
-      "doi": "",
-      "arxiv_id": "2611.41672v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Agentic Hybrid RAG for Evidence-Grounded Muon Collider Analysis",
-      "source": "arXiv",
-      "date": "2026-06-09T03:42:50+00:00",
-      "updated": "2026-11-30T16:33:14+00:00",
-      "url": "http://arxiv.org/abs/2606.10381v3",
-      "pdf_url": "https://arxiv.org/pdf/2606.10381v3",
-      "abstract": "Muon collider research spans accelerator physics, detector instrumentation, and high-energy phenomenology, with relevant evidence scattered across a rapidly expanding and heterogeneous body of scientific literature. As high-energy physics (HEP) increasingly explores agent-assisted analysis workflows, efficiently locating, integrating, and verifying scientific evidence becomes an essential capability. While retrieval-augmented generation (RAG) offers a promising framework for scientific question answering, integrating agentic reasoning without compromising retrieval precision remains a key challenge. In this work, we present agentic hybrid RAG, an evidence-grounded RAG framework for muon collider research. The framework combines a hybrid retriever, integrating sparse lexical and dense semantic retrieval, with an agentic reasoning module for query decomposition, evidence expansion, and grounded answer generation. To enable systematic evaluation, we construct the first benchmark for retrieval-augmented scientific question answering in the muon collider domain, comprising a curated literature corpus together with dedicated retrieval and answer-generation benchmarks covering major detector and physics research topics. Extensive evaluation shows that hybrid retrieval provides the strongest retrieval backbone, while agentic reasoning is most effective for controlled evidence expansion and answer synthesis. Built on this principle, agentic hybrid RAG consistently outperforms representative retrieval and RAG baselines in retrieval effectiveness, answer quality, evidence coverage, and factual grounding. Together, the benchmark and framework provide a foundation for evidence-grounded scientific question answering and future HEP analysis agents operating over large-scale scientific literature. The code and benchmarks are publicly available at https://github.com/AItutorialjrb/RAG_muon_JINST.",
-      "authors": [
-        "Ruobing Jiang",
-        "Dawei Fu",
-        "Cheng Jiang",
-        "Tianyi Yang",
-        "Zijian Wang",
-        "Youpeng Wu",
-        "Yong Ban",
-        "Yajun Mao",
-        "Qiang Li"
-      ],
-      "doi": "10.1088/1748-0221/21/11/P11041",
-      "arxiv_id": "2606.10381v3",
-      "pubmed_id": ""
-    },
-    {
-      "title": "PAct: Part-Decomposed Single-View Articulated Object Generation",
-      "source": "arXiv",
-      "date": "2026-02-16T17:45:44+00:00",
-      "updated": "2026-11-30T16:08:33+00:00",
-      "url": "http://arxiv.org/abs/2602.14965v2",
-      "pdf_url": "https://arxiv.org/pdf/2602.14965v2",
-      "abstract": "Articulated objects are central to interactive 3D applications, including embodied AI, robotics, and VR/AR, where functional part decomposition and kinematic motion are essential. Yet producing high-fidelity articulated assets remains difficult to scale because it requires reliable part decomposition and kinematic rigging. Existing approaches largely fall into two paradigms: optimization-based reconstruction or distillation, which can be accurate but often takes tens of minutes to hours per instance, and inference-time methods that rely on template or part retrieval, producing plausible results that may not match the specific structure and appearance in the input observation. We introduce a part-centric generative framework for articulated object creation that synthesizes part geometry, composition, and articulation under explicit part-aware conditioning. Our representation models an object as a set of movable parts, each encoded by latent tokens augmented with part identity and articulation cues. Conditioned on a single image, the model generates articulated 3D assets that preserve instance-level correspondence while maintaining valid part structure and motion. The resulting approach avoids per-instance optimization, enables fast feed-forward inference, and supports controllable assembly and articulation, which are important for embodied interaction. Experiments on common articulated categories (e.g., drawers and doors) show improved input consistency, part accuracy, and articulation plausibility over optimization-based and retrieval-driven baselines, while substantially reducing inference time.",
-      "authors": [
-        "Qingming Liu",
-        "Xinyue Yao",
-        "Shuyuan Zhang",
-        "Yueci Deng",
-        "Guiliang Liu",
-        "Zhen Liu",
-        "Kui Jia"
-      ],
-      "doi": "",
-      "arxiv_id": "2602.14965v2",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Beyond Static GUI Agent: Evolving LLM-based GUI Testing via Dynamic Memory",
-      "source": "arXiv",
-      "date": "2026-11-30T15:46:05+00:00",
-      "updated": "2026-11-30T15:46:05+00:00",
-      "url": "http://arxiv.org/abs/2611.41444v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.41444v1",
-      "abstract": "The development of Large Language Models (LLMs) enables LLM-based GUI testing to interact with graphical user interfaces by understanding GUI screenshots and generating actions, which are widely applied in industry and academia. However, current approaches test each app in isolation, lacking mechanisms for experience accumulation and reuse. This limitation often causes GUI testing approaches to miss deeper exploration and fail to trigger bug-prone functionalities. To address this, we propose MemoDroid, a three-layer memory mechanism that augments LLM-based GUI testing with the ability to evolve through repeated interaction. MemoDroid designs episodic memory to capture functional-level testing traces, reflective memory to summarize issue patterns and redundant behaviors, and strategic memory to synthesize cross-app exploration strategies. These memory layers are dynamically retrieved and injected into LLM prompts at runtime, enabling the agent to reuse successful behaviors, avoid ineffective actions, and prioritize bug-prone paths. We implement MemoDroid as a lightweight plugin, which can be integrated into existing LLM-based GUI testing approaches. We evaluate MemoDroid on real-world apps from 15 diverse app categories. Results show that MemoDroid enhances GUI testing performance across five baselines, with activity and code coverage increasing by 79% - 96% and 81% - 97%, and bug detection improving by 57% - 198%. Ablation studies confirm the contributions of each memory layer. Furthermore, MemoDroid detects 49 new bugs in 200 popular apps, with 35 confirmed fixes and 14 acknowledged by developers, showing its practical value in memory-driven GUI testing.",
-      "authors": [
-        "Mengzhuo Chen",
-        "Zhe Liu",
-        "Chunyang Chen",
-        "Junjie Wang",
-        "Yangguang Xue",
-        "Boyu Wu",
-        "Yuekai Huang",
-        "Libin Wu",
-        "Qing Wang"
-      ],
-      "doi": "10.1109/ASE63991.2025.00135",
-      "arxiv_id": "2611.41444v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Conflict-Aware Retrieval-Augmented Generation: Knowledge Conflict Detection, Reranking, and Adaptive Context Selection",
-      "source": "arXiv",
-      "date": "2026-11-30T15:11:14+00:00",
-      "updated": "2026-11-30T15:11:14+00:00",
-      "url": "http://arxiv.org/abs/2611.41367v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.41367v1",
-      "abstract": "Retrieval-Augmented Generation (RAG) systems retrieve document chunks by semantic similarity alone, with no mechanism to detect when retrieved chunks contradict each other. We extend a conventional PDF-based RAG system with conflict detection at two pipeline stages: at ingestion time, where a new chunk is compared against similar existing chunks by an LLM-as-a-judge and detected conflicts are resolved by the user before the chunk is admitted, and at retrieval time, where conflicts among top-ranked chunks are surfaced as warnings alongside the answer. We also implement two reranking strategies, a point-wise cross-encoder and a list-wise LLM reranker, and a score-cliff rule that sets context length from cross-encoder scores. The ingestion-time judge reaches an F1 of 81.2% on FEVER and 95.0% on SICK sentence pairs. On multi-claim passages its recall holds near 85% while its precision falls from 92% to 82%, on PDF chunk pairs it attains 95.1% precision and 78.7% recall, and it detects 67.4% of real Wikipedia contradictions. Under the standard TREC-DL protocol, with BM25 retrieval over the full MS MARCO collection, both rerankers raise nDCG@10 from 49.1 to 70.6 and are statistically indistinguishable. The score-cliff rule improves context F1 from 0.57 to 0.64 only after recalibration. End to end, on documents with contradictory revisions, the ingestion check cuts contaminated contexts from 85% to 18% of the affected questions, the list-wise reranker outperforms the cross-encoder by 11.6 points of answer accuracy, and the truncation gain does not carry over to answers.",
-      "authors": [
-        "Alaa Zahweh",
-        "Hadi Hasan",
-        "Ali Chehab"
-      ],
-      "doi": "",
-      "arxiv_id": "2611.41367v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "SciChartAlign: Scientific Chart-Message Aligned Dataset and Applications",
-      "source": "arXiv",
-      "date": "2026-11-30T13:51:25+00:00",
-      "updated": "2026-11-30T13:51:25+00:00",
-      "url": "http://arxiv.org/abs/2611.41210v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.41210v1",
-      "abstract": "A scientific chart both represents experimental data and serves as evidence for the message an author draws from it, so a chart, the evidence needed to reconstruct it, and the author-written finding it supports form one unit. Existing resources align only part of that unit: a published chart is paired with a caption, a data table, or code, while the finding it supports is left outside the instance. To align the unit as a whole, we introduce SciChartAlign, a dataset of 4,342 charts from 2,336 published NLP papers that aligns each source chart and caption with a reconstructed data table, executable Python code, rendered chart, visual style metadata, and an author-written finding. Paper-native components are kept distinct from metadata proposed by three multimodal large language models and curated by human experts for visual fidelity and chart-finding consistency. External evaluation reproduces the curated rendered chart with 0.812 accuracy, and 83.19% of non-selected candidate findings are semantically covered by the curated finding. Across chart data extraction, chart explanation, and retrieval-augmented chart-to-code generation, dataset examples improve chart-to-table extraction and caption-style explanation, and retrieving findings together with code attains the highest LLMScore (0.7624) and the lowest execution error rate (0.1295). SciChartAlign thus aligns reproducible visual evidence with author-written messages in published NLP papers.",
-      "authors": [
-        "Hyeonseok Kang",
-        "Hyuk Namgoong",
-        "Jaewon Heo",
-        "Sangkeun Jung"
-      ],
-      "doi": "",
-      "arxiv_id": "2611.41210v1",
-      "pubmed_id": ""
     }
   ],
   "source_statuses": [
     {
       "source": "arXiv",
       "success": true,
-      "count": 51,
+      "count": 56,
       "error": ""
     }
   ]
