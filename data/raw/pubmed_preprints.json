@@ -1,8 +1,443 @@
 {
-  "fetched_at": "2026-12-09T12:39:23.640860+00:00",
+  "fetched_at": "2026-12-10T15:19:02.559256+00:00",
   "query": "(\"pathogenomics\"[Title/Abstract]) OR (\"infectious disease genomics\"[Title/Abstract] OR (infectious[Title/Abstract] AND disease[Title/Abstract] AND genomics[Title/Abstract])) OR (\"pathogen genomics\"[Title/Abstract] OR (pathogen[Title/Abstract] AND genomics[Title/Abstract])) OR (\"microbial genomics\"[Title/Abstract] OR (microbial[Title/Abstract] AND genomics[Title/Abstract])) OR (\"microbial genetics infectious disease\"[Title/Abstract] OR (microbial[Title/Abstract] AND genetics[Title/Abstract] AND infectious[Title/Abstract] AND disease[Title/Abstract])) OR (\"pathogen gene regulation\"[Title/Abstract] OR (pathogen[Title/Abstract] AND gene[Title/Abstract] AND regulation[Title/Abstract])) OR (\"pathogen virulence gene\"[Title/Abstract] OR (pathogen[Title/Abstract] AND virulence[Title/Abstract] AND gene[Title/Abstract])) OR (\"resistance gene pathogen\"[Title/Abstract] OR (resistance[Title/Abstract] AND gene[Title/Abstract] AND pathogen[Title/Abstract])) OR (\"host gene expression infection\"[Title/Abstract] OR (host[Title/Abstract] AND gene[Title/Abstract] AND expression[Title/Abstract] AND infection[Title/Abstract])) OR (\"host response transcriptomics infection\"[Title/Abstract] OR (host[Title/Abstract] AND response[Title/Abstract] AND transcriptomics[Title/Abstract] AND infection[Title/Abstract])) OR (\"pathogen evolution\"[Title/Abstract] OR (pathogen[Title/Abstract] AND evolution[Title/Abstract])) OR (\"pathogen surveillance\"[Title/Abstract] OR (pathogen[Title/Abstract] AND surveillance[Title/Abstract])) OR (\"unknown pathogen discovery\"[Title/Abstract] OR (unknown[Title/Abstract] AND pathogen[Title/Abstract] AND discovery[Title/Abstract])) OR (\"clinical metagenomics\"[Title/Abstract] OR (clinical[Title/Abstract] AND metagenomics[Title/Abstract])) OR (\"metagenomics pathogen detection\"[Title/Abstract] OR (metagenomics[Title/Abstract] AND pathogen[Title/Abstract] AND detection[Title/Abstract])) OR (\"host-pathogen interaction\"[Title/Abstract] OR (host[Title/Abstract] AND pathogen[Title/Abstract] AND interaction[Title/Abstract])) OR (\"infectious disease surveillance\"[Title/Abstract] OR (infectious[Title/Abstract] AND disease[Title/Abstract] AND surveillance[Title/Abstract])) OR (\"pathogen variant tracking\"[Title/Abstract] OR (pathogen[Title/Abstract] AND variant[Title/Abstract] AND tracking[Title/Abstract]))",
-  "count": 91,
+  "count": 107,
   "papers": [
+    {
+      "title": "[A case of 3-methylcrotonyl-CoA carboxylase deficiency due to compound heterozygous variants of MCCC2 gene: Clinical and functional insights].",
+      "source": "PubMed",
+      "date": "2026-12-10T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43052036/",
+      "abstract": "To explore the pathogenic mechanism of an intronic variant of the MCCC2 gene associated with 3-methylcrotonyl-CoA carboxylase deficiency (MCCD) through clinical evaluation and family analysis. Clinical data were retrospectively collected from a male infant with MCCD presented at Gansu Provincial Maternity and Child-Care Hospital in September 2024. Peripheral venous blood samples were collected from the proband and his parents for genomic DNA extraction. Whole exome sequencing (WES) was carried out, and familial segregation was analyzed by Sanger sequencing. Minigene splicing constructs were generated and transfected into cells. Splicing products were analyzed by TA cloning and sequencing to assess the effect of the variant on pre-mRNA splicing. This study was approved by the Medical Ethics Committee of the hospital (Ethics No.: 2023[77]). The proband, a 49-day-old male infant, was referred for evaluation due to abnormal newborn screening results. WES and Sanger sequencing revealed that he has harbored compound heterozygous variants of the MCCC2 gene, including c.836A>T (p.Asp279Val) inherited from his father, and c.384-20A>G, inherited from his mother. Based on guidelines from the American College of Medical Genetics and Genomics (ACMG), the variants were initially classified as likely pathogenic (PM2_Supporting+PP4+PP3_Strong) and of uncertain significance (PM3+PM2_Supporting+PP3+PP4), respectively. Minigene splicing analysis and TA cloning followed by sequencing demonstrated that the c.384-20A>G variant could cause aberrant splicing, generating three transcript types including a wild-type transcript, a transcript with a 19 bp insertion, and a transcript with a 5 bp deletion. The aberrant transcripts could result in frameshifts and premature termination codons. With this additional evidence, the c.384-20A>G variant was reclassified as likely pathogenic (PVS1_Strong+PM3+PM2_Supporting+PP4). This study elucidated the pathogenic mechanism of the c.384-20A>G variant and expanded the mutational spectrum of the MCCC2 gene, which has facilitated the clinical diagnosis and genetic counseling of MCCD.",
+      "authors": [
+        "Yupei Wang",
+        "Jing Zhu",
+        "Xiguo Zhai",
+        "Qinzheng Hou",
+        "Ling Hui"
+      ],
+      "doi": "10.3760/cma.j.cn511374-20251231-00760",
+      "arxiv_id": "",
+      "pubmed_id": "43052036"
+    },
+    {
+      "title": "[Prenatal and postnatal phenotypes of a child with Genitopatellar syndrome due to variant of KAT6B gene and literature review].",
+      "source": "PubMed",
+      "date": "2026-12-10T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43052035/",
+      "abstract": "To explore the clinical information and genetic characteristics of a child with Genitopatellar syndrome (GPS) and summarize relevant findings through a literature review. A child with GPS diagnosed at the Department of Neonatology of Taizhou Hospital in Zhejiang Province in February 2024 was selected as study subject. Clinical data were collected, and trio Whole-exome sequencing (trio-WES) was carried out. Based on guidelines from the American College of Medical Genetics and Genomics (ACMG), the pathogenicity of candidate variant was assessed. Amino acid conservation was analyzed using MEGA, and three-dimensional structures of the wild-type and mutant proteins were predicted and compared using AlphaFold3 and PyMOL. A retrospective analysis was also conducted by searching the PubMed, Wanfang Data Knowledge Service Platform, and China National Knowledge Infrastructure (CNKI) databases for case reports or studies of genetically confirmed GPS. This study was approved by the Medical Ethics Committee of the hospital (Ethics No.: L2024-10-06-01). The patient, a one-day-old male, had presented with genital abnormalities, clubfoot, polycystic kidneys, atrial septal defect, and agenesis of corpus callosum. Increased nuchal translucency and cervical lymphatic hygroma were detected during the first trimester of pregnancy. Trio-WES results revealed that he has harbored a de novo heterozygous c.3696del (p.Glu1233LysfsTer10) frameshift variant in exon 18 of the KAT6B gene (NM_012330.4). The variant was previously unreported, and its frequency in the general East Asian population has not been documented. Based on the ACMG guidelines, the variant was classified as likely pathogenic (evidence criteria including PS, PM, and PP). Protein homologous sequence alignment analysis suggested the variant site to be highly conserved across multiple species. Homology modeling and structural comparison further revealed varying degrees of change in the hydrogen bonding of amino acids adjacent to the variant site and in the two- and three-dimensional structures of the protein. Literature review has identified 19 patients, with the study cohort comprising 16 survivors (10 males, 6 females) and 3 non-survivors (1 male, 2 females). All patients exhibited varying degrees of genital anomalies, facial dysmorphism, corpus callosum dysgenesis, and flexion contractures of the hips and knees (19/19, 100.0%). Developmental delay/intellectual disability was observed in 17 patients (17/19, 89.5%), hydronephrosis/multiple renal cysts in 16 patients (16/19, 84.2%), patellar hypoplasia in 15 patients (15/19, 78.9%), congenital heart disease in 13 patients (13/19, 68.4%), and prenatal abnormalities were detected in 8 patients (8/19, 42.1%). Current management of the disease is primarily supportive and symptomatic, with the most effective measures including oxygen therapy, gastrostomy tube feeding support, and joint corrective surgeries. The c.3696del (p.Glu1233LysfsTer10) variant of the KAT6B gene probably underlay the pathogenesis of GPS in this child. Above finding has expanded the genotypic and phenotypic spectra of this syndrome. GPS may present with increased nuchal translucency accompanied by cystic hygroma during the first trimester. Additionally, the literature review in this study has systematically summarized the prenatal and postnatal phenotypic features, poor prognosis, and current clinical interventions for GPS, which may provide more robust evidence-based support for clinical diagnosis, treatment strategy selection, and prognostic evaluation.",
+      "authors": [
+        "Lingling Hu",
+        "Na Wang",
+        "Weiling Lu",
+        "Haixia He",
+        "Yanfen Ying",
+        "Yicheng Fang",
+        "Bo Shen"
+      ],
+      "doi": "10.3760/cma.j.cn511374-20260121-00035",
+      "arxiv_id": "",
+      "pubmed_id": "43052035"
+    },
+    {
+      "title": "[Clinical and genetic analysis of a patient with Joubert syndrome due to compound heterozygous variants of TCTN1 gene].",
+      "source": "PubMed",
+      "date": "2026-12-10T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43052034/",
+      "abstract": "To investigate the clinical characteristics and genetic etiology of a child with Joubert syndrome due to compound heterozygous variants of the TCTN1 gene. A child diagnosed with Joubert syndrome at the Department of Pediatric Neurology at Northwest Women's and Children's Hospital in August 2021 was selected as study subject. A retrospective study was carried out to collect the clinical data and family history. Peripheral venous blood samples were obtained from the proband and his parents for the extraction of genomic DNA. Whole exome sequencing (WES) was carried out. And candidate pathogenic variants were verified by Sanger sequencing of the familial members. Pathogenicity was rated based on guidelines from the American College of Medical Genetics and Genomics (ACMG). This study was approved by the Ethics Committee of the hospital (Ethics No.: 2021-032). The proband, an 8-month-old male diagnosed with Joubert syndrome, presented with global developmental delay. Brain magnetic resonance imaging revealed the characteristic \"molar tooth sign\". WES revealed that he has harbored compound heterozygous variants of the TCTN1 gene, namely c.959G>A and c.1780+1G>A. Functional analysis using a minigene assay demonstrated that the c.1780+1G>A variant disrupted the canonical splice donor site of intron 13, resulting in skipping of exon 14. The patient received rehabilitation and early developmental intervention. During the follow-up, he has remained clinically stable, and gradual improvement in motor and cognitive development was noted. A systematic literature search identified 11 relevant studies reporting TCTN1-related ciliopathies, involving 14 patients (including the present case). The main clinical features included cerebellar vermis hypoplasia (10/14, 71.4%), polydactyly (6/14, 42.8%), encephalocele (2/14, 14.3%), skin laxity (2/14, 14.3%), and multi-system malformations (1/14, 7.1%), among others, indicating marked phenotypic heterogeneity associated with TCTN1 variants. The compound heterozygous variants of TCTN1 gene probably underlay the pathogenesis of Joubert syndrome in this patient. Above findings have enriched the mutational spectrum of TCTN1 gene and contributed to understanding of the genotype-phenotype correlation for TCTN1-associated ciliopathies.",
+      "authors": [
+        "Dan Li",
+        "Qi Wang",
+        "Xiaofei Zhang",
+        "Libin Wang",
+        "Xiaoge Zhang",
+        "Yun Xie"
+      ],
+      "doi": "10.3760/cma.j.cn511374-20251229-00753",
+      "arxiv_id": "",
+      "pubmed_id": "43052034"
+    },
+    {
+      "title": "Circulating Tumor DNA Profiling Defines Risk Classification in Patients With Ewing Sarcoma: A Report From the Children's Oncology Group and the LEOPARD Study.",
+      "source": "PubMed",
+      "date": "2026-12-10T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42743455/",
+      "abstract": "Identification of discrete risk groups remains a high priority for patients with Ewing sarcoma (EWS). We sought to prospectively validate circulating tumor DNA (ctDNA) as a prognostic factor and develop clinical-molecular risk groups. We conducted a prospective investigator-initiated biology study for patients with localized EWS (LEOPARD) and embedded ctDNA analysis into the North American frontline metastatic study AEWS1221. Eligible patients were younger than 50 years with newly diagnosed EWS. All patients provided a baseline blood sample for analysis, which was subjected to ultralow-pass whole-genome sequencing and hybrid capture panel sequencing for ctDNA quantification, fusion detection, and characterization of STAG2 and TP53 alterations. Serial ctDNA sequencing was conducted on a subset of patients in each study. We tested for associations between ctDNA burden and secondary genomic events, and clinical features and outcomes. One hundred forty patients with localized disease and 255 with metastatic disease provided evaluable pretreatment samples for ctDNA analysis. Elevated baseline ctDNA was associated with stage, tumor size, primary site, indeterminate pulmonary nodules, and metastatic pattern. Elevated pretreatment ctDNA burden was associated with inferior outcomes in patients with localized (n = 140, hazard ratio [HR] = 2.36, P = .032) and metastatic disease (n = 255, HR = 2.15, P = .001). Patients with metastatic disease and TP53 variants and/or persistent on-therapy ctDNA had dismal outcomes. Patients with localized disease, low ctDNA, small tumors, and favorable genomics had no events and constitute a novel low-risk group. Among patients with metastatic disease, those with lung-only disease, low ctDNA, and favorable genomics represent an intermediate-risk group. This study prospectively validates pretreatment ctDNA burden as prognostic in EWS. Risk groups that integrate ctDNA burden with clinical-molecular features differentiate patients with low-, intermediate-, and high-risk disease.",
+      "authors": [
+        "David S Shulman",
+        "Kelly Klega",
+        "Nan Chen",
+        "Allen Buxton",
+        "Elliot Gohn",
+        "Sarah Sexton",
+        "Catherine Clinton",
+        "Mohammad Tanhaemami",
+        "Carrie Cibulskis",
+        "Edwin Choy",
+        "Thomas Cash",
+        "Kris Ann P Schultz",
+        "Leo Mascarenhas",
+        "Rochelle Bagatell",
+        "Christopher Kuo",
+        "Brian K Turpin",
+        "Bhuvana A Setty",
+        "Bradley D DeNardo",
+        "Douglas S Hawkins",
+        "Michael W Bishop",
+        "Avanthi Tayi Shah",
+        "Luke D Maese",
+        "Julia L Glade Bender",
+        "Damon Reed",
+        "Mark D Krailo",
+        "Natalie DelRocco",
+        "Wendy B London",
+        "Katherine A Janeway",
+        "Steven G DuBois",
+        "Brian D Crompton"
+      ],
+      "doi": "10.1200/JCO-26-00285",
+      "arxiv_id": "",
+      "pubmed_id": "42743455"
+    },
+    {
+      "title": "Detection of Zoonotic Leptospira spp. in Small Mammals From the Iberian Peninsula.",
+      "source": "PubMed",
+      "date": "2026-12-09T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161566/",
+      "abstract": "Small mammals, including rodents and insectivores, occupy diverse natural and artificial environments across the globe and can act as reservoirs for numerous zoonotic pathogens. Synanthropic species are of particular concern because their close association with human habitats increases the likelihood of pathogen transmission to humans and domestic animals. Among these pathogens are Leptospira spp. and several zoonotic viruses, including Old World arenaviruses, orthohantaviruses and hepeviruses. Despite their relevance to public health, data on the occurrence of these pathogens in small mammals from the Iberian Peninsula remain limited. Small mammals were collected in Portugal and Spain. In Portugal, 43 small mammals were captured: 23 in the district of Porto in 2023, and 20 in the district of Beja in 2022. In Spain, 164 small mammals were captured across 11 provinces between 2003 and 2014. All animals from Porto and Spain were screened for Leptospira spp. DNA using a LipL32 real-time polymerase chain reaction (PCR), then identified molecularly through sequencing of the secY gene and multilocus sequence typing (MLST). Subsets of these individuals were screened for zoonotic viruses, including Old World (OW) arenaviruses (e.g., lymphocytic choriomeningitis virus) (n = 75), orthohantaviruses (n = 43) and hepeviruses (n = 36), by broad-spectrum reverse transcription-polymerase chain reaction (RT-PCR) assays. Among the 23 animals captured in Porto, Leptospira spp. DNA was detected in three animals (13.0%; 95% confidence interval, CI: 2.8-33.6). Sequence analysis identified two zoonotic species: L. kirschneri sequence type (ST) 117 in a house mouse (Mus musculus) and an Algerian mouse (Mus spretus), and L. borgpetersenii ST149 in a wood mouse (Apodemus sylvaticus). In the Spanish samples, Leptospira DNA was detected in 15 individuals (9.1%; 95% CI: 5.21-14.64), comprising 11 wood mice, two Algerian mice and two greater white-toothed shrews (Crocidura russula). Sequencing of the secY gene identified three samples (two wood mice and one Algerian mouse) as L. borgpetersenii, two of which (one wood mouse and one Algerian mouse) were further assigned by MLST to ST149. None of the other tested pathogens were detected in any animal from Portugal or Spain. The detection of two zoonotic Leptospira species highlights the potential zoonotic risks associated with rodents and shrews and their roles as pathogen reservoirs. While these findings should be interpreted in light of the study limitations, they underscore the need for more comprehensive pathogen screening and strengthened public health surveillance systems to better assess and mitigate the potential risk of zoonotic transmission from these animals on the Iberian Peninsula.",
+      "authors": [
+        "Andreia V S Cruz",
+        "Calvin Mehl",
+        "Joana Mateus",
+        "Jesús T García",
+        "David González-Barrio",
+        "Pedro P Olea",
+        "Francisco Ruiz-Fons",
+        "Anna Obiegala",
+        "Martin Pfeffer",
+        "Kathrin Jeske",
+        "Olayide Abraham Adeyemi",
+        "Juan José Luque-Larena",
+        "João Queirós",
+        "João R Mesquita",
+        "Rainer G Ulrich"
+      ],
+      "doi": "10.1111/zph.70111",
+      "arxiv_id": "",
+      "pubmed_id": "43161566"
+    },
+    {
+      "title": "Pathogen viability in respiratory aerosols of chronic respiratory diseases: a systematic review and meta-analysis.",
+      "source": "PubMed",
+      "date": "2026-12-09T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160789/",
+      "abstract": "Respiratory pathogen transmission via bioaerosols is increasingly recognised; however, reported detection rates vary widely. This review examines pathogen detection in bioaerosols as no prior synthesis has generated pooled estimates across chronic respiratory diseases or compared sampling methodologies. Following Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020, we searched PubMed, Embase, Cochrane Central Register of Controlled Trials (CENTRAL) and Web of Science from inception to 14 October 2025 and included studies of patients with chronic respiratory disease using standardised respiratory aerosol sampling and reporting pathogen positivity by culture or viability-based methods. Pooled proportions were estimated using random-effects meta-analysis with generalised linear mixed models, with prespecified subgroup analyses by disease and sampling method. Of 3808 records identified, 45 studies met inclusion criteria. Subgroup analyses demonstrated substantial methodological heterogeneity. In tuberculosis, respiratory aerosol sampling chamber studies (six studies; 283 participants) yielded 88% positivity (95% CI 71% to 95%; I²=86.9%), whereas cough aerosol culture studies (nine studies; 1021 participants) yielded 36% positivity (95% CI 26% to 48%; I²=84.0%). In cystic fibrosis (CF), pooled positivity (nine studies; 194 participants) was 75% (95% CI 55% to 88%; I²=71.0%); detection of any viable pathogen prior to CF transmembrane conductance regulator modulator (CFTRm) use was 83.0% vs 37.3% in CFTRm era (p<0.001). Risk of bias was high in 22/45 studies, with some concerns in 23/45. Respiratory pathogen bioaerosol detection is strongly method-dependent. Culture-based approaches generally yielded lower pathogen positivity than metabolic viability-based methods, although differences in sampling and detection limit direct comparisons. Standardised bioaerosol sampling and detection methods are needed to improve characterisation of airborne pathogen release and inform future transmission research. CRD420251107473.",
+      "authors": [
+        "George Tay",
+        "Nathan Chan",
+        "Mark Jones",
+        "Justin Clark",
+        "Rachel M Thomson",
+        "David W Reid",
+        "Lidia Morawska",
+        "Scott C Bell"
+      ],
+      "doi": "10.1136/bmjresp-2026-004555",
+      "arxiv_id": "",
+      "pubmed_id": "43160789"
+    },
+    {
+      "title": "Ensemble Learning for Predicting Multidrug-Resistant Organism Positive Detection in a Psychiatric Hospital: A 5-Year Retrospective Study.",
+      "source": "PubMed",
+      "date": "2026-12-09T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160602/",
+      "abstract": "The unique environment of psychiatric hospitals poses a high burden of multidrug-resistant organism (MDRO) detection among culture-tested inpatients. This study aimed to describe MDRO epidemiology and to develop an internally evaluated model for predicting MDRO-positive status in eligible culture-positive patient records. This retrospective study (2020-2024) at a tertiary psychiatric hospital defined the outcome as MDRO-positive detection during the qualifying culture episode, not clinically adjudicated infection or colonization. Random Forest, Gradient Boosting Trees, XGBoost, AdaBoost, and an equal-weight soft-voting ensemble were developed using demographic, clinical, specimen, and microbiological variables available at pathogen identification, before antimicrobial susceptibility testing (AST) results. Model performance was evaluated using discrimination metrics on an internal test set; calibration and external validation require further assessment. Among 66,182 admissions, the overall MDRO detection rate was 40.15%, with carbapenem-resistant Acinetobacter baumannii (CR-AB) being the most prevalent. Carbapenem-resistant Klebsiella pneumoniae (CR-KP) showed the most significant increase, rising 15.14-fold over the five-year period (P < 0.05). In the internal test set, the soft-voting ensemble achieved an AUC of 0.683 (95% CI: 0.628-0.738), sensitivity of 75.8%, and specificity of 52.3%, indicating moderate discrimination. Age, clinical diagnosis, and detected pathogen type were the leading Random Forest importance variables. The internally validated model exhibited moderate discrimination and high sensitivity for MDRO-positive detection among culture-positive records. It should be interpreted as a post-species-identification, pre-AST clinical decision-support tool rather than a validated early admission screening instrument. Prospective calibration, external multicenter validation, and models using only pre-culture predictors are required before clinical deployment.",
+      "authors": [
+        "Jing DU",
+        "Qiwen Li",
+        "Lei Cheng",
+        "Chunchen Yi",
+        "Xin Jiang",
+        "Gang Qing",
+        "Xin Liu",
+        "Mi Yang"
+      ],
+      "doi": "10.1016/j.jgar.2026.11.017",
+      "arxiv_id": "",
+      "pubmed_id": "43160602"
+    },
+    {
+      "title": "The hemolysin-associated TH locus of Vibrio mimicus contributes to splenic ferroptosis in yellow catfish through iron dyshomeostasis and lipid peroxidation.",
+      "source": "PubMed",
+      "date": "2026-12-09T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160579/",
+      "abstract": "Vibrio mimicus is an important bacterial pathogen in yellow catfish (Pelteobagrus fulvidraco), and the spleen is a major target organ during infection. However, the host cell death mechanisms underlying splenic injury remain unclear. Here, we investigated whether the hemolysin-associated TH locus contributes to ferroptosis-related splenic injury in yellow catfish infected with V. mimicus. Yellow catfish were challenged with the V. mimicus SCCF01 strain, the TH locus deletion mutant (ΔTH), and the complemented strain (ΔTH::TH). Splenic injury and ferroptosis-related changes were assessed by transmission electron microscopy, iron detection, redox and lipid peroxidation assays, propidium iodide-based cell death analysis, and and immunohistochemical detection of ACSL4. The involvement of ferroptosis was further assessed using pharmacological modulation with the ferroptosis inducer Erastin and the inhibitor Liproxstatin-1 (Lip-1). In parallel, spleen transcriptomics, untargeted lipidomics, integrated multi-omics analysis, RT-qPCR, and western blotting were performed. SCCF01 infection caused marked splenic injury, accompanied by mitochondrial damage, iron accumulation, redox imbalance, enhanced lipid peroxidation, impaired antioxidant defence, and ferroptosis-associated molecular changes. These alterations were attenuated in the ΔTH group and largely restored in the ΔTH::TH group. Pharmacological modulation under infection conditions further affected these responses, supporting the involvement of ferroptosis in splenic pathology. Multi-omics analyses showed that the TH locus was associated with dysregulation of pathways involved in iron homeostasis, redox regulation, and polyunsaturated lipid metabolism, thereby increasing susceptibility to ferroptosis. Collectively, these results suggest that ferroptosis is involved in the splenic injury caused by V. mimicus infection in yellow catfish, and that the hemolysin-associated TH locus contributes to splenic immunopathology by promoting iron dyshomeostasis and lipid peroxidation.",
+      "authors": [
+        "Jiao Wang",
+        "Kun Peng",
+        "Qibin Jiang",
+        "Ping Ouyang",
+        "Xiaoli Huang",
+        "Defang Chen",
+        "Yang Feng",
+        "Yi Geng"
+      ],
+      "doi": "10.1016/j.fsi.2026.111867",
+      "arxiv_id": "",
+      "pubmed_id": "43160579"
+    },
+    {
+      "title": "Beyond the black box: A calibrated, gene-centric pipeline for high-precision ciprofloxacin resistance prediction in Salmonella enterica.",
+      "source": "PubMed",
+      "date": "2026-12-09T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160386/",
+      "abstract": "The transition from traditional methods to genomic-based antimicrobial susceptibility testing (AST) for Salmonella requires models that are biologically interpretable, clinically calibrated, and discriminative. This study analyzed 8759 Salmonella isolates from the NCBI Pathogen Detection database, to predict ciprofloxacin resistance through two distinct computational architectures: an alignment-free, agnostic k-mer hashing model and a feature-engineered gene-based model (Logistic Regression, Random Forest, and XGBoost). Methodological auditing revealed a theoretical collision probability of 100% when 10 million unique k-mers are mapped into a 16.7 million (2 24 ) feature space via MurmurHash3, this caused substantial aliasing (44.9% of k-mer colliding) and zero stable features under this configuration. In comparison, the gene-based models demonstrated superior performance, with XGBoost achieving a Receiver Operating Characteristic Area Under the Curve (ROC AUC) of 0.989, while Random Forest achieved the highest average precision (0.955) and F1-score (0.943). Furthermore, to ensure clinical reliability, post-hoc Isotonic Regression was applied, this reduced the mean test-set Brier Score across all models to 0.0063 post-calibration (0.0059 RF, 0.0065 XGBoost, 0.0066 LR; down from 0.0471 for uncalibrated XGBoost). Explainability analysis using SHAP identified the gyrA_D87Y mutation as the primary indicator of resistance with an XGBoost gain importance of 0.887, while an inverse relationship with aph(3″)-Ib reflected lineage and plasmid structure rather than proven collateral sensitivity. However, LOSO validation revealed a significant performance decay in clonal, human-restricted lineages such as S. Typhi, showcasing Phylogenetic Leakage as the primary barrier to universal generalization. These findings demonstrate that while gene-based models provide high-fidelity AMR prediction, future frameworks will require broader resistance-determinant coverage and lineage-aware validation before clinical stewardship deployment.",
+      "authors": [
+        "Hevar N Barznji"
+      ],
+      "doi": "10.1016/j.mimet.2026.107800",
+      "arxiv_id": "",
+      "pubmed_id": "43160386"
+    },
+    {
+      "title": "Toward realistic metagenome simulation at terabase scale.",
+      "source": "PubMed",
+      "date": "2026-12-09T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160169/",
+      "abstract": "Benchmarking metagenomic tools remains challenging because the true composition of natural microbial communities is rarely known. Bushnell et al. 1 introduce RandomReadsMG, a simulator that generates realistic, terabase-scale synthetic metagenomic datasets, and demonstrate its utility for experimental design and systematic benchmarking, particularly for pathogen detection and genome recovery.",
+      "authors": [
+        "Hoon Je Seong"
+      ],
+      "doi": "10.1016/j.xgen.2026.101452",
+      "arxiv_id": "",
+      "pubmed_id": "43160169"
+    },
+    {
+      "title": "Calcium channels in plant immunity: from resistance to cell death.",
+      "source": "PubMed",
+      "date": "2026-12-09T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159731/",
+      "abstract": "Plants rely on a two-tiered immune system, pattern-triggered immunity (PTI) and effector-triggered immunity (ETI) in which calcium ions (Ca2+) serve as central second how a sophisticated array of downstr messengers, translating pathogen perception into precise intracellular Ca2+ signatures. This review distinguishes between the transient, often oscillatory Ca2+ signatures of PTI, mediated by reversible channels including cyclic nucleotide-gated channels (CNGCs) and ionotropic glutamate-like receptors (GLRs), and the sustained, massive Ca2+ influxes of ETI, driven by irreversible, oligomeric resistosome channels. We explore eam sensors decode these specific Ca2+ signatures by interpreting signal amplitude, kinetics, and spatial localization through coincidence-detection mechanisms, ensuring signaling specificity. Furthermore, we discuss the structural architectures and activation mechanisms of both canonical reversible channels and non-canonical irreversible conduits, highlighting how their electrophysiological properties determine cell fate between defense and programmed cell death. Finally, the review discusses the translation of this mechanistic knowledge into agricultural innovation, proposing strategies such as engineering synthetic calcium channels with tunable properties, deploying pathogen-inducible expression systems, and fine-tuning signaling pathways to achieve durable disease resistance without compromising crop yield.",
+      "authors": [
+        "Ran Wang",
+        "Lin Wang",
+        "Zhifu Han",
+        "Jijie Chai"
+      ],
+      "doi": "10.1093/plphys/kiag891",
+      "arxiv_id": "",
+      "pubmed_id": "43159731"
+    },
+    {
+      "title": "Shape engineered gold nanoparticle platforms for specific and sensitive detection of bacterial infections.",
+      "source": "PubMed",
+      "date": "2026-12-09T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159461/",
+      "abstract": "Rapid and precise identification of bacterial pathogens is crucial for timely infection management and for reducing the inappropriate use of broad-spectrum antibiotics. However, conventional culture-based detection methods are time-consuming, and molecular and immunological techniques often require specialized equipment, trained personnel, and pathogen-specific reagents. This review summarizes the development and applications of gold-based nanostructures in bacterial infection detection. Shape-engineered gold nanoparticles (AuNPs) offer promising alternatives for rapid, sensitive, and cost-effective diagnostics due to their multifunctional properties, including, chemical stability, and tunable localized surface plasmon resonance. Variations in particle geometry influence optical absorption and scattering as well as electromagnetic-field enhancement. These physical properties determine surface accessibility, bacterial interactions, and overall sensing performance of gold nanoparticles. Further functionalization with antibodies, aptamers, peptides, bacteriophages, antibiotics, or polymers allows these nanostructures to selectively recognize bacterial cells, toxins, nucleic acids, and infection-associated biomarkers. Highly sensitive and rapid point of care detection can also be achieved by the integration of nanoparticles into colorimetric, fluorescence, surface-enhanced Raman scattering, electrochemical, photoacoustic, and multimodal sensing platforms. The main challenges for clinical trials include barriers to nanoparticle reproducibility, biosafety, large-scale manufacturing, and regulatory approval. These limitations are potentially addressable through standardized synthesis, robust surface engineering, and validation in clinically relevant samples.",
+      "authors": [
+        "Prachi Srivastava",
+        "Niloufar Farid",
+        "Saima Islam",
+        "Nethra Madhav",
+        "Aviv Hargil",
+        "Ehsan Heidari",
+        "Md Emranul Karim",
+        "Yashica Sharma",
+        "Jonathan M Grasman",
+        "Arya Khosravi",
+        "Maryam Hajfathalian"
+      ],
+      "doi": "10.1080/17435889.2026.2772087",
+      "arxiv_id": "",
+      "pubmed_id": "43159461"
+    },
+    {
+      "title": "The cultivated megaphage bridges metagenomic dark matter and cellular life.",
+      "source": "PubMed",
+      "date": "2026-12-09T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159255/",
+      "abstract": "An increasing number of megaphages are being assembled from metagenomic data. Yet, their biology remains elusive due to the lack of cultivated representatives. Here, we present the megaphage isolate FKy-1, which infects a freshwater Flavobacterium species. Cryo-electron microscopy revealed that FKy-1 forms myovirus-like particles with a distinctive capsid geometry and complex collar, tail, and baseplate structures. It carries a nearly 647-kilobase-pair (kbp) double-stranded DNA genome encoding more than 1,000 predicted ORFs. Functional genomic analysis indicates an expanded capacity for host takeover by a diverse repertoire of metabolism-associated, transcription-, and translation-related genes, including ribosomal protein genes. Comparative genomics identified 63 core proteins shared between FKy-1 and metagenome-derived megaphages, highlighting conserved features and providing a foundation for investigating common adaptive strategies. Overall, the experimentally tractable FKy-1 represents a valuable model for linking genetic dark matter to biological function and enables mechanistic studies on megaphage infection biology and their roles in natural environments.",
+      "authors": [
+        "Karyna Karneyeva",
+        "Sebastian Kokko",
+        "Emmanuelle Neumann",
+        "Leandro F Estrozi",
+        "Guy Schoehn",
+        "Hanna M Oksanen",
+        "Elina Laanto"
+      ],
+      "doi": "10.1016/j.celrep.2026.118453",
+      "arxiv_id": "",
+      "pubmed_id": "43159255"
+    },
+    {
+      "title": "From Developmental Arrest to Genomic Chaos: How Genomic Alterations Shape Tumor Behavior and Prognosis in Rhabdomyosarcoma Ewing Sarcoma and Osteosarcoma.",
+      "source": "PubMed",
+      "date": "2026-12-09T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158936/",
+      "abstract": "Genomic alterations are increasingly incorporated into the diagnosis and classification of pediatric sarcomas, yet their prognostic significance is often presented as a list of favorable and unfavorable biomarkers. This review examines why particular genomic alterations influence clinical outcome, using rhabdomyosarcoma, Ewing sarcoma, and osteosarcoma as contrasting models linking molecular change to malignant capability. In rhabdomyosarcoma, PAX3/7::FOXO1, MYOD1 mutation, and TP53 loss illustrate how disruption of developmental identity, differentiation, and genomic surveillance can define aggressive disease. In Ewing sarcoma, EWSR1::ETS establishes the malignant transcriptional state, whereas recent molecular characterization of patients treated on prospective trials supports STAG2 mutation as an adverse prognostic biomarker in localized disease. Osteosarcoma represents a contrasting genomic architecture characterized by TP53 and RB pathway disruption, extensive structural variation, and marked heterogeneity; recent studies increasingly support MYC amplification and high MYC expression as adverse prognostic features. Across pediatric sarcomas, prognosis is influenced not simply by the number or identity of genomic alterations, but by the biological capabilities they create. Developmental arrest, autonomous proliferation, tolerance of genomic damage, chromosomal instability, and evolutionary adaptability under treatment selection provide a mechanistic framework for interpreting prognostic genomics and distinguishing biologically important alterations from clinically useful biomarkers.",
+      "authors": [
+        "Oz Mordechai"
+      ],
+      "doi": "10.1007/s11912-026-01872-6",
+      "arxiv_id": "",
+      "pubmed_id": "43158936"
+    },
+    {
+      "title": "Integrated metagenomic and culture-based genomic analysis reveals antimicrobial resistance determinants and virulence-associated features in blood clams.",
+      "source": "PubMed",
+      "date": "2026-12-09T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158733/",
+      "abstract": "Blood clams (Tegillarca granosa) are widely consumed in southeastern coastal China, often after minimal cooking, yet their associated pathogens, antimicrobial resistance genes (ARGs), virulence factor genes (VFGs), and culturable bacterial hosts remain poorly characterized. We collected 20 market-sourced blood clam samples from Wenzhou, China, and performed an integrated analysis combining culture-based genomics with exploratory shotgun metagenomic profiling. Due to insufficient DNA quantity and degradation identified during pre-sequencing quality assessment, only two samples generated qualified metagenomic datasets for downstream community-level analyses, while whole-genome sequencing was performed on 19 representative strains from 100 culturable isolates. This workflow identified several potential foodborne or opportunistic bacterial taxa, including Aeromonas hydrophila, Photobacterium damselae, and Vibrio parahaemolyticus. Functional profiling revealed diverse resistance-associated genes and virulence-associated genes, including ARG and VFG records, while strain-resolved analysis identified clinically relevant resistance determinants such as bla IMP-15 , bla CTX-M-15 , tmexC3-tmexD2-TOprJ3, qnrVC1, and secretion system-associated genes. In particular, Pseudomonas khazarica XH-024 and Vibrio alginolyticus XH-052 were identified as culturable isolates carrying clinically relevant resistance-associated determinants and virulence-associated genes related to biofilm formation, motility, adhesion, and secretion systems. Notably, the tmexC3-tmexD2-TOprJ3 region in P. khazarica XH-024 showed high sequence-level synteny with a Pseudomonas aeruginosa plasmid-derived reference region from a clinical blood isolate, suggesting the presence of a conserved resistance-associated genetic context. Overall, blood clams can harbor diverse microbial communities, ARGs/VFGs, mobile genetic elements, and culturable bacteria carrying clinically relevant resistance-associated determinants and virulence-associated features, highlighting the potential food safety relevance of these findings and the need for systematic surveillance of filter-feeding bivalves.",
+      "authors": [
+        "Yuhan Guan",
+        "Jinchen Xie",
+        "Yingda Jin",
+        "Zhikang Sun",
+        "Wenqin Li",
+        "Shengda Wu",
+        "Feifei Lin",
+        "Xinya Huang",
+        "Mengdan Shao",
+        "Wanchun Shao",
+        "Mo Zhuo",
+        "Xing Hu",
+        "Lianwei Ye"
+      ],
+      "doi": "10.1007/s00203-026-05307-5",
+      "arxiv_id": "",
+      "pubmed_id": "43158733"
+    },
+    {
+      "title": "Koi carp rhabdovirus, a novel Scophrhavirus , exhibits distinctive replication, temperature-dependent pathogenicity, and transmission potential.",
+      "source": "PubMed",
+      "date": "2026-12-09T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158465/",
+      "abstract": "Koi carp ( Cyprinus carpio koi) are economically important ornamental fish and are increasingly affected by emerging viral diseases. However, the expanding diversity of fish rhabdoviruses remains incompletely characterized, limiting our understanding of the extent to which fundamental features of rhabdovirus replication, pathogenesis, host adaptation, and transmission vary across divergent members of the family. Here, we isolated and characterized koi carp rhabdovirus (KCRV), a novel member of the genus Scophrhavirus , from diseased koi carp associated with a severe outbreak. KCRV exhibited typical bullet-shaped morphology but displayed distinctive biological properties. In EPC cells, extracellular infectious virus production increased markedly at approximately 9 h post-infection, while transmission electron microscopy revealed virus-like particles within cytoplasmic vesicles. Experimental infection reproduced key clinical signs and pathological features observed in naturally diseased koi carp. Notably, KCRV pathogenicity was strongly influenced by water temperature, with cumulative mortality reaching 60% at 28°C compared with 10% at 18°C. Infection was further characterized by severe ascites and preferential enrichment of viral RNA in intestinal tissues. KCRV also established productive infection in zebrafish and spread horizontally between fish, while viral detection in progeny of infected adults suggested potential vertical transmission. In addition, KCRV was detected in 36% of 130 samples collected from five koi-producing cities in China, indicating its widespread circulation. Together, these findings establish KCRV as a biologically distinct fish rhabdovirus and expand the known diversity of Scophrhavirus . More broadly, the distinctive replication, tissue adaptation, temperature-dependent pathogenicity, and transmission properties of KCRV highlight previously underappreciated diversity in fundamental aspects of rhabdovirus biology. Rhabdoviruses are widely studied models of negative-sense RNA virus biology and include important pathogens of humans, animals, and fish. However, many fundamental concepts of rhabdovirus replication and pathogenesis have been established from a relatively small number of extensively studied viruses, and it remains unclear how broadly these features apply across the expanding diversity of the family Rhabdoviridae. The identification of divergent rhabdoviruses therefore provides opportunities to uncover previously unrecognized variation in viral biology. In this study, we characterize koi carp rhabdovirus (KCRV), a novel Scophrhavirus causing severe disease in ornamental carp. Its distinctive intracellular virion accumulation and release pattern, intestinal enrichment of viral RNA, temperature-dependent pathogenicity, and capacity for cross-species infection and transmission reveal a combination of biological properties not previously recognized for this group. Thus, KCRV provides both a newly recognized fish pathogen and a useful system for broadening our understanding of fundamental rhabdovirus biology.",
+      "authors": [
+        "Yujun Zhang",
+        "Chenghui Deng",
+        "Qiuling Wang",
+        "Jiaoxu Shi",
+        "Dongxuan Li",
+        "Congran Bei",
+        "Yongyao Yu"
+      ],
+      "doi": "10.1128/jvi.01359-26",
+      "arxiv_id": "",
+      "pubmed_id": "43158465"
+    },
+    {
+      "title": "EcoXAI: Autonomous Agentic Ecosystem for Explainable Artificial Intelligence and Biomedical Discovery.",
+      "source": "PubMed",
+      "date": "2026-12-09T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158317/",
+      "abstract": "As biomedical datasets and knowledge graphs continue to grow in size, complexity, and heterogeneity, navigating and extracting actionable insights from them presents a major bottleneck for researchers. There is a clear need for autonomous analytical solutions that can utilize recent advancements in agentic AI such as agent harnessing and loop engineering without introducing hallucination or workflow fragmentation. Researchers, regardless of technical expertise, need tools that streamline complex data analysis and deliver meaningful, actionable insights grounded in both data and established biomedical knowledge. EcoXAI addresses this by introducing a modular, customizable, containerized multi-agent system that structures analysis into explicit pipeline execution stages, lowering the computational barrier for clinical and translational researchers. EcoXAI replaces monolithic AI text interfaces with an autonomous execution-driven framework with specialized bioinformatics agents for delivering proactive, data-driven insights grounded in established biological knowledge. Unlike purely LLM-driven or less integrated AI solutions prone to hallucinations or biologically implausible outcomes, EcoXAI's multi-agent framework, which leverages modern agentic management and explicit knowledge graph integration, provides greater transparency and verifiability in its reasoning. In our use case in drug repurposing for Alzheimer's Disease, EcoXAI evaluated 103 drug candidates and identified 79 novel candidates whose predictive models exceeded a randomized baseline, including the CCR5 antagonist Maraviroc, whose generated hypothesis was subsequently supported by the literature. These results demonstrate the potential of knowledge graph-grounded AI agents to accelerate hypothesis-driven biomedical research. EcoXAI is available on GitHub at: https://github.com/EpistasisLab/EcoXAI.",
+      "authors": [
+        "Nicholas Matsumoto",
+        "Hyunjun Choi",
+        "Philip J Freda",
+        "Alena Orlenko",
+        "Mythreye Venkatesan",
+        "Miguel E Hernandez",
+        "Zhiping Paul Wang",
+        "Jason H Moore"
+      ],
+      "doi": "10.1093/bioinformatics/btag926",
+      "arxiv_id": "",
+      "pubmed_id": "43158317"
+    },
+    {
+      "title": "Lipid Polygenic Risk Score Performance Across Populations: From Demographics to Clinical Implications.",
+      "source": "PubMed",
+      "date": "2026-12-09T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158101/",
+      "abstract": "Dyslipidemias, particularly elevated low-density lipoprotein cholesterol levels, are established risk factors for cardiovascular disease. Polygenic risk scores (PRSs) based on genome-wide association studies have shown promise as predictors for individuals at risk for dyslipidemia. However, a key concern of lipid-informed PRSs is their generalizability across diverse populations and various contexts, including demographic and lifestyle factors, medication usage, and comorbidities. In this multicohort and biobank study, we evaluated the multi-ancestry lipid PRSs across 592 829 participants from the PAGE (Population Architecture using Genomics and Epidemiology) study and 11 additional studies. Participants represented 9 population groups: African, American Indian, Asian, Hispanic, European, Greenlandic, Middle Eastern, Native Hawaiian, and the \"other\" group. Lipid PRSs performance was assessed in subgroups stratified by population, age, sex, type 2 diabetes status, and use of lipid-lowering medications. We also evaluated associations with incident atherosclerotic cardiovascular disease and conducted phenome-wide association studies across clinical outcomes. Low-density lipoprotein cholesterol PRS demonstrated substantial performance heterogeneity across populations and performed better in women, younger participants, and participants without type 2 diabetes or lipid-lowering medication use (all P values <0.001). Lipid PRSs were strongly associated with lipid-related diseases (low-density lipoprotein cholesterol PRS and hyperlipidemia, odds ratio=1.45, P <0.001) and showed significant associations with nonlipid traits, including diabetes, liver disease, chronic kidney disease, dementias, and Alzheimer disease. This study demonstrates the clinical relevance of lipid PRSs but also highlights the need to carefully assess their generalizability across diverse populations and various contexts before widespread implementation in precision medicine.",
+      "authors": [
+        "Yanwei Cai",
+        "Zhe Wang",
+        "Michelle Kim",
+        "Roelof A J Smit",
+        "Sarah E Graham",
+        "Boya Guo",
+        "Daeeun Kim",
+        "Jessica Lundin",
+        "Jeffrey W Haessler",
+        "Rodrigo Guarischi-Sousa",
+        "Austin T Hilliard",
+        "Nikita Pozdeyev",
+        "Meng Lin",
+        "Ran Tao",
+        "Wanying Zhu",
+        "Kyuto Sonehara",
+        "Mariah C Meyer",
+        "Yujie Wang",
+        "Frederik F Stæger",
+        "Mohammad Y Anwar",
+        "Anders Albrechtsen",
+        "Themistocles L Assimes",
+        "Jennifer E Below",
+        "Peter Bjerregaard",
+        "Shoa L Clarke",
+        "Nancy J Cox",
+        "Lea Davis",
+        "Shufa Du",
+        "Myriam Fornage",
+        "Christopher Gignoux",
+        "Penny Gordon-Larsen",
+        "Torben Hansen",
+        "Annie Green Howard",
+        "Marguerite Ryan Irvin",
+        "Kruthika R Iyer",
+        "Masahiro Kanai",
+        "Ethan M Lange",
+        "Leslie A Lange",
+        "Joanna Lankester",
+        "Ida Moltke",
+        "Yukinori Okada",
+        "Jack Pattee",
+        "Laura J Rasmussen-Torvik",
+        "Megan M Shuey",
+        "Peter S Straub",
+        "Philip S Tsao",
+        "Huijun Wang",
+        "VA Million Veteran Program",
+        "Biobank Japan Project",
+        "Noha A Yousri",
+        "Steven Buyske",
+        "Kristin L Young",
+        "Burcu F Darst",
+        "Heather M Highland",
+        "Gina M Peloso",
+        "Cristen J Willer",
+        "Kari E North",
+        "Charles Kooperberg",
+        "Ruth J F Loos",
+        "Ulrike Peters",
+        "Mariaelisa Graff",
+        "Colorado Center for Personalized Medicine Biobank"
+      ],
+      "doi": "10.1161/JAHA.126.050719",
+      "arxiv_id": "",
+      "pubmed_id": "43158101"
+    },
+    {
+      "title": "Bioinformatics of Nanopore Sequencing Data.",
+      "source": "PubMed",
+      "date": "2026-12-09T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158057/",
+      "abstract": "Nanopore sequencing offers three key features: single-molecule resolution, long read lengths, and direct detection of native nucleotide modifications. Specific bioinformatics methods and tools are required to leverage these features for various omics problems. While several new nanopore sequencing platforms have recently emerged, Oxford Nanopore Technologies (ONT) released one of the earliest commercial nanopore sequencing systems in 2014, and its technology has since been widely adopted and supported by continuous improvements in data quality and throughput. Numerous biomedical applications and computational tools have been developed for the ONT data. Therefore, this Review primarily focuses on the bioinformatics landscape of ONT data, covering the basic analysis of raw signals and basecalled reads, computational methods for genomics, transcriptomics, epigenomics, and epitranscriptomics, as well as emerging clinical applications and data analysis resources. Many of the sequence-based methods discussed here could, in principle, also be applied to data generated by other nanopore sequencing platforms, whereas signal-based methods are more closely tied to platform-specific signal characteristics.",
+      "authors": [
+        "Puwen Tan",
+        "Qi Gao",
+        "Haoran Li",
+        "Meng Han",
+        "Kin Fai Au"
+      ],
+      "doi": "10.1021/acs.chemrev.5c01058",
+      "arxiv_id": "",
+      "pubmed_id": "43158057"
+    },
     {
       "title": "Signaling pathways and therapeutic advances in obesity and metabolic syndrome.",
       "source": "PubMed",
@@ -20,6 +455,93 @@
       "doi": "10.1038/s41392-026-03114-4",
       "arxiv_id": "",
       "pubmed_id": "43155057"
+    },
+    {
+      "title": "One-pot sequential synthesis of PEG-1500/silver nanocomposite hydrogels via d-glucose reduction: physicochemical characterization.",
+      "source": "PubMed",
+      "date": "2026-12-09T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43115633/",
+      "abstract": "Silver nanoparticles (Ag NPs) are of interest for biomedical applications, yet their conventional synthesis often relies on hazardous or chemically complex reducing agents and multi-step fabrication. A PEG-1500/Ag/MBA nanocomposite was prepared by a one-pot sequential strategy: silver ions were first reduced by d-glucose, a mild reducing agent, within a PEG-1500 matrix, followed by in situ UV-induced network formation with N , N '-methylenebis(acrylamide) (MBA, 10 wt% relative to PEG), without isolating the nanoparticles. A color change to amber-orange and a surface plasmon resonance band at ∼434 nm indicated Ag NP formation. FTIR showed shifts consistent with PEG-silver interaction and amide-related bands consistent with MBA-derived units. XRD showed reflections of face-centered cubic Ag (crystallite size ∼16 nm) and strongly reduced PEG crystallinity. SEM showed a porous morphology, and EDS mapping detected Ag across the mapped area. DLS and zeta potential of the diluted precursor dispersion (before MBA/APS addition and UV exposure) gave an intensity-weighted size of 55 nm (PDI = 0.257) and -49.8 mV. Unlike neat PEG-1500 (single-step decomposition, DTG maximum at 418 °C), the hydrogel decomposed in several steps starting at a lower temperature (DTG maximum at 351 °C) and left a residue of ∼11% at 780 °C, an upper limit for its silver content. Dried samples swelled to ∼1100% in distilled water at 25 °C, with a gel fraction of 81.7 ± 2% ( n = 3), consistent with an insoluble, water-swellable network. This preliminary characterization of one formulation is descriptive relative to neat PEG-1500, as control gels were not prepared; the silver content was not quantified.",
+      "authors": [
+        "Jamila Guliyeva",
+        "Nizami Zeynalov",
+        "Muhammad Usman Khan",
+        "Nargiz Rahimli",
+        "Elmira Aliyeva",
+        "Nigar Shikhverdiyeva",
+        "Mirheydar Abbasov"
+      ],
+      "doi": "10.1039/d6ra08070g",
+      "arxiv_id": "",
+      "pubmed_id": "43115633"
+    },
+    {
+      "title": "Evaluating facility-level variability in urinary antimicrobial susceptibility patterns in long-term care homes in Ontario, Canada.",
+      "source": "PubMed",
+      "date": "2026-12-09T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43012519/",
+      "abstract": "Antimicrobial resistance surveillance in long-term care homes is limited by its reliance on organism-specific summaries, most commonly Escherichia coli , which may not reflect the broader microbiological landscape in these settings. We evaluated how E. coli -based urinary susceptibility compared with weighted-incidence syndromic combination antibiograms (WISCA), a composite measure incorporating multiple pathogens, across 627 Ontario long-term care homes in 2023. Facility-level antimicrobial susceptibilities to eight antibiotics were estimated using 23,750 urinary isolates, with missing data addressed through imputation, and estimates stabilized using random-intercept logistic regression models. E. coli accounted for a mean of 50.6% (standard deviation = 1.9) of urinary isolates, with the remaining 49.5% mainly comprising Klebsiella pneumoniae (16.6% [0.8]), Proteus mirabilis (11.9% [1.2]), Enterococcus faecalis (6.6% [2.1]), and Pseudomonas aeruginosa (6.1% [0.1]). Organism-specific susceptibility varied substantially across antibiotics, particularly for ciprofloxacin susceptibility in P. mirabilis (78.7% [13.1]) and E. faecalis (48.9% [11.5]), and nitrofurantoin susceptibility in K. pneumoniae (48.5% [9.0]). Compared with E. coli -based estimates, WISCA susceptibilities were lower for seven of eight antibiotics, most notably for nitrofurantoin (WISCA: 70.6% vs E. coli: 96.8%). These findings suggest that reliance on E. coli alone may not fully capture facility-level urinary susceptibility patterns, as variation in pathogen distribution and organism-specific antibiotic susceptibilities across homes can produce substantially different susceptibility estimates. WISCA provides a more representative and stable measure by incorporating pathogen diversity and weighting organism prevalence. Integrating this into antimicrobial resistance surveillance for long-term care homes may improve the detection of emerging resistance trends and better inform antimicrobial stewardship strategies by identifying variable organism-antibiotic combinations.IMPORTANCEAntimicrobial resistance is a growing concern in long-term care homes, where infections are common, and antibiotics are frequently used. Surveillance in these settings often relies on Escherichia coli to estimate how well antibiotics will work, but this approach may not capture the range of urinary pathogens encountered in these settings, differences in resistance between organisms, or how these differences can vary across long-term care homes. In this study, E. coli represented only about half of the urinary infections, while other organisms including Klebsiella pneumoniae and Proteus mirabilis demonstrated differing susceptibility levels across antibiotics. These findings support the value of organism-inclusive surveillance, such as weighted-incidence syndromic combination antibiograms, to provide a more comprehensive picture of resistance and better inform antimicrobial stewardship strategies in long-term care homes.",
+      "authors": [
+        "Michelle K Wong",
+        "Nick Daneman",
+        "Bradley J Langford",
+        "Valerie Leung",
+        "Kevin L Schwartz",
+        "Sarah Swayze",
+        "Adan Amer",
+        "Thomas Braukmann",
+        "Derek R MacFadden",
+        "Kevin A Brown"
+      ],
+      "doi": "10.1128/jcm.00887-26",
+      "arxiv_id": "",
+      "pubmed_id": "43012519"
+    },
+    {
+      "title": "Comparative evaluation of commercial gradient diffusion and disk diffusion tests for aztreonam-avibactam susceptibility testing.",
+      "source": "PubMed",
+      "date": "2026-12-09T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42961037/",
+      "abstract": "Aztreonam-avibactam (AZA) is a recently approved agent active against metallo-β-lactamase-producing Enterobacterales. However, independent evaluations of commercially available antimicrobial susceptibility testing (AST) products remain limited. We evaluated 56 carbapenem-resistant Enterobacterales isolates using four newly available AZA AST products, including two gradient diffusion tests (bioMérieux Etest; Liofilchem MIC Test Strip) and two disk diffusion tests (Hardy, Liofilchem) across three Mueller-Hinton agar manufacturers at two independent clinical laboratories. A diverse isolate collection enriched for nonsusceptible and breakpoint-adjacent MICs was used to rigorously assess categorical agreement (CA). Broth microdilution (BMD) was used as the reference method. Essential agreement (EA), categorical agreement, error rates, and reproducibility were analyzed. All four commercial AST products demonstrated acceptable analytical performance compared with reference BMD. Gradient diffusion demonstrated high EA (bioMérieux 92.6%, Liofilchem 89.6%), whereas CA ranged from 81.5% to 89.3% across all four products. Minor errors accounted for all categorical discrepancies and occurred almost exclusively among breakpoint-adjacent isolates. Medium-related variability was modest, and quality control (QC) performance was generally high, with strong within-site precision and consistent performance across laboratories. This study provides the first comprehensive head-to-head comparison of commercial AZA susceptibility testing products and supports their implementation in clinical microbiology laboratories.IMPORTANCEAztreonam-avibactam is an important new treatment option for infections caused by carbapenem-resistant Enterobacterales, particularly metallo-β-lactamase-producing organisms, but its clinical use requires reliable susceptibility testing. We provide the first head-to-head evaluation of four newly available commercial gradient and disk diffusion products across two independent laboratories and three Mueller-Hinton agar manufacturers. By using a diverse isolate collection enriched for MICs near clinical breakpoints, we also subjected these products to a stringent assessment of categorical agreement. Gradient diffusion demonstrated high essential agreement, and no major or very major errors remained after repeat and discrepancy testing with any product. These findings provide timely, practical evidence to guide clinical laboratories implementing aztreonam-avibactam susceptibility testing.",
+      "authors": [
+        "Jennifer Pfeiffer",
+        "Supram Hosuru Subramanya",
+        "Rinki Kumar",
+        "Gregory J Berry",
+        "Lars F Westblade",
+        "Daniel A Green"
+      ],
+      "doi": "10.1128/jcm.01124-26",
+      "arxiv_id": "",
+      "pubmed_id": "42961037"
+    },
+    {
+      "title": "Diagnosing pediatric skeletal system infections: you are as good as your lab.",
+      "source": "PubMed",
+      "date": "2026-12-09T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42937321/",
+      "abstract": "Pediatric skeletal system infections are medical emergencies that may cause severe acute complications and long-term orthopedic disabilities. Because the clinical presentation of septic arthritis and osteomyelitis may mimic non-infectious conditions, early identification of the causative agent and determination of its antibiotic susceptibility profile are cornerstones of patient management. The etiology of childhood skeletal system infections has changed over time, reflecting the implementation of conjugate vaccines against Haemophilus influenzae type b and Streptococcus pneumoniae , as well as the development of sensitive molecular detection tests. These novel laboratory methods, coupled with rapid pathogen identification by MALDI-TOF technology, have reduced the fraction of \"culture-negative\" infections and shortened the turnaround time for pathogen identification from days to hours. However, even today, a substantial fraction of bone and joint infections remains microbiologically unconfirmed. Metagenomic next-generation sequencing holds great promise, but its high cost, the need for technical expertise, and the detection of commensal organisms of dubious significance severely limit its routine use. On the other hand, metagenomic next-generation sequencing has not expanded the list of known pediatric skeletal system pathogens, suggesting that underutilization of current diagnostic methodologies, rather than reduced sensitivity, drives suboptimal diagnosis.",
+      "authors": [
+        "Pablo Yagupsky"
+      ],
+      "doi": "10.1128/jcm.00508-26",
+      "arxiv_id": "",
+      "pubmed_id": "42937321"
+    },
+    {
+      "title": "RandomReadsMG: Rapid, realistic metagenome simulation at terabase scale for benchmarking and experimental design.",
+      "source": "PubMed",
+      "date": "2026-12-09T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42833218/",
+      "abstract": "Realistic synthetic metagenomes are essential for benchmarking bioinformatics tools, guiding experimental design, and generating labeled data for artificial intelligence and machine learning. We present RandomReadsMG, an open-source metagenomic read simulator distributed with BBTools. It generates communities containing hundreds to 50,000 genomes in a single command and supports user-defined abundance profiles, configurable within-genome coverage variation, retained read provenance, sequencing errors, and library artifacts. Presets are provided for Illumina, Oxford Nanopore Technologies (ONT), and PacBio sequencing. In benchmarks, RandomReadsMG produced terabase-scale datasets in under 6 h while maintaining bounded memory use. Simulations based on empirical drinking water profiles preserved genome-level depth after remapping. Controlled pathogen spike-ins further showed how simulation can estimate thresholds for read detection and metagenome-assembled genome (MAG) recovery. RandomReadsMG provides a fast, reproducible framework for metagenomics benchmarking, biosurveillance study design, and large-scale synthetic data generation.",
+      "authors": [
+        "Brian Bushnell",
+        "Frederik Schulz",
+        "Juan C Villada"
+      ],
+      "doi": "10.1016/j.xgen.2026.101384",
+      "arxiv_id": "",
+      "pubmed_id": "42833218"
     },
     {
       "title": "Bi-TEAM: A Unified Cross-Scale Representation Learning Framework for Chemically Modified Biomolecules.",
@@ -829,256 +1351,6 @@
       "pubmed_id": "43098352"
     },
     {
-      "title": "A Clinical, Histopathological, and Molecular Phylogeny of Histophilus somni in Respiratory Infected Cattle, Iraq.",
-      "source": "PubMed",
-      "date": "2026-01-01T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43151354/",
-      "abstract": "Bovine respiratory diseases (BRDs) are multifactorial syndrome that causes substantial economic losses due to surge morbidity and mortality. Among the associated pathogens, Histophilus somni has emerged as a crucial respiratory pathogen with increasing antimicrobial resistance. Despite its significance, data regarding H. somni infection in Iraq remain limited. Thus, the current study is designed to explore the molecular detection and phylogenic characteristics of H. somni in cattle and to evaluate its association with clinical, gross pathology, hematological, and histopathological data. A total of 92 cattle with chronic respiratory infection and unsuccessful antibiotic treatment were enrolled in the study. Animals underwent clinical examination, and venous blood samples with nasopharyngeal swabs were obtained for hematological analysis and molecular detection, respectively. Following slaughter, gross pathological and histopathological examinations of the lung tissues were performed. Clinical manifestation revealed significant incidences of nasal discharge, abnormal breath, and cough among affected cattle. Gross pathological investigation demonstrated marked exudate lesions and pulmonary congestion. Molecular detection identified H. somni in 29.35% of nasopharyngeal samples. Phylogenetic analysis revealed that the detected isolates shared a close genetic relationship with Russian (MK965538.1) and Brazilian (KR185350.1) strains. The H. somni -positive cattle exhibited significantly higher frequencies of coughing and abnormal respiration, with gross lesions including red hepatization, pulmonary congestion, and fibrosis. Hematological assessment showed a marked reduction in hemoglobin level, mean corpuscular hemoglobin concentration, mean corpuscular hemoglobin, monocyte and lymphocyte counts, and mean platelet volume, accompanied by increased neutrophil and platelet counts. Histopathological detection revealed severe alterations of pulmonary architecture, including suppurative alveolar exudation, liquification of alveolar walls, alveolar infiltration with polymorphonuclear neutrophils, necrotic areas infiltrated by inflammatory cells containing bacterial colonies, interlobular edema, pleural myofibroplasia, fibrinosuppurative bronchopneumonia, eosinophilic hyaline-like material surrounding and filling alveoli, and platelet thrombi within the hypertrophied blood vessels. The current study constitutes the first comprehensive molecular and pathological evidence of H. somni infection in cattle with respiratory disease in Iraq. The evidence obtained highlight the potential role of H. somni as an important respiratory pathogen and emphasize the need for further quantitative and qualitative molecular investigation to support the construction of effective prevention and treatment programs.",
-      "authors": [
-        "Luma F M Al-Ethafa",
-        "Talal Jabal Hussen",
-        "Zaid Salah Hussein",
-        "Israa M Essa",
-        "Hasanain A J Gharban",
-        "Sattar J J Al-Shaeli"
-      ],
-      "doi": "10.1155/vmi/5116412",
-      "arxiv_id": "",
-      "pubmed_id": "43151354"
-    },
-    {
-      "title": "Accurate Detection of Grapevine Black Foot Disease Pathogens Using Droplet Digital PCR.",
-      "source": "PubMed",
-      "date": "2026-12-06T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43145833/",
-      "abstract": "Black foot disease (BFD) is a soil-borne fungal disease that causes the decline of young grapevines in nurseries and vineyards. BFD-associated pathogens often exhibit an uncertain latent infection period, facilitating their silent spread in asymptomatic grapevines. Accurate diagnosis of BFD remains challenging because BFD is associated with multiple fungal taxa and frequently occurs together with other grapevine trunk disease pathogens. In this study, TaqMan probe-based triplex quantitative PCR (qPCR) and triplex droplet digital PCR (ddPCR) assays were developed for the simultaneous detection of Cylindrocladiella lageniformis, Dactylonectria spp. and Ilyonectria liriodendri, three representative BFD-associated pathogen taxa in China. Specific primers and probes were designed against target-specific regions of the β-tubulin and tef1-α genes. The designed primers and probes specifically amplified 7 BFD-associated fungal species and showed no cross-reactivity with 20 non-target grapevine pathogens. The qPCR assays showed detection limits of 1.2×10 -3 -3.75×10 -2 ng/μL, whereas the corresponding singleplex ddPCR assays reached 1×10 -6 -1×10 -5 ng/μL, representing approximately 490- to 37,500-fold greater analytical sensitivity under the tested conditions. The triplex ddPCR assay was further evaluated using 11 field-collected grapevine samples, with I. liriodendri detected in two apparently healthy samples. These assays provide a useful diagnostic tool for the detection and monitoring of BFD pathogens in grapevines, with potential applications in nursery screening and vineyard disease monitoring.",
-      "authors": [
-        "Baoyu Wang",
-        "Junbo Peng",
-        "Hui Wang",
-        "Qikai Xing",
-        "Yueyan Zhou",
-        "Pengzhao Chen",
-        "Wei Zhang",
-        "Jiye Yan"
-      ],
-      "doi": "10.1094/PDIS-08-26-1642-RE",
-      "arxiv_id": "",
-      "pubmed_id": "43145833"
-    },
-    {
-      "title": "Rapid visual detection of the corn cyst nematode ( Heterodera zeae ) using recombinase polymerase amplification.",
-      "source": "PubMed",
-      "date": "2026-12-06T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43145830/",
-      "abstract": "The corn cyst nematode (Heterodera zeae) is an important soilborne pathogen of maize that poses a risk to maize production and requires field surveillance and quarantine measures. Here, we developed a rapid and portable nucleic acid-based detection assay that targets an H. zeae species-specific sequence-characterized amplified region (SCAR) fragment. Recombinase polymerase amplification (RPA) primers and probe, as well as and Cas12a crRNA, were designed and screened, and three readout formats were established: agarose gel electrophoresis (RPA-gel), lateral flow dipstick (RPA-LFD), and CRISPR/Cas12a fluorescence (RPA-Cas12a). Reaction conditions were optimized at 39°C for 10 min. Specificity was evaluated using genomic DNA from 14 plant-parasitic nematode species; positive signals were obtained exclusively for H. zeae, and all three readouts yielded concordant results. For DNA extracted from a single cyst, the limits of detection were a 10-3 dilution for RPA-gel and a 10-4 dilution for both RPA-LFD or RPA-Cas12a, whereas conventional PCR had a limit of detection of 10-2. For DNA from a single second-stage juvenile (J2), H. zeae was detectable by all three RPA readouts at dilutions down to 10-3, compared with 10-2 by conventional PCR. In artificially inoculated maize roots, the assay detected H. zeae in 100% of samples, with complete agreement among the three readouts. For field soil samples collected from regions with reported H. zeae infestations, the RPA results were fully consistent with those of conventional PCR. Together, the RPA-LFD and RPA-Cas12a platforms provide a rapid, specific, and sensitive detection method for H. zeae in both root and soil samples, supporting early warning and quarantine surveillance.",
-      "authors": [
-        "Rongchao Li",
-        "Haohao Ren",
-        "Xuehai Zhang",
-        "Xiaokai Liu",
-        "Yafei Feng",
-        "Yang Zhou",
-        "Haoguang Meng",
-        "Jihua Tang",
-        "Jiang-Kuan Cui"
-      ],
-      "doi": "10.1094/PDIS-04-26-0793-RE",
-      "arxiv_id": "",
-      "pubmed_id": "43145830"
-    },
-    {
-      "title": "Bovine Tuberculosis: Monte Carlo Simulation to Analyse the Risk Associated With Animal Movements.",
-      "source": "PubMed",
-      "date": "2026-12-06T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43145037/",
-      "abstract": "Bovine tuberculosis (bTB), caused by Mycobacterium bovis, remains a major zoonotic disease in Europe despite long-standing eradication programmes. In Italy, several regions have achieved officially tuberculosis-free (OTF) status; however, the risk of disease reintroduction persists due to cattle movements between regions. In this study, the Campania Region (Southern Italy) was considered as the destination region at risk of pathogen introduction. Within Campania, some provinces have achieved OTF status (e.g., the Province of Naples) and therefore represent particularly sensitive sub-populations where the introduction of infected animals would have major epidemiological and economic consequences. A two-stage probabilistic risk assessment model supported by Monte Carlo simulation was developed to estimate the annual number of infected cattle potentially introduced into the Campania Region from other Italian regions. Cattle movement data for 2024 were extracted from the national veterinary information system (Vetinfo) and combined with regional bTB prevalence and a fixed diagnostic test sensitivity of 85%. For each Italian region of origin, the expected number of infected animals escaping pre-movement detection was estimated through 1000 simulation iterations. Model outputs were then aggregated to quantify the number of undetected infected cattle potentially entering Campania (region of destination). A synthetic risk index was subsequently developed to rank the regions of origin according to their relative contribution to the risk posed to Campania and its OTF provinces. Marked heterogeneity was observed in the risk of bTB introduction from different regions of origin. Sicily, Calabria, and Puglia were identified as the highest-risk sources, with mean estimates of 6.1, 5.2, and 4.5 undetected infected animals introduced per year, respectively. In contrast, OTF regions showed negligible risk, with mean values close to zero. Sensitivity analyses confirmed that prevalence was the main driver of risk, while higher diagnostic sensitivity substantially reduced the estimated number of undetected infections. The relative ranking of regions remained stable across a wide range of parameter values. Monte Carlo simulation proved to be a robust and transparent tool for quantifying the risk of bTB introduction into a destination region through cattle movements. The proposed synthetic risk index supports evidence-based prioritization of surveillance and movement control measures aimed at protecting OTF provinces within at-risk regions.",
-      "authors": [
-        "R Brunetti",
-        "F Gargano",
-        "F Habetswallner",
-        "L Baldi",
-        "E De Carlo",
-        "O Paciello",
-        "G Iovane",
-        "M Ottaiano"
-      ],
-      "doi": "10.1111/zph.70103",
-      "arxiv_id": "",
-      "pubmed_id": "43145037"
-    },
-    {
-      "title": "Characterization of a Psr protein from Streptococcus dysgalactiae subsp. dysgalactiae with real-time NMR monitoring of enzymatic activity.",
-      "source": "PubMed",
-      "date": "2026-12-06T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43144779/",
-      "abstract": "The integrity of the Gram-positive bacterial cell envelope depends, in part, on the covalent attachment of cell wall glycopolymers to peptidoglycan, a process catalyzed by enzymes of the LytR-CpsA-Psr (LCP) family. Although several LCP enzymes have been structurally characterized, many members of this family remain poorly understood at the biochemical level. Here we report the biochemical characterization of a Psr-type LCP enzyme from Streptococcus dysgalactiae subsp. dysgalactiae. Recombinant Psr was produced and its enzymatic activity investigated using a real-time NMR assay that enables direct monitoring of substrate conversion. Using ADP as a soluble surrogate substrate, we observed its Psr-dependent conversion to AMP, with reduced activity in the presence of EDTA. To provide structural context for the biochemical data, an AlphaFold2 model of Psr was generated and validated by small-angle X-ray scattering (SAXS), confirming that the protein adopts the characteristic LCP fold in solution. Together, these results provide the first biochemical characterization of a Psr-type LCP enzyme from S. dysgalactiae and establish an NMR-based approach for monitoring its enzymatic activity, providing a foundation for further biochemical studies of LCP-family proteins.",
-      "authors": [
-        "João Paquete-Ferreira",
-        "Leonor Torres",
-        "Joana Bryton",
-        "Marino F A Santos",
-        "Márcia A S Correia",
-        "Alexandra R Fernandes",
-        "Maria João Romão",
-        "Aldino Viegas",
-        "Teresa Santos-Silva"
-      ],
-      "doi": "10.1016/j.ijbiomac.2026.155569",
-      "arxiv_id": "",
-      "pubmed_id": "43144779"
-    },
-    {
-      "title": "Mechanistic Diversification in Antifungal Drug Discovery: Beyond Cell Wall and Ergosterol Targets.",
-      "source": "PubMed",
-      "date": "2026-12-06T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43143098/",
-      "abstract": "Invasive fungal infections remain a major cause of mortality among immunocompromised individuals; yet, antifungal drug development has historically lagged antibacterial and antiviral innovation. Most approved agents target ergosterol or β-glucan biosynthesis, both of which are mechanisms constrained by toxicity, limited spectrum, and emerging resistance. Recent advances in fungal genomics, structural biology, and chemical screening have catalyzed a strategic shift toward mechanistically distinct targets, including nucleotide biosynthesis, lipid remodeling, protein anchoring, mitochondrial function, stress adaptation, and membrane trafficking. Concurrently, virulence-associated pathways have emerged as a complementary therapeutic frontier. Here, we synthesize the evolving antifungal target landscape, highlight translational advances, and outline conceptual frameworks required to convert genetically validated fungal vulnerabilities into clinically deployable therapies.",
-      "authors": [
-        "Caroline Corrêa De Almeida",
-        "Ananya Shibana Thennarasu",
-        "Neelu Singh",
-        "Kathryn Takemura",
-        "Ashna Garg",
-        "Iwao Ojima",
-        "Maurizio Del Poeta"
-      ],
-      "doi": "10.1093/infdis/jiag293",
-      "arxiv_id": "",
-      "pubmed_id": "43143098"
-    },
-    {
-      "title": "Rapid ultrasound-assisted enzymatic hydrolysis coupled with LC-MS/MS for sensitive detection of tyrosine adducts in OPNAs-exposed plants.",
-      "source": "PubMed",
-      "date": "2026-12-06T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42933326/",
-      "abstract": "The illegal use of organophosphorus nerve agents (OPNAs) poses a severe threat to public safety, highlighting the urgent need for rapid and sensitive methods for exposure tracing. To address the ethical constraints associated with traditional biomedical samples and the time-consuming preparation of plant samples, this study developed an analytical method based on rapid ultrasound-assisted enzymatic hydrolysis (RUEH), solid-phase extraction (SPE) purification, and isotope dilution liquid chromatography-tandem mass spectrometry (LC-MS/MS) for the identification of OPNAs tyrosine adducts (OPNAs-Tyr) formed in OPNAs-exposed plants. Key parameters including enzyme dosage, ultrasonic hydrolysis time, and amplitude were systematically optimized, achieving efficient enzymatic hydrolysis within 20 min and substantially reducing the sample preparation duration. D 5 -labeled O-ethyl N,N-dimethylphosphoramidocyanidyl-l-tyrosine (D 5 -GA-Tyr) was adopted as a stable isotope internal standard to compensate for plant matrix-induced ion suppression. In Arabidopsis thaliana, the method enabled detection of GD-Tyr, VX-Tyr, and GA-Tyr at minimum exposure doses of 50 ng/g, 500 ng/g, and 1000 ng/g per plant, respectively. Quantification was linear over the tested exposure range (r 2 >0.99), with intra- and inter-day accuracy of 84.0%-96.3% and RSD ≤ 13.5%; the adducts were stable in processed samples at 4 °C for 48 h (RSD < 9.3%). Real sample analysis confirmed that the method could detect target adducts in OPNAs-exposed Arabidopsis thaliana and Rice. Furthermore, it is applicable to both freeze-dried leaf (FDL) and fresh leaf (FL) samples and offers a long detection window. Compared with traditional approaches, this method is simple to operate and less time-consuming, requiring no specialized biomedical background for implementation. Thus, it provides a novel and reliable analytical platform for environmental tracing of OPNAs exposure and forensic investigations, demonstrating considerable practical value.",
-      "authors": [
-        "Hongqian Mo",
-        "Linlin Kong",
-        "Jinjuan Xue",
-        "Yongqi Li",
-        "Yongcun Yang",
-        "Jia Chen",
-        "Qin Liu",
-        "Yulong Liu",
-        "Yanqin Liu",
-        "Jianfeng Wu",
-        "Zhiyong Nie",
-        "Bin Xu",
-        "Zhi Li",
-        "Bo Ma",
-        "Yiling Liu",
-        "Lei Guo",
-        "Hua Xu",
-        "Jianwei Xie"
-      ],
-      "doi": "10.1016/j.chroma.2026.467567",
-      "arxiv_id": "",
-      "pubmed_id": "42933326"
-    },
-    {
-      "title": "Investigation of the pharmacodynamic material basis and mechanism of Gexia Zhuyu Decoction in the treatment of primary dysmenorrhea with qi stagnation and blood stasis based on Chinmedomics.",
-      "source": "PubMed",
-      "date": "2026-12-06T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42341854/",
-      "abstract": "Gexia Zhuyu Decoction (GXZYD), a classic traditional Chinese medicine prescription, is widely used for the treatment of primary dysmenorrhea with qi stagnation and blood stasis (QBPD). However, its pharmacodynamic material basis remains unclear. This study aimed to assess the therapeutic effects of GXZYD on QBPD, and to elucidate its core pharmacodynamic material basis and targets using the Chinmedomics strategy. The therapeutic effects of GXZYD were evaluated in a rat model of QBPD established by unpredictable stimuli combined with estrogen and progesterone intervention. Metabolic biomarkers in the QBPD model rats were analyzed using metabonomics, while the blood-absorbed constituents of GXZYD were characterized by serum pharmacochemistry. Correlation analysis, network analysis and molecular docking were performed to screen the key pharmacodynamic substances, metabolic biomarkers, and targets. In addition, the regulatory effects of these components on the identified targets were investigated through in vitro experiments. GXZYD significantly prolonged writhing latency, reduced writhing times, and improved the levels of prostaglandin F2α (PGF 2α ), prostaglandin E2 (PGE 2 ), thromboxane B2 (TXB 2 ), 6-keto-prostaglandin F1α (6-keto-PGF 1α ) and calcium signaling pathway-related proteins in QBPD model rats. Metabonomics revealed that 32 metabolic biomarkers were differentially regulated by various doses of GXZYD. Serum pharmacochemical analysis characterized 184 compounds derived from GXZYD that were absorbed into the blood. Correlation analysis pinpointed 15 pharmacodynamic substances associated with both the metabolic biomarkers and pharmacodynamic indicators. Among them, paeoniflorin, hesperidin, neohesperidin, luteolin, and daidzein were identified as the key active components. In vitro experiments demonstrated that these key components exert their therapeutic effects by modulating the protein expression of cytochrome P450 19A1 (CYP19A1), estrogen receptor 1 (ESR1), and matrix metalloproteinase 2 (MMP2) in human endometrial epithelial cells. This study clarified the pathogenesis of QBPD and the pharmacodynamic basis of GXZYD. The findings indicate that the key pharmacodynamic substances may alleviate QBPD by targeting CYP19A1, ESR1, and MMP2 in endometrial epithelial cells, thereby regulating the release of prostaglandins. These results provide a theoretical foundation for the modern interpretation and clinical application of this classical formula.",
-      "authors": [
-        "Yao Zhang",
-        "Qi Wang",
-        "Xu Wang",
-        "Saisai Yang",
-        "Geng Yu",
-        "Dongxia Yang",
-        "Xiuhong Wu"
-      ],
-      "doi": "10.1016/j.jep.2026.122108",
-      "arxiv_id": "",
-      "pubmed_id": "42341854"
-    },
-    {
-      "title": "Chimera resolves closely related species in metagenomes as reference genomes accumulate",
-      "source": "bioRxiv",
-      "date": "2026-12-06T00:00:00+00:00",
-      "url": "https://www.biorxiv.org/content/10.1101/2025.03.26.645388v2",
-      "abstract": "Closely related microbial species can differ in pathogenicity and disease association. Growing reference collections make more species identifiable, yet newly sequenced relatives share sequences once considered species-specific, eroding resolution among closely related species. Here we present Chimera, a metagenomic classifier and profiler that verifies ambiguous reads and candidate species against whole genomes. Chimera classified reads most accurately on all five benchmarks. On CAMI II Strain Madness long reads, dominated by close relatives, it classified twice as many reads correctly as the runner-up and had 40% lower abundance error than sylph, the next best. In colorectal cancer cohorts, it preserved the cancer association of Fusobacterium animalis, which other read classifiers' false positives diluted by up to two-thirds. It built databases over three times faster than other read classifiers and was the only one to index all of RefSeq (8.4 h). Chimera thus keeps species-level metagenomics accurate as references grow.",
-      "authors": [
-        "Tian, Q.",
-        "Zhang, P.",
-        "Xu, L.",
-        "Cheng, Y.",
-        "Luo, X.",
-        "Zou, Q.",
-        "Lin, C."
-      ],
-      "doi": "10.1101/2025.03.26.645388",
-      "arxiv_id": "",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Measuring the information budget of cross-target antibody affinity generalization: a robust cross-target wall, and why structure reaches developability but not affinity",
-      "source": "bioRxiv",
-      "date": "2026-12-06T00:00:00+00:00",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.17.767172v2",
-      "abstract": "Structure-based machine learning is widely expected to advance antibody engineering, yet it is unclear how far affinity predictions transfer to new targets, and why. We introduce a noise-corrected, censoring-aware estimator of the cross-target transfer ceiling, {rho}max = {surd}(T/(T+I)), which separates a transferable antibody-intrinsic component (T) from a non-transferable target-specific interaction (I). On deterministic synthetic ground truth the estimator recovers the noise-free ceiling to {+/-} 0.0003, whereas the naive sum-of-squares estimator is biased downward by measurement noise. Applying it from synthetic to real systems, the transferable budget is small, and on real neutralization panels it is not an artefact: the target-specific interaction survives noise and censoring correction. It is strongly regime-dependent, with a two-tier structure: predicting a novel antibody from sequence alone (the design setting) reaches a lower ceiling ({rho} {approx} 0.44 on real breadth data) than ranking a characterized one ({rho} {approx} 0.59), even with a strong protein language model. Synthetic oracles also overstate transferability: an oracle scored on real predicted structures carries about half the budget of a matched synthetic lattice (0.45 vs. 0.81), and real neutralization and escape panels sit well below the synthetic ceiling (0.32-0.68). Under leakage-free antigen-cluster splits, cross-target affinity ranking across every method family collapses to this budget, while within a sampled target a structure-based graph network ranks affinity above off-the-shelf FoldX and GearBind (within-complex Spearman 0.55), and structural surface descriptors predict a surface-driven developability property (hydrophobic aggregation) where sequence-dominated properties (humanness, charge-driven self-association) do not benefit. A controlled ablation attributes the residual within-target signal to the antibody alone: dropping the antigen from the structural model leaves it essentially unchanged (interface {Delta} {rho} between -0.01 and +0.02 across four panels), so for this model the paratope-epitope interface adds no ranking signal over the antibody alone. Models climb toward the budget within a target -- via a measure-then-rank operating mode that recovers top binders 6-8 times more efficiently than random once a target has been sampled -- but none crosses it.",
-      "authors": [
-        "de Melo Martins, L.",
-        "Zenatti Salles, P. P.",
-        "Meidanis, J."
-      ],
-      "doi": "10.64898/2026.11.17.767172",
-      "arxiv_id": "",
-      "pubmed_id": ""
-    },
-    {
-      "title": "CAcnesDB: A database of Cutibacterium acnes with Integrated Functional Insights derived from Multi-modal Genome Annotation",
-      "source": "bioRxiv",
-      "date": "2026-12-06T00:00:00+00:00",
-      "url": "https://www.biorxiv.org/content/10.1101/2025.11.20.689451v2",
-      "abstract": "Cutibacterium acnes is a predominant member of the human skin microbiome, generally as a beneficial or a benign inhabitant, which under specific conditions transforms into a pathogen, causing acne and associated inflammatory responses. While there is a wealth of data on the microbiology and genomics of the microbe, there is a lack of comprehensive annotation of the proteins coded by the genome, slowing progress in understanding its unique metabolic versatility and survival in host hypoxic sebaceous niches. We configured an integrated pipeline for functional annotation of the C. acnes genome, combining gene calling, domain and ontology mapping, KEGG pathways assignment, proteome-scale structural modeling, predicting Pockets and associating the small-molecule metabolites based on binding site similarity to facilitate structure-to-function annotation. Structural predictions using ColabFold covered nearly the full proteome, with 67.4% of models showing high confidence. To infer protein function, ligand-binding sites in the C. acnes modeled proteome were predicted using a consensus of three independent algorithms, PocketDepth, SiteHound, and FPocket. The resulting pockets were matched with known small-molecule binding sites in PDB to map potential ligands, resulting in the C. acnes predicted metabolome (CApM) comprising 1,954 ligands across 1,865 proteins. CAcnesDB is a comprehensive up-to-date database of the C. acnes genome, hosting functional annotation from multiple levels of input and analyses, covering 2297 protein-coding genes.",
-      "authors": [
-        "Pandia, B.",
-        "Regati, D.",
-        "Rathod, N.",
-        "Sankar, S.",
-        "Vasudevan, S.",
-        "R, S.",
-        "Chandra, N."
-      ],
-      "doi": "10.1101/2025.11.20.689451",
-      "arxiv_id": "",
-      "pubmed_id": ""
-    },
-    {
-      "title": "What is a cell state? A Schrödinger-inspired cell state language for foundation models of life",
-      "source": "bioRxiv",
-      "date": "2026-12-06T00:00:00+00:00",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770721v2",
-      "abstract": "What makes a useful unit for describing a cell? Gene-based models can predict transcriptional responses to perturbations. We ask whether an explicit vocabulary of regulatory programs can also make those responses easier to measure and interpret. Drawing on Schrodinger's arguments about fluctuations, heredity and the maintenance of order, we propose a cell state language (CSL). Each cell has a sparse set of program activities, and their distribution in a defined context describes population variability. We formulate eight predictions and examine three in public K562 Perturb-seq data. Median single-gene count-split reliability was 0.07. Program readouts had split-half reliabilities of 0.77 and 0.87 at 64 and 128 genes, respectively, compared with 0.77 for 128 expression-matched random genes. Among 674 selected CRISPRi perturbations, one program chosen after observing a held-out effect reconstructed a median 57% of its squared magnitude, versus 30% for the best single principal component. For 128 double CRISPRa perturbations, programs reduced the non-additive share relative to random gene sets. Comparisons with single genes and principal components were inconclusive. These results support program-level measurement and compression in K562. We propose a matched comparison with gene tokens to test whether these advantages extend to predicting unseen responses.",
-      "authors": [
-        "Liu, L.",
-        "Yan, J."
-      ],
-      "doi": "10.64898/2026.12.02.770721",
-      "arxiv_id": "",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Structural changes in autism reflect atypical brain network organization and phenotypical heterogeneity: a deep network approach",
-      "source": "bioRxiv",
-      "date": "2026-12-06T00:00:00+00:00",
-      "url": "https://www.biorxiv.org/content/10.1101/2025.11.02.686152v4",
-      "abstract": "Autism Spectrum Disorder (ASD) is a developmental disorder characterized by heterogeneity in social and emotional responses, language, and behavior. Assessments such as the Social Responsiveness Scale (SRS) can quantify this variability but understanding underlying mechanisms and identifying distinct and shared atypical organization and function of brain networks remains a challenge. Convolutional Neural Networks (CNNs) have been used to analyze imaging data. However, the relationship between structural brain changes observed in structural MRI (sMRI), the affected brain functional networks inferred from these structural changes, and their connection to ASD phenotypes and scores still requires systematic investigation. In this study, we used 3D CNNs to conduct a comprehensive analysis of macrostructural changes in ASD. We found model attribution concentrated in the (a) the left hemisphere, (b) the frontal and temporal lobes, and (c) regions involved in the dorsal/ventral attention, sensorimotor, and default mode networks in ASD. Our systematic AI approach utilized the phenotypic heterogeneity and spectral nature of ASD to identify brain regions that contributed most to the model's severity predictions and examined how these contributions covaried across individuals. These findings provide candidate regions and network-level hypotheses related to ASD severity that could be tested in future studies with functional data.",
-      "authors": [
-        "Lokray, S.",
-        "Zikopoulos, B.",
-        "Yazdanbakhsh, A."
-      ],
-      "doi": "10.1101/2025.11.02.686152",
-      "arxiv_id": "",
-      "pubmed_id": ""
-    },
-    {
       "title": "Toward Bounded Recursive Self-Improvement in Protein Design",
       "source": "bioRxiv",
       "date": "2026-12-07T00:00:00+00:00",
@@ -1280,37 +1552,28 @@
       "pubmed_id": ""
     },
     {
-      "title": "Estimating reproduction number from pathogen detections and wastewater metagenomic sequencing",
+      "title": "Radiologist-Directed Local Agentic Framework for Image Analysis: Evaluation in Mammography",
       "source": "medRxiv",
-      "date": "2026-12-06T00:00:00+00:00",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369658v1",
-      "abstract": "The reproduction number R describes the expected number of secondary infections caused by a primary infection, and is a central quantity in epidemic surveillance. R is typically estimated from quantitative time series such as case counts, hospitalizations or deaths, and more recently from viral concentrations measured in wastewater by quantitative or droplet digital PCR. However, not all surveillance data are quantitative: some settings provide only detections and non-detections. Others, like metagenomic sequencing, can in addition to detection also yield relative rather than absolute abundances. Here, we develop a Bayesian approach for estimating the time-varying reproduction number, R(t), from time series of pathogen detections and non-detections, that can also incorporate normalized, deduplicated read counts from metagenomic sequencing. Using simulated detections derived from SARS-CoV-2 wastewater measurements in Zurich, Switzerland, we recover temporal patterns consistent with those inferred from quantitative wastewater and clinical surveillance. We then apply our method to metagenomic data from more than 2,400 wastewater samples from 32 locations across 22 US states. We estimate R(t) for six viruses from detections alone and compare these estimates with those incorporating normalized read counts, and with estimates from quantitative droplet digital PCR wastewater measurements and clinical surveillance. Our approach shows how, beyond quantitative loads, detections in wastewater and metagenomic sequencing can be used to track transmission dynamics.",
+      "date": "2026-12-07T00:00:00+00:00",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.08.03.26359608v2",
+      "abstract": "PurposeTo develop and evaluate a large language model (LLM)-driven agentic radiological workflow executed locally on a single consumer-grade computer. Materials and MethodsThe system consisted of the OpenClaw agent connected to the DeepSeek-R1 reasoning LLM. An open-source mammography AI model performance was evaluated across three levels of clinician control: autonomous repair, supervised improvement, and clinical customization. Validation was conducted on the hidden RSNA test dataset (n=5,415), a retrospective cohort from the Emory Breast Imaging Dataset (EMBED, n=13,769), and a reader study across US (EMBED sub-cohort, n=600) and China (CMMD, n=200) datasets. ResultsThe agent completed all three tasks: autonomous reconstruction of the missing pretrain model, radiologist-supervised improvement via LLM agent, and implementation of lesion-localization heatmaps. On the hidden RSNA test set, this LLM-optimized model increased the probabilistic F1 score from 0.52 to 0.56, outperforming all 1,687 submitted models. In the retrospective study, AI achieved an area under the receiver operating characteristic curve (AUC) of 0.929 and a sensitivity of 0.818, representing a 36.8% improvement in sensitivity (95%CI 31.4-43.0%; p<0.001) over the mean radiologist at the recall-based specificity of 0.880. In the reader study, AI achieved an AUC of 0.908 on 2-year follow-up, outperforming the pooled radiologists by 0.192 (95%CI 0.142- 0.240; p<0.001). ConclusionAn open-source, agentic workflow can autonomously repair, and under radiologist direction, optimize and customize mammography AI models, on a single consumer-grade computer. This work demonstrates the feasibility of integrating radiologists expertise into the AIs core logic and aims to democratize advanced AI in radiology. Summary StatementOn one consumer computer, a local coding agent repaired, improved, and customized an open-source mammography model with radiologist expertise, ranking first on the hidden RSNA test set and achieving strong retrospective and reader results. Key PointsO_LIAn open source, locally executed, LLM-driven agent completed all three development tasks on a consumer-grade computer: reconstruction of the missing model component, radiologist-supervised modification of the underlying AI logic via agentic coding, and clinical customization of generating lesion-localization heatmaps. These demonstrate how explainable and controllable AI may improve clinician trust and accessibility. C_LIO_LIRadiologist-supervised adjustments to clinical logic can substantially improve AI performance. Here, the LLM identified a limitation in the original view-aggregation method and proposed a dual-threshold aggregation mechanism for radiologist review, increasing the probabilistic F1 score from 0.52 to 0.56, outperforming all 1,687 submitted models in the RSNA hidden test set (n=5,415). C_LIO_LIIn a retrospective EMBED dataset (13,769 patients; 27-month follow up), the LLM-improved model achieved an AUC of 0.929 compared with 0.842 (p < 0.001) for clinical interpretations. In the reader study of the US database, the LLM-improved model exceeded pooled readers on the EMBED cohort (600 cases) at 27-month (0.908 vs. 0.716) and 15-month (0.923 vs. 0.747) follow-up. In the reader study of the China database, pooled reader and AI performance did not differ significantly (AUC, 0.914 versus 0.917), demonstrating model generalizability across international sub-cohorts. C_LI",
       "authors": [
-        "Dreifuss, D.",
-        "Conforti, S.",
-        "Jaffe, A. L.",
-        "Wolfe, M. K.",
-        "Boehm, A.",
-        "Grassly, N. C."
+        "Cen, L.",
+        "Porembka, J. H.",
+        "Hayes, J. C.",
+        "Merchant, K.",
+        "Igboagi, U.",
+        "Srivastava, S.",
+        "Mootz, A. R.",
+        "Hayes, S.",
+        "Topper, V.",
+        "Yadu, N.",
+        "Arjmandi, F. K.",
+        "Schopp, J. G.",
+        "Dogan, B. E.",
+        "Hu, T."
       ],
-      "doi": "10.64898/2026.12.04.26369658",
-      "arxiv_id": "",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Towards an integrated clinical and implementation logic model of Mini-KIDS for early childhood stuttering: A multiphase mixed-methods study protocol",
-      "source": "medRxiv",
-      "date": "2026-12-06T00:00:00+00:00",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369680v1",
-      "abstract": "Mini-KIDS is a direct, child-centered intervention for preschool children who stutter. Although its therapeutic activities have been described, the pathways through which Mini-KIDS is hypothesized to produce clinical change and become part of standard practice have not been formally articulated or empirically examined. This multiphase mixed-methods study will accompany the first formal introduction of Mini-KIDS in Quebec, Canada, and aims to develop and empirically refine an integrated clinical and implementation logic model of the intervention. Five complementary studies will generate evidence about the clinical and implementation pathways of Mini-KIDS, including implementation determinants, implementation strategies, clinical activities and hypothesized mechanisms of action, implementation mechanisms, parent acceptability, and clinical and implementation outcomes. Data will be generated with speech-language pathologists through longitudinal interviews, participative concept mapping, and longitudinal focus groups; with children and families through a prospective longitudinal observational study of Mini-KIDS in routine care; and with parents through individual interviews. Findings will be integrated using the Implementation Research Logic Model with Clinical Intervention as an organizing structure to specify hypothesized relationships within and between clinical and implementation pathways. The resulting logic model will provide an empirically informed account of how Mini-KIDS is hypothesized to produce clinical change and become integrated into routine practice, generating testable hypotheses to guide its future implementation, evaluation, and refinement in Quebec and other healthcare contexts.",
-      "authors": [
-        "Finlay, S.",
-        "Poncet, F.",
-        "Waelkens, V.",
-        "Menard, L.",
-        "Verduyckt, I."
-      ],
-      "doi": "10.64898/2026.12.04.26369680",
+      "doi": "10.64898/2026.08.03.26359608",
       "arxiv_id": "",
       "pubmed_id": ""
     },
@@ -1319,7 +1582,7 @@
       "source": "medRxiv",
       "date": "2026-12-07T00:00:00+00:00",
       "url": "https://www.medrxiv.org/content/10.64898/2026.08.21.26361049v3",
-      "abstract": "Medical AI models have made a great impact on biomedical research and real-world clinical applications, but conducting interdisciplinary medical AI research remains challenging, requiring close collaboration between clinicians and AI experts. Recent advances in large language models (LLMs) and autonomous code agents present an opportunity for low cost medical AI development, where clinicians can build AI tailored to their own research questions, even without continuous support from dedicated AI experts. However, enabling code agents to autonomously tackle complex multimodal medical AI development tasks requires clinicians to construct and supervise an AI research loop with detailed technical specifics, demanding substantial expertise in AI and computer science that they often lack. To address this challenge, we introduce the Medical AI Research Loop Agent (MARLA), an agentic framework that completely abstracts the construction and supervision of medical AI research loops from clinicians. Given a clinician-defined research intent, MARLA automatically translates high-level research goals into executable hierarchical research loops, decomposes them into verifiable sub-loops, and specifies the models, datasets, tools, and evaluation protocols required for each task. During execution, MARLA coordinates specialized code agents, monitors progress, diagnoses failures, and iteratively refines research strategies based on experimental feedback to drive the research process toward optimal outcomes. We evaluate MARLA on multimodal medical AI tasks that require closed-loop conversion from high-level clinical study objectives to trained and validated AI models. The results demonstrate MARLA's ability to autonomously conduct complex medical AI research while substantially reducing the need for AI expertise.",
+      "abstract": "AO_SCPLOWBSTRACTC_SCPLOWMedical AI models have made a great impact on biomedical research and real-world clinical applications, but conducting interdisciplinary medical AI research remains challenging, requiring close collaboration between clinicians and AI experts. Recent advances in large language models (LLMs) and autonomous code agents present an opportunity for low cost medical AI development, where clinicians can build AI tailored to their own research questions, even without continuous support from dedicated AI experts. However, enabling code agents to autonomously tackle complex multimodal medical AI development tasks requires clinicians to construct and supervise an AI research loop with detailed technical specifics, demanding substantial expertise in AI and computer science that they often lack. To address this challenge, we introduce the Medical AI Research Loop Agent (MARLA), an agentic framework that completely abstracts the construction and supervision of medical AI research loops from clinicians. Given a clinician-defined research intent, MARLA automatically translates high-level research goals into executable hierarchical research loops, decomposes them into verifiable sub-loops, and specifies the models, datasets, tools, and evaluation protocols required for each task. During execution, MARLA coordinates specialized code agents, monitors progress, diagnoses failures, and iteratively refines research strategies based on experimental feedback to drive the research process toward optimal outcomes. We evaluate MARLA on multimodal medical AI tasks that require closed-loop conversion from high-level clinical study objectives to trained and validated AI models. The results demonstrate MARLAs ability to autonomously conduct complex medical AI research while substantially reducing the need for AI expertise.",
       "authors": [
         "Chen, X.",
         "Jiang, X.",
@@ -1338,7 +1601,7 @@
       "source": "medRxiv",
       "date": "2026-12-07T00:00:00+00:00",
       "url": "https://www.medrxiv.org/content/10.64898/2026.05.28.26354339v2",
-      "abstract": "Background Bacterial fitness is shaped by interactions between genomic variation and environmental context, yet the extent to which genome sequence can explain and predict fitness across diverse environments remains unclear. In the clinically important pathogens of Klebsiella pneumoniae, a leading cause of hospital-acquired infections, this question is particularly pressing. Despite extensive genomic characterization, we still lack a systematic understanding of how genome-wide variation translates into fitness across diverse environments in K. pneumoniae. Methods We filled this gap by profiling a systematic collection of 1,462 clinical K. pneumoniae complex isolates across 214 diverse environmental and pharmacological stress conditions using high-throughput chemical genomics. Fitness was quantified from colony growth and integrated with whole-genome sequencing data. Genome-wide association analyses identified genetic determinants of fitness, and machine learning models incorporating genomic features were used to predict fitness. Results Fitness exhibited pronounced environment-dependent variation, with modest but significant concordance between genomic relatedness and phenotypic similarity. Genome wide association analyses identified canonical resistance determinants and mechanistically plausible candidate genes associated with fitness, with stronger association signals under antibiotic and stress-combination conditions than under non-antibiotic stresses. Resistance-associated determinants frequently exhibited positive fitness associations under antibiotic exposure and negative associations under certain non-antibiotic conditions, consistent with potential environment-dependent trade-offs. Virulence-associated fitness patterns were similarly context-dependent, although their sensitivity to population-structure adjustment limited evidence for independent fitness costs. Plasmid replicon carriage was associated with heterogeneous fitness responses across environments and bacterial lineages. Genomic prediction models achieved moderate performance across conditions (mean Spearman rho 961; = 0.26 +- 0.140 SD), with higher predictive accuracy under antibiotic and strong selective pressures. Population structure contributed strongly to prediction, while accessory genes and single-nucleotide polymorphisms (SNPs) provided additional condition-specific predictive information. Conclusion These findings highlight that bacterial fitness is an emergent property of genome environment interactions rather than a fixed attribute of genotype. This work establishes a unified high-dimensional genotype phenotype framework linking genomic variation to fitness across diverse conditions in a major pathogen, with broader implications for other pathogenic bacterial species.",
+      "abstract": "BackgroundBacterial fitness is shaped by interactions between genomic variation and environmental context, yet the extent to which genome sequence can explain and predict fitness across diverse environments remains unclear. In the clinically important pathogens of Klebsiella pneumoniae, a leading cause of hospital-acquired infections, this question is particularly pressing. Despite extensive genomic characterization, we still lack a systematic understanding of how genome-wide variation translates into fitness across diverse environments in K. pneumoniae. MethodsWe filled this gap by profiling a systematic collection of 1,462 clinical K. pneumoniae complex isolates across 214 diverse environmental and pharmacological stress conditions using high-throughput chemical genomics. Fitness was quantified from colony growth and integrated with whole-genome sequencing data. Genome-wide association analyses identified genetic determinants of fitness, and machine learning models incorporating genomic features were used to predict fitness. ResultsFitness exhibited pronounced environment-dependent variation, with modest but significant concordance between genomic relatedness and phenotypic similarity. Genome-wide association analyses identified canonical resistance determinants and mechanistically plausible candidate genes associated with fitness, with stronger association signals under antibiotic and stress-combination conditions than under non-antibiotic stresses. Resistance-associated determinants frequently exhibited positive fitness associations under antibiotic exposure and negative associations under certain non-antibiotic conditions, consistent with potential environment-dependent trade-offs. Virulence-associated fitness patterns were similarly context-dependent, although their sensitivity to population-structure adjustment limited evidence for independent fitness costs. Plasmid replicon carriage was associated with heterogeneous fitness responses across environments and bacterial lineages. Genomic prediction models achieved moderate performance across conditions (mean Spearman {rho} = 0.26 {+/-} 0.140 SD), with higher predictive accuracy under antibiotic and strong selective pressures. Population structure contributed strongly to prediction, while accessory genes and single-nucleotide polymorphisms (SNPs) provided additional condition-specific predictive information. ConclusionThese findings highlight that bacterial fitness is an emergent property of genome-environment interactions rather than a fixed attribute of genotype. This work establishes a unified high-dimensional genotype-phenotype framework linking genomic variation to fitness across diverse conditions in a major pathogen, with broader implications for other pathogenic bacterial species.",
       "authors": [
         "Zhou, G.",
         "Williams, G.",
@@ -1365,7 +1628,7 @@
       "source": "medRxiv",
       "date": "2026-12-07T00:00:00+00:00",
       "url": "https://www.medrxiv.org/content/10.64898/2026.10.11.26364704v2",
-      "abstract": "Bordetella pertussis is the main aetiological agent of pertussis (whooping cough), with a global resurgence in 2024. As pertussis diagnostics are predominantly based on molecular methods, cultured isolates are increasingly scarce, limiting culture-based surveillance. To address these challenges, this study evaluated culture-independent approaches for B. pertussis surveillance and their potential implementation in public health laboratory settings in Victoria, Australia. The Microbiological Diagnostic Unit Public Health Laboratory received 356 respiratory specimens that were PCR-positive for Bordetella spp. from diagnostic laboratories for characterisation during the 2024-2025 epidemic period. Culture-based approaches yielded only five B. pertussis isolates. Four culture-independent approaches were evaluated for B. pertussis characterisation: a real-time PCR assay for high-resolution Bordetella spp. differentiation (n=356), a multiplex PCR amplicon sequencing assay for lineage typing (n=38), a laboratory developed test on Panther Fusion System for detecting a macrolide resistance-associated mutation (n=92) and shotgun metagenomic sequencing (n=5). B. pertussis was detected in 330/356 specimens (92.7%; 95% CI: 89.5-95.0%), with the ptxP3 allele predominant among specimens subjected to lineage typing (35/38; 92.1%; 95% CI: 79.2-97.3%). The macrolide resistance-associated A2037G mutation in 23S rRNA gene was detected in 4/92 specimens (4.3%; 95% CI: 1.7-10.7%). Shotgun metagenomics detected B. pertussis in all five specimens that yielded isolates by culture, although genomic recovery was limited. Operational assessment and workflow integration highlighted method-specific strengths and limitations, informing potential implementation in public health laboratories. This study highlights the potential of integrated culture-independent approaches to strengthen B. pertussis surveillance and inform future workflow design amid limited culture availability.",
+      "abstract": "Bordetella pertussis is the main aetiological agent of pertussis (whooping cough), with a global resurgence in 2024. As pertussis diagnostics are predominantly based on molecular methods, cultured isolates are increasingly scarce, limiting culture-based surveillance. To address these challenges, this study evaluated culture-independent approaches for B. pertussis surveillance and their potential implementation in public health laboratory settings in Victoria, Australia. The Microbiological Diagnostic Unit Public Health Laboratory received 356 respiratory specimens that were PCR-positive for Bordetella spp. from diagnostic laboratories for characterisation during the 2024-2025 epidemic period. Culture-based approaches yielded only five B. pertussis isolates. Four culture-independent approaches were evaluated for B. pertussis characterisation: a real-time PCR assay for high-resolution Bordetella spp. differentiation (n=356), a multiplex PCR amplicon sequencing assay for lineage typing (n=38), a laboratory developed test on Panther Fusion(R) System for detecting a macrolide resistance-associated mutation (n=92) and shotgun metagenomic sequencing (n=5). B. pertussis was detected in 330/356 specimens (92.7%; 95% CI: 89.5-95.0%), with the ptxP3 allele predominant among specimens subjected to lineage typing (35/38; 92.1%; 95% CI: 79.2-97.3%). The macrolide resistance-associated A2037G mutation in 23S rRNA gene was detected in 4/92 specimens (4.3%; 95% CI: 1.7-10.7%). Shotgun metagenomics detected B. pertussis in all five specimens that yielded isolates by culture, although genomic recovery was limited. Operational assessment and workflow integration highlighted method-specific strengths and limitations, informing potential implementation in public health laboratories. This study highlights the potential of integrated culture-independent approaches to strengthen B. pertussis surveillance and inform future workflow design amid limited culture availability. Importance statementCulture-independent approaches are increasingly valuable for Bordetella pertussis investigations and surveillance, particularly as declining culture recovery limits the availability of isolates for downstream characterisation. The emergence and dissemination of distinct lineages and macrolide-resistant B. pertussis strains highlight the need for robust laboratory strategies to support continuous surveillance and enhance preparedness for future pertussis epidemics. This study evaluates four culture-independent molecular and genomic approaches for B. pertussis, including species detection and differentiation, lineage typing and macrolide resistance screening, while assessing their operational characteristics and feasibility for implementation in public health laboratory settings. These findings provide insights into the potential role of integrated workflows in strengthening B. pertussis surveillance and public health investigations. Data summaryGenome sequences of Bordetella pertussis isolates are deposited in GenBank under BioProject PRJNA870170. Sample data and accession numbers are included in the Supplementary Table S1. The authors confirm all supporting data, code and protocols have been provided within the article or through supplementary data files.",
       "authors": [
         "Sadeesh Kumar, L.",
         "Sait, M.",
@@ -1382,11 +1645,29 @@
       "pubmed_id": ""
     },
     {
+      "title": "Implementation of Guided Structured Reporting in Routine Radiological Practice: A Six-Week Multi-Site Study in the United Arab Emirates",
+      "source": "medRxiv",
+      "date": "2026-12-07T00:00:00+00:00",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.05.20.26353646v2",
+      "abstract": "BackgroundGuided structured reporting is proposed as a way to generate standardised radiological data during routine care, but evidence on how such systems behave in everyday practice is scarce. ObjectiveTo describe a six-week implementation across users, sites and modalities, and to separate changes in reporting interaction from sustained uptake. MethodsRetrospective observational analysis of usage metadata from a pilot with seven radiologists at two public tertiary hospitals in Abu Dhabi, United Arab Emirates (27 October - 7 December 2025), reported following STROBE and StaRI. Sessions were included when a structured report was generated; no threshold was applied to reporting time. Active in-software reporting time was analysed against each radiologists cumulative experience using mixed-effects models with radiologist-level random intercepts. Retrospectively defined implementation outcomes included session abandonment, fidelity and sustained use. ResultsOf 167 sessions, 137 produced a report (82.0 %). Active reporting time decreased with individual experience (-0.49 log-units per log-unit, p < 0.001), robust across adjusted, site-specific and cluster-aware analyses. Abandoned sessions fell from 34.0 % in week 1 to 6.7 % in week 6. Sustained use was limited: two radiologists reported in week 5 and two in week 6 (three across both), and two used it on a single day; total volume reached about one tenth of the agreed minimum. ConclusionsRadiologists who continued using the system became measurably faster within it, but improved interaction efficiency did not translate into sustained uptake for most participants. Limited workflow integration is a plausible but untested explanation. Plain Language SummaryO_ST_ABSWhat is the problem?C_ST_ABSRadiology reports are usually written as free text, which makes them hard to reuse for research, for quality improvement or for training artificial intelligence systems. Structured reporting tools aim to standardise how findings are recorded, but little is known about what happens when such a tool is placed into a working hospital. What did we do?A guided structured reporting system was introduced at two hospitals in Abu Dhabi, United Arab Emirates. Over six weeks, seven radiologists could use it during their normal shifts for CT, MRI and mammography. The software records how long each person actively works inside it (not the time spent reading the images or dictating), and whether a report was completed at all. We used these records to ask two separate questions: did people get quicker with the software, and did they keep using it? What did we find?People did get quicker. The time spent working inside the software fell clearly as each radiologist gained experience with it, and this held up when we took into account time of day, working location, type of examination and the uneven number of reports per person. Sessions that were opened and then abandoned without producing a report also became much rarer, falling from about a third in the first week to under one in ten by the end. But most participants stopped using the system: only two radiologists reported with it in week 5 and two in week 6, and two used it on one day only. The total number of reports was far below what the pilot had planned for. What does this mean?In this pilot, radiologists became faster with the tool within their first few reports. Keeping people using it is the harder problem, and it may depend less on the software itself than on how well it fits into the surrounding clinical systems. Our results should not be read as evidence that structured reporting was successfully adopted.",
+      "authors": [
+        "Lorenz, D.",
+        "Jansen, S.",
+        "Knoche, J.",
+        "Wolf-Sebottendorff, R.",
+        "Awad, H. J.",
+        "Toker, I."
+      ],
+      "doi": "10.64898/2026.05.20.26353646",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
       "title": "Generative Large Language Models for Automated Pathology Report Error Detection",
       "source": "medRxiv",
       "date": "2026-12-07T00:00:00+00:00",
       "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369682v1",
-      "abstract": "Errors in pathology reports can compromise clinical documentation and patient care, yet automated detection of such errors remains under explored. This study developed and evaluated a large language model (LLM)-based framework for detecting four types of pathology report errors: left/right, interval change, negation and transcription errors. We constructed a dataset of 1,322 pairs of error-free and corresponding error-containing pathology reports, comprising realistic reports derived from The Cancer Genome Atlas (TCGA) and synthetic reports generated using GPT-5.6 Luna. A surgical pathologist and a pathology fellow independently reviewed 198 synthetic error-containing reports, achieving strong inter-rater agreement (Cohen's {kappa} = 0.890); both reviewers agreed with the intended error labels for 88.9% of reports. We fine-tuned four LLMs, including Qwen-3.8-27B, Gemma-3-27B, Mistral-3.1-24B, and MedGemma-27B, and evaluated against a fine-tuned BiomedBERT baseline under zero-shot prompting. In the zero-shot evaluation, Mistral 3.1-24B achieved the highest macro F1 score (0.920), followed by Qwen-3.8-27B (0.911), MedGemma- 27B (0.889), Gemma-3-27B (0.867), and BiomedBERT (0.788). Paired bootstrap analyses demonstrated significant improvements over BiomedBERT in detecting interval change and negation errors for all LLMs, with significant improvements in left/right error detection for three models. Few-shot prompting did not consistently improve performance, highlighting the importance of evaluating prompting strategies empirically. These findings demonstrate the potential of fine-tuned LLMs to support automated pathology report error detection.",
+      "abstract": "Errors in pathology reports can compromise clinical documentation and patient care, yet automated detection of such errors remains underexplored. This study developed and evaluated a large language model (LLM)-based framework for detecting four types of pathology report errors: left/right, interval change, negation and transcription errors. We constructed a dataset of 1,322 pairs of error-free and corresponding error-containing pathology reports, comprising realistic reports derived from The Cancer Genome Atlas (TCGA) and synthetic reports generated using GPT-5.6 Luna. A surgical pathologist and a pathology fellow independently reviewed 198 synthetic error-containing reports, achieving strong inter-rater agreement (Cohens{kappa} = 0.890); both reviewers agreed with the intended error labels for 88.9% of reports. We fine-tuned four LLMs, including Qwen-3.8-27B, Gemma-3-27B, Mistral-3.1-24B, and MedGemma-27B, and evaluated against a fine-tuned BiomedBERT baseline under zero-shot prompting. In the zero-shot evaluation, Mistral-3.1-24B achieved the highest macro F1 score (0.920), followed by Qwen-3.8-27B (0.911), MedGemma-27B (0.889), Gemma-3-27B (0.867), and BiomedBERT (0.788). Paired bootstrap analyses demonstrated significant improvements over BiomedBERT in detecting interval change and negation errors for all LLMs, with significant improvements in left/right error detection for three models. Few-shot prompting did not consistently improve performance, highlighting the importance of evaluating prompting strategies empirically. These findings demonstrate the potential of fine-tuned LLMs to support automated pathology report error detection.",
       "authors": [
         "Liu, A.",
         "Minkowitz, J.",
@@ -1404,7 +1685,7 @@
       "source": "medRxiv",
       "date": "2026-12-07T00:00:00+00:00",
       "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369602v1",
-      "abstract": "Importance: Hypertrophic cardiomyopathy (HCM) is regarded as a monogenic cardiovascular disease. However, the heterogeneous clinical presentation of HCM suggests that acquired determinants may exist. Exposure to cardiotoxic pollutants is associated with adverse cardiac remodeling and health effects, but has not been studied in HCM. Objective: To determine if environmental exposures associate with HCM occurrence. Design: Retrospective HCM community-based cohort analysis using large language models to extract patient-level data from a state-wide medical system in Maryland (2016-2024). Patient residence and 663 federally-regulated pollution facilities were mapped and a grid spatial point process estimated relative pollution exposure. The pathogenetic relevance of cardiotoxic compounds implicated in HCM was also analyzed by network medicine in a separate cohort of 18 HCM heart specimens. Participants: Eligible adult patients had an HCM diagnosis with an otherwise unexplained left ventricular (LV) thickness of [&ge;]13 mm on echocardiography. All patients meeting these criteria were included in the analysis. Main Outcome Measure: The prevalence of HCM normalized to census tract populations. Results: Patients with HCM (N=884, 61{+/-}15 yr; women, 52%; Black or African American, 32%) had LV wall thickness of 18{+/-}4 mm and resting LV outflow tract gradient of 32{+/-}39 mmHg. Pollution exposure correlated with HCM prevalence (r=0.20, P<0.001, N=757), which was stronger among genotype-negative HCM (r=0.17, P<0.0001, N=191) relative to genotype-positive patients (r=0.07, P=0.005, N=141). Overall, the relative risk of HCM per standard deviation (SD) rise in pollution exposure was 3.16 (95%CI: 1.28-7.78; P=0.013). In a matched-case cohort analysis, each SD rise in exposure increased the odds of HCM by 8% (OR=1.08; 95%CI: 1.0004-1.17, P=0.048), which was greater when restricting the analysis to genotype-negative patients (OR=1.13; 95%CI: 1.03-1.23, P=0.0072). Inorganic nitrate (NO3-) was an abundant pollutant released from facilities, and estimated exposure to NO3- correlated with HCM prevalence (r=0.14, P<0.001). A group of separate myectomy tissue specimens were enriched with NO3- signaling pathways (P<0.02) that interacted with 26 HCM genes. Conclusions and Relevance: In this real-world evidence study, we identified a novel association between pollution exposure and HCM prevalence, supported independently by data from HCM tissue. These findings suggest that environmental risk factors associate with the occurrence of HCM.",
+      "abstract": "ImportanceHypertrophic cardiomyopathy (HCM) is regarded as a monogenic cardiovascular disease. However, the heterogeneous clinical presentation of HCM suggests that acquired determinants may exist. Exposure to cardiotoxic pollutants is associated with adverse cardiac remodeling and health effects, but has not been studied in HCM. ObjectiveTo determine if environmental exposures associate with HCM occurrence. DesignRetrospective HCM community-based cohort analysis using large language models to extract patient-level data from a state-wide medical system in Maryland (2016-2024). Patient residence and 663 federally-regulated pollution facilities were mapped and a grid spatial point process estimated relative pollution exposure. The pathogenetic relevance of cardiotoxic compounds implicated in HCM was also analyzed by network medicine in a separate cohort of 18 HCM heart specimens. ParticipantsEligible adult patients had an HCM diagnosis with an otherwise unexplained left ventricular (LV) thickness of [&ge;]13 mm on echocardiography. All patients meeting these criteria were included in the analysis. Main Outcome MeasureThe prevalence of HCM normalized to census tract populations. ResultsPatients with HCM (N=884, 61{+/-}15 yr; women, 52%; Black or African American, 32%) had LV wall thickness of 18{+/-}4 mm and resting LV outflow tract gradient of 32{+/-}39 mmHg. Pollution exposure correlated with HCM prevalence (r=0.20, P<0.001, N=757), which was stronger among genotype-negative HCM (r=0.17, P<0.0001, N=191) relative to genotype-positive patients (r=0.07, P=0.005, N=141). Overall, the relative risk of HCM per standard deviation (SD) rise in pollution exposure was 3.16 (95%CI: 1.28-7.78; P=0.013). In a matched-case cohort analysis, each SD rise in exposure increased the odds of HCM by 8% (OR=1.08; 95%CI: 1.0004-1.17, P=0.048), which was greater when restricting the analysis to genotype-negative patients (OR=1.13; 95%CI: 1.03-1.23, P=0.0072). Inorganic nitrate (NO3-) was an abundant pollutant released from facilities, and estimated exposure to NO3- correlated with HCM prevalence (r=0.14, P<0.001). A group of separate myectomy tissue specimens were enriched with NO3- signaling pathways (P<0.02) that interacted with 26 HCM genes. Conclusions and RelevanceIn this real-world evidence study, we identified a novel association between pollution exposure and HCM prevalence, supported independently by data from HCM tissue. These findings suggest that environmental risk factors associate with the occurrence of HCM. Key PointsO_ST_ABSQuestionC_ST_ABSDoes environmental exposure associate with hypertrophic cardiomyopathy (HCM) occurrence? FindingsA novel community-based HCM cohort was assembled from a diverse state-wide medical system in Maryland using large language models. Geospatial analysis and a case-matched cohort analysis demonstrated a correlation between cardiotoxic pollution exposure and HCM prevalence, particularly in patients without a known HCM gene variant. From these epidemiological observations, inorganic nitrate was identified as a highly abundant pollutant. In heart tissue from a separate HCM cohort, network medicine linked the pathogenicity of inorganic nitrate to the genetics of HCM, and inorganic nitrate exposure associated epidemiologically with HCM in Maryland. MeaningThese data establish a novel framework interfacing acquired disease determinants with genetic context to understand HCM occurrence.",
       "authors": [
         "Mohammadiarvejeh, P.",
         "Wang, R.",
@@ -1435,7 +1716,7 @@
       "source": "medRxiv",
       "date": "2026-12-07T00:00:00+00:00",
       "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369635v1",
-      "abstract": "Waste water based epidemiology (WBE) using Oxford Nanopore Technologies (ONT) sequencing has enabled high resolution pathogen surveillance, detecting novel mutations and community level prevalence. This study evaluates the utility of ONT based (Midnight) amplicon sequencing for real time wastewater surveillance of SARS CoV 2 in Rajasthan, India, over a seven month period (December 2022 June 2023). A total of 28 untreated sewage samples were processed using an optimized ARTIC style workflow to generate viral genomes at variable depths (1 to 69x). Lineage assignment via Nextclade revealed a clear temporal succession of Omicron subvariants: early dominance of BA.1.1 and BA.2 lineages shifted toward emerging recombinant and XBB subvariants (notably XBB.1.5 and XBB.1.16), mirroring clinical surveillance reports from INSACOG and WHO. Freyja deconvolution of May and June samples yielded lineage group abundance estimates, showing both correspondence and discrepancies with consensus based assignments. Coverage and workflow success rates strongly influenced lineage assignments and relative lineage abundance estimation, underscoring the need for sufficient sequencing depth and genome breadth for confident variant placement. Despite limitations regarding batch size requirements, low frequency variant detection, and potential sequencing dropouts, this methodology reflected major variant transitions broadly concordant with clinical and national surveillance data. These findings highlight the potential of ONT based wastewater sequencing as a complementary, rapid and community level genomic surveillance approach while emphasizing the importance of improved genomic recovery for mixed wastewater derived viral signals.",
+      "abstract": "Waste-water based epidemiology (WBE) using Oxford Nanopore Technologies (ONT) sequencing has enabled high-resolution pathogen surveillance, detecting novel mutations and community-level prevalence. This study evaluates the utility of ONT-based (Midnight) amplicon sequencing for real-time wastewater surveillance of SARS-CoV-2 in Rajasthan, India, over a seven-month period (December 2022-June 2023). A total of 28 untreated sewage samples were processed using an optimized ARTIC-style workflow to generate viral genomes at variable depths (1-69x). Lineage assignment via Nextclade revealed a clear temporal succession of Omicron subvariants: early dominance of BA.1.1 and BA.2 lineages shifted toward emerging recombinant and XBB subvariants (notably XBB.1.5 and XBB.1.16), mirroring clinical surveillance reports from INSACOG and WHO. Freyja deconvolution of May-June samples yielded lineage-group abundance estimates, showing both correspondence and discrepancies with consensus-based assignments. Coverage and workflow success rates strongly influenced lineage assignments and relative lineage abundance estimation, underscoring the need for sufficient sequencing depth and genome breadth for confident variant placement. Despite limitations regarding batch size requirements, low-frequency variant detection, and potential sequencing dropouts, this methodology reflected major variant transitions broadly concordant with clinical and national surveillance data. These findings highlight the potential of ONT-based wastewater sequencing as a complementary, rapid and community-level genomic surveillance approach while emphasizing the importance of improved genomic recovery for mixed wastewater-derived viral signals.",
       "authors": [
         "Nag, A.",
         "Mehta, D.",
@@ -1452,7 +1733,7 @@
       "source": "medRxiv",
       "date": "2026-12-07T00:00:00+00:00",
       "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369702v1",
-      "abstract": "Large language model (LLM) virtual patients tend to disclose their case facts too readily, regardless of whether the trainee asks targeted questions or builds rapport. We present VirtualSP, a free, open-source, web-based standardized-patient simulator for history-taking practice. VirtualSP maintains an explicit numerical patient state, updates trust and frustration with deterministic rules after each clinician turn, and releases each symptom only when the trainee asks about it and trust meets a case-specific threshold. On the site, learners can choose from a curated library of cases, interview the patient, request imaging and laboratory studies, and receive a debrief that traces each disclosed or missed finding to the communication behind it. We compared VirtualSP with a static prompted LLM and an LLM-updated qualitative-state variant in 4 experiments on 6 cases, using Gemini Flash-Lite and Claude Haiku patients, 3 clinician wordings, and 3 repetitions per cell. Both comparators disclosed the target symptom in almost every condition. In contrast, VirtualSP disclosed only when starting attitude or communication history brought trust to the case-specified threshold. An ablation test showed that prompting alone was not enough to prevent unwanted disclosures: only intercepting questions about withheld symptoms, before the model replied, prevented every leak with both tested models. Taken together, LLM patients overshared regardless of persona or relational stance unless disclosure was gated outside the generator. Although its clinical realism and educational benefit are yet to be shown, VirtualSP demonstrates that such gating can make disclosure depend on how the trainee communicates, in an enforceable, inspectable, and freely available form.",
+      "abstract": "AbstractLarge language model (LLM) virtual patients tend to disclose their case facts too readily, regardless of whether the trainee asks targeted questions or builds rapport. We present VO_SCPLOWIRTUC_SCPLOW- O_SCPLOWALC_SCPLOWSP, a free, open-source, web-based standardized-patient simulator for history-taking practice. VO_SCPLOWIRTUALC_SCPLOWSP maintains an explicit numerical patient state, updates trust and frustration with deterministic rules after each clinician turn, and releases each symptom only when the trainee asks about it and trust meets a case-specific threshold. On the site, learners can choose from a curated library of cases, interview the patient, request imaging and laboratory studies, and receive a debrief that traces each disclosed or missed finding to the communication behind it. We compared VO_SCPLOWIRTUALC_SCPLOWSP with a static prompted LLM and an LLM-updated qualitative-state variant in 4 experiments on 6 cases, using Gemini Flash-Lite and Claude Haiku patients, 3 clinician wordings, and 3 repetitions per cell. Both comparators disclosed the target symptom in almost every condition. In contrast, VO_SCPLOWIRTUALC_SCPLOWSP disclosed only when starting attitude or communication history brought trust to the case-specified threshold. An ablation test showed that prompting alone was not enough to prevent unwanted disclosures: only intercepting questions about withheld symptoms, before the model replied, prevented every leak with both tested models. Taken together, LLM patients overshared regardless of persona or relational stance unless disclosure was gated outside the generator. Although its clinical realism and educational benefit are yet to be shown, VO_SCPLOWIRTUALC_SCPLOWSP demonstrates that such gating can make disclosure depend on how the trainee communicates, in an enforceable, inspectable, and freely available form.",
       "authors": [
         "Deng, E. Z.",
         "Xu, H.",
@@ -1470,7 +1751,7 @@
       "source": "medRxiv",
       "date": "2026-12-07T00:00:00+00:00",
       "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369694v1",
-      "abstract": "Med-R1 reports that medical vision-language models fine-tuned with Group Relative Policy Optimization (GRPO) transfer to unseen imaging modalities better than with supervised fine-tuning (SFT), by multiple-choice accuracy, which can rise without using the image. We compare answer-only SFT and GRPO (not the published free-text reasoning recipe) on 1,536 paired image swaps from six OmniMedVQA modalities held out from post-training: the question and options stay fixed, the image is replaced by a same-source image, and the key follows that image's dataset label. A deterministic image-blind predictor scores zero. We also find that 634 of 1,615 X-Ray test questions in Med-R1's split use images byte-identical to training images. Qwen2.5-VL-3B is fine-tuned on X-Ray with each recipe on real and on uniform grey images, three seeds per arm. GRPO is 2.7 percentage points (pp) below SFT on ordinary held-out accuracy but +1.7 pp above it on the pairs (95% CI [+0.6, +2.8], conditional on the checkpoints and pairs; positive for all three seeds, two random redraws and one no-path-reuse construction). Both are below the untuned base (8.7% both correct; SFT 5.4%, GRPO 7.0%). ISIC 2020 contributed +1.65 of +1.68 pp; the reweighted estimate is -0.1 pp without ISIC 2020 and -0.1 pp without RadImageNet. SFT's held-out gain over the base barely differs between real and grey test images (-0.03 pp, CI [-1.4, +1.5]; not equivalence). Ordinary accuracy gains should not be read as evidence that a recipe teaches image use.",
+      "abstract": "Med-R1 reports that medical vision-language models fine-tuned with Group Relative Policy Optimization (GRPO) transfer to unseen imaging modalities better than with supervised fine-tuning (SFT), by multiple-choice accuracy, which can rise without using the image. We compare answer-only SFT and GRPO (not the published free-text reasoning recipe) on 1,536 paired image swaps from six OmniMedVQA modalities held out from post-training: the question and options stay fixed, the image is replaced by a same-source image, and the key follows that images dataset label. A deterministic image-blind predictor scores zero. We also find that 634 of 1,615 X-Ray test questions in Med-R1s split use images byte-identical to training images. Qwen2.5-VL-3B is fine-tuned on X-Ray with each recipe on real and on uniform grey images, three seeds per arm. GRPO is 2.7 percentage points (pp) below SFT on ordinary held-out accuracy but +1.7 pp above it on the pairs (95% CI [+0.6, +2.8], conditional on the checkpoints and pairs; positive for all three seeds, two random redraws and one no-path-reuse construction). Both are below the untuned base (8.7% both correct; SFT 5.4%, GRPO 7.0%). ISIC 2020 contributed +1.65 of +1.68 pp; the reweighted estimate is -0.1 pp without ISIC 2020 and -0.1 pp without RadImageNet. SFTs held-out gain over the base barely differs between real and grey test images (-0.03 pp, CI [-1.4, +1.5]; not equivalence). Ordinary accuracy gains should not be read as evidence that a recipe teaches image use.",
       "authors": [
         "Madarapu, A.",
         "Asokan, A.",
@@ -1485,7 +1766,7 @@
       "source": "medRxiv",
       "date": "2026-12-07T00:00:00+00:00",
       "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369696v1",
-      "abstract": "Background. Language sample analysis (LSA) depends on transcripts that keep a child's grammatical errors exactly as spoken. Automatic speech recognition (ASR) could shorten transcription, but recognizers trained mostly on adult speech may replace developmental forms such as goed with standard ones. Methods. ChildLSA-Bench uses English prompts read by Mandarin-speaking children aged 6 to 15 years, developmental forms spoken by synthesized voices, and only speakers held out from training. It scores word error rate (WER), retention of developmental grammatical forms, child-adult speaker attribution with and without a shared recording channel, and detection of overlapping and degraded speech. Phenome runs on two CPU cores and combines a WavLM-based acoustic model with phone, speaker and intelligibility heads; a Whisper-large-v3-turbo recognizer adapted with a Kullback-Leibler (KL) penalty toward its base model; and a reconciler whose rules restore developmental forms that the decoded phones support. We compared it with six open recognizers, two speaker-embedding systems and two single-setting ablations. Results. Across six comparison recognizers, 23 of 60 overregularized past-tense forms and 17 of 36 overregularized plurals survived in clean synthesized speech, against 66 of 72 omitted copulas or auxiliaries and all 36 uninflected verbs. Each recognizer kept 52 to 68 of 78 scored forms, and no system changed a form in 40 adult control utterances. Phenome's adapted recognizer kept 63 (base model 60), and Phenome kept 70 with the reconciler, whose rules name these words. On 40 unseen forms, Phenome kept 14 and 18 with two speech synthesizers, and the comparison recognizers 5-13 and 4-21. Phenome's child WER was 17.22% (base model 13.97%); without the KL penalty it kept the same 70 forms at 14.35%. With a shared recording channel, attribution accuracy fell from 90.0% to 61.2% for ECAPA-TDNN and from 100.0% to 95.0% for WeSpeaker; Phenome's speaker head kept 99.0%. Phenome detected overlapping speech in simulated dialogues (frame-level F1 0.82; energy baseline 0.17) and degraded child speech (area under the ROC curve 0.997), using 2,549.0 MB on two CPU cores. Conclusions. General-purpose recognizers standardized children's overregularized forms while keeping omissions, a loss that WER does not show, so ASR for LSA needs a direct test of developmental forms. Child-adult attribution benchmarks built from different corpora should match recording channels. The next step is validation on language samples coded by speech-language pathologists.",
+      "abstract": "BackgroundLanguage sample analysis (LSA) depends on transcripts that keep a childs grammatical errors exactly as spoken. Automatic speech recognition (ASR) could shorten transcription, but recognizers trained mostly on adult speech may replace developmental forms such as goed with standard ones. MethodsChildLSA-Bench uses English prompts read by Mandarin-speaking children aged 6 to 15 years, developmental forms spoken by synthesized voices, and only speakers held out from training. It scores word error rate (WER), retention of developmental grammatical forms, child-adult speaker attribution with and without a shared recording channel, and detection of overlapping and degraded speech. Phenome runs on two CPU cores and combines a WavLM-based acoustic model with phone, speaker and intelligibility heads; a Whisper-large-v3-turbo recognizer adapted with a Kullback-Leibler (KL) penalty toward its base model; and a reconciler whose rules restore developmental forms that the decoded phones support. We compared it with six open recognizers, two speaker-embedding systems and two single-setting ablations. ResultsAcross six comparison recognizers, 23 of 60 overregularized past-tense forms and 17 of 36 overregularized plurals survived in clean synthesized speech, against 66 of 72 omitted copulas or auxiliaries and all 36 uninflected verbs. Each recognizer kept 52 to 68 of 78 scored forms, and no system changed a form in 40 adult control utterances. Phenomes adapted recognizer kept 63 (base model 60), and Phenome kept 70 with the reconciler, whose rules name these words. On 40 unseen forms, Phenome kept 14 and 18 with two speech synthesizers, and the comparison recognizers 5-13 and 4-21. Phenomes child WER was 17.22% (base model 13.97%); without the KL penalty it kept the same 70 forms at 14.35%. With a shared recording channel, attribution accuracy fell from 90.0% to 61.2% for ECAPA-TDNN and from 100.0% to 95.0% for WeSpeaker; Phenomes speaker head kept 99.0%. Phenome detected overlapping speech in simulated dialogues (frame-level F1 0.82; energy baseline 0.17) and degraded child speech (area under the ROC curve 0.997), using 2,549.0 MB on two CPU cores. ConclusionsGeneral-purpose recognizers standardized childrens overregularized forms while keeping omissions, a loss that WER does not show, so ASR for LSA needs a direct test of developmental forms. Child-adult attribution benchmarks built from different corpora should match recording channels. The next step is validation on language samples coded by speech-language pathologists.",
       "authors": [
         "Adhikari, S.",
         "Peng, B.",
@@ -1503,7 +1784,7 @@
       "source": "medRxiv",
       "date": "2026-12-07T00:00:00+00:00",
       "url": "https://www.medrxiv.org/content/10.64898/2026.06.04.26354928v2",
-      "abstract": "Fine-tuning a language model on one person's everyday text messages, then placing the resulting agent in standardized conversations, surfaces suicide risk signal more sharply than the person's own messages do. In 79 adults with past-month suicidal ideation, whose smartphone screens were captured passively for four weeks alongside ecological momentary assessment (EMA), we train one LoRA adapter per participant on the text they typed, with no clinical labels, and read each agent at two levels: what it says and what it represents. For the 64 participants with sufficient text and valid EMA, risk language generated by Qwen3-8B agents tracks EMA ideation at r = .58, against r = .34 for the same dictionaries on the participants' own messages and r = -.01 for screen time, and the signal follows the adapter's owner when adapters are permuted across participants. What the agents say depends on the base model: under an identical recipe and averaged over repeated generation runs, expression ranges from r = .60 to -.10 across five base models, and Llama-3.1-8B, Qwen2.5-7B-Instruct and Gemma-3n agents express little or none of the signal. What they represent does not: linear probes on hidden states decode ideation out-of-sample in all five (r = .27 to .49) and in 1.7-4B base models, per-person risk scores agree at about r = .8 across architectures, and the model whose agents express nothing yields the strongest decode. The information is encoded in the adapter weights and read out through their action on the model's input representation. Personalized models thus carry risk-relevant individual differences in their internal computation whether or not these surface in their text, with implications for digital mental health and for the governance of systems fine-tuned on user data.",
+      "abstract": "Fine-tuning a language model on one persons everyday text messages, then placing the resulting agent in standardized conversations, surfaces suicide risk signal more sharply than the persons own messages do. In 79 adults with past-month suicidal ideation, whose smartphone screens were captured passively for four weeks alongside ecological momentary assessment (EMA), we train one LoRA adapter per participant on the text they typed, with no clinical labels, and read each agent at two levels: what it says and what it represents. For the 64 participants with sufficient text and valid EMA, risk language generated by Qwen3-8B agents tracks EMA ideation at r = .58, against r = .34 for the same dictionaries on the participants own messages and r = -.01 for screen time, and the signal follows the adapters owner when adapters are permuted across participants. What the agents say depends on the base model: under an identical recipe and averaged over repeated generation runs, expression ranges from r = .60 to -.10 across five base models, and Llama-3.1-8B, Qwen2.5-7B-Instruct and Gemma-3n agents express little or none of the signal. What they represent does not: linear probes on hidden states decode ideation out-of-sample in all five (r = .27 to .49) and in 1.7-4B base models, per-person risk scores agree at r {approx} .8 across architectures, and the model whose agents express nothing yields the strongest decode. The information is encoded in the adapter weights and read out through their action on the models input representation. Personalized models thus carry risk-relevant individual differences in their internal computation whether or not these surface in their text, with implications for digital mental health and for the governance of systems fine-tuned on user data.",
       "authors": [
         "shao, w.",
         "Ammerman, B.",
@@ -1807,7 +2088,7 @@
       "source": "medRxiv",
       "date": "2026-12-08T00:00:00+00:00",
       "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369661v1",
-      "abstract": "Parabens are ubiquitous preservatives with endocrine-disrupting activity, yet their contribution to thyroid carcinogenesis is unexplored. We integrated network toxicology, machine learning, and multi-layer validation to test whether paraben exposure is biologically linked to papillary thyroid carcinoma (PTC). Paraben-interacting genes from the Comparative Toxicogenomics Database (1,693) intersected thyroid-cancer genes more often than chance (481 candidates, 1.3-fold, p = 1.6 x 10^-11), concentrating on nuclear-receptor signaling and cell-cycle control. A 117-algorithm benchmark on TCGA-THCA derived a random-survival-forest 21-gene signature (mean C-index 0.797; bootstrap-corrected 0.83) that stratified outcome in the combined cohort (HR 1.29, p = 2.0 x 10^-29; held-out test direction-consistent, p = 0.252), tested positively in GSE33630 (15/20 evaluable genes, FDR < 0.05; anaplastic-versus-normal AUC 0.978), and localized to thyrocytes and stromal cells, where scores tracked tumor differentiation (rho = 0.44) beyond the proliferation module alone. At the population level, urinary parabens showed no association with self-reported thyroid problems (NHANES, n = 11,966), but inversely tracked serum total T4 (all four compounds, FDR < 0.01) and total T3 in a chain-length gradient, with essentially unchanged free T4 and TSH (n = 3,215) - a physiological pattern expected from transport redistribution rather than axis activation - and acute in-vitro exposure repressed rather than activated the signature, so the tumor program is not an acute exposure fingerprint. The strongest experimental anchor for a molecular initiating event is interference with thyroid-hormone transport proteins: butyl- and propylparaben bound transthyretin at AC50 2.26-5.01 uM and butylparaben inhibited thyroxine binding to thyroxine-binding globulin at 41.7 uM, whereas direct THRB binding remains computationally nominated (chain-length-ordered docking, -6.00 to -6.87 kcal/mol; re-docking RMSD 0.687 A), with margins of exposure >=10^3 at the 95th population percentile. Interference with thyroid-hormone distribution, coupled to tumor dedifferentiation, thus emerges as a plausible, testable mechanism linking paraben exposure to PTC biology.",
+      "abstract": "Parabens are ubiquitous preservatives with endocrine-disrupting activity, yet their contribution to thyroid carcinogenesis is unexplored. We integrated network toxicology, machine learning, and multi-layer validation to test whether paraben exposure is biologically linked to papillary thyroid carcinoma (PTC). Paraben-interacting genes from the Comparative Toxicogenomics Database (1,693) intersected thyroid-cancer genes more often than chance (481 candidates, 1.3-fold, p = 1.6 x 10-{superscript 1}{superscript 1}), concentrating on nuclear-receptor signaling and cell-cycle control. A 117-algorithm benchmark on TCGA-THCA derived a random-survival-forest 21-gene signature (mean C-index 0.797; bootstrap-corrected 0.83) that stratified outcome in the combined cohort (HR 1.29, p = 2.0 x 10-{superscript 2}; held-out test direction-consistent, p = 0.252), validated positively in GSE33630 (15/20 evaluable genes, FDR < 0.05; anaplastic-versus-normal AUC 0.978), and localized to thyrocytes and stromal cells, where scores tracked tumor differentiation ({rho} = 0.44) beyond the proliferation module alone. At the population level, urinary parabens showed no association with self-reported thyroid problems (NHANES, n = 11,966), but inversely tracked serum total T4 (all four compounds, FDR < 0.01) and total T3 in a chain-length gradient, with essentially unchanged free T4 and TSH (n = 3,215)-- a physiological pattern expected from transport redistribution rather than axis activation--and acute in-vitro exposure repressed rather than activated the signature, so the tumor program is not an acute exposure fingerprint. The strongest experimental anchor for a molecular initiating event is interference with thyroid-hormone transport proteins: butyl- and propylparaben bound transthyretin at AC50 2.26-5.01 {micro}M and butylparaben inhibited thyroxine binding to thyroxine-binding globulin at 41.7 {micro}M, whereas direct THRB binding remains computationally nominated (chain-length-ordered docking, -6.00 to -6.87 kcal/mol; re-docking RMSD 0.687 [A]), with margins of exposure [&ge;]103 at the 95th population percentile. Interference with thyroid-hormone distribution, coupled to tumor dedifferentiation, thus emerges as a plausible, testable mechanism linking paraben exposure to PTC biology.",
       "authors": [
         "Cui, D.",
         "Ma, X.-Y.",
@@ -1831,25 +2112,164 @@
       "doi": "10.64898/2026.12.01.26369372",
       "arxiv_id": "",
       "pubmed_id": ""
+    },
+    {
+      "title": "Epidemiology and Antimicrobial Resistance of Klebsiella pneumoniae at a Tertiary Oncology Centre in Astana, Kazakhstan: Retrospective Descriptive Surveillance, October 2022-March 2026",
+      "source": "medRxiv",
+      "date": "2026-12-09T00:00:00+00:00",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.10.23.26366297v2",
+      "abstract": "Background: Carbapenem-resistant Klebsiella pneumoniae (CRKP) is a major healthcare-associated pathogen and is included among the World Health Organization's critical-priority bacterial threats. Published antimicrobial-resistance (AMR) surveillance data from Central Asia remain limited. This study describes the distribution of K. pneumoniae resistance phenotypes and available antimicrobial susceptibility patterns at a tertiary oncology centre in Astana, Kazakhstan, using routinely collected institutional data from October 2022 to March 2026. Methods: We conducted a retrospective descriptive surveillance study at the National Research Oncology Centre (NROC). Data were assembled from monthly microbial-landscape reports, a 2025 clinical microbiology register, institutional antibiograms, and an annual AMR monitoring report. The available landscape periods were Q4 2022, January-August 2023, January-September 2024, and Q1 2026; the 2025 source was a clinical register restricted to clinically significant isolates. Resistance phenotypes were extracted according to the institution's 4MRGN, 3MRGN, and ESBL+categories. Antibiogram resistance proportions were calculated as R/(R+S). Because source populations, time coverage, and denominators differed, temporal comparisons are descriptive and are not interpreted as population-level trends. Results: Across the available landscape/register periods, 4MRGN accounted for 58.2-76.4% of recorded K. pneumoniae entries. The locally defined aggregate of 4MRGN, 3MRGN, and ESBL+ranged from 76.0% to 86.8%; however, the 2025 clinical-register denominator was not directly comparable with the landscape-report denominators. In available amikacin susceptibility records, resistance was 8.5% (12/141) in the 2022 dataset, 13.8% (38/276) in January-September 2024, and 38.1% (16/42) in Q1 2026. The January-April 2023 primary reports yielded 1/136 resistant results (0.7%), which conflicts with the 91% susceptibility reported for calendar year 2023 in the institutional annual monitoring presentation and therefore was not combined into a single annual trend. In Q1 2026, amikacin resistance was 65.2% (15/23) among 4MRGN-labelled susceptibility records. Carbapenem resistance remained high in Q1 2026: meropenem 64.0%, imipenem 62.0%, and ertapenem 56.1%. Conclusions: The available institutional records indicate a substantial burden of resistant K. pneumoniae phenotypes at this tertiary oncology centre. The high proportion of 4MRGN and the observed amikacin-resistance proportions, particularly among 4MRGN-abelled records in Q1 2026, support continued standardised surveillance and antimicrobial-stewardship review. Heterogeneous data sources, incomplete calendar coverage, and the absence of patient-level deduplication and molecular characterisation limit direct temporal and causal interpretation. Keywords: Klebsiella pneumoniae; carbapenem resistance; 4MRGN; ESBL; amikacin; antimicrobial resistance; oncology; Kazakhstan; surveillance.",
+      "authors": [
+        "Yessenbayeva, G. A.",
+        "Mukatova, I. Y.",
+        "Zholdybayeva, Y. V.",
+        "Merenkov, Y. A.",
+        "Avakyan, Y. S.",
+        "Berdiyarova, G. S.",
+        "Shalekenov, S. B.",
+        "Khudaibergenova, M. S.",
+        "Burkitbayev, Z. A."
+      ],
+      "doi": "10.64898/2026.10.23.26366297",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Rapid LAMP Assay Development for Diverse Viral Threats using Machine Learning-Guided Primer Design",
+      "source": "medRxiv",
+      "date": "2026-12-09T00:00:00+00:00",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.07.26369868v1",
+      "abstract": "Diagnostics for effective outbreak response must be rapidly designed and deployed at the point-of-need while accommodating pathogen sequence diversity. Loop-mediated isothermal amplification (LAMP) offers rapid, low-equipment nucleic acid detection, but its complex primer architecture makes assay design challenging. Here, we optimized a high-throughput platform to accelerate LAMP assay development and generate large-scale experimental datasets for understanding and predicting LAMP primer performance. During the 2025 Mpox outbreak in Sierra Leone, we rapidly designed primers and incorporated them into an extraction-free, portable LAMP assay that achieved 97.8% and 87.5% concordance with the gold-standard qPCR on extracted DNA and direct clinical lesion swabs respectively. For Lassa virus, a highly diverse diagnostic challenge, iterative empirical screening and sequence-guided optimization achieved 53% overall concordance and up to 92.9% concordance to gold-standard RT-qPCR on samples with high viral loads (Ct <30). To identify general determinants of LAMP performance, we designed and tested a synthetic library of over 100,000 LAMP reactions, and found that target abundance, primer identity, and mismatch position strongly influence amplification. We leveraged these data to train a machine-learning (ML) model to predict rapid amplification (Tp <30 min) with ROC-AUC of 0.875 (95% CI, 0.866-0.883) and rank primer sets by amplification speed (Spearman {rho} = 0.739, 95% CI, 0.724-0.754). Together, these advances establish the GLAMP (Guided LAMP) primer design platform, an empirically informed framework for scalable diversity-aware LAMP assay design across any pathogen.",
+      "authors": [
+        "Levine, Z. C.",
+        "Abay, T.",
+        "Siddiqui, S. M.",
+        "Ramesh, K.",
+        "Gopal, N.",
+        "Baudi, I.",
+        "Ope-ewe, O. O.",
+        "Fofanah, I. U.",
+        "Ebenezer, O. K.",
+        "Saibu, M.",
+        "Rogers, M. M.",
+        "Folefac, A. N.",
+        "Sijuwola, A.",
+        "George, J. S.",
+        "Boakai, A.",
+        "Johnson, C.",
+        "Goah, S.",
+        "Somah, F. O.",
+        "Gomez, M.",
+        "McMahon, K.",
+        "Baek, S. C.",
+        "Sandi, J. D.",
+        "Kallon, T. P.",
+        "Kamara, M. S.",
+        "Soumare, H.",
+        "Tegli, K. V. L.",
+        "Brock-Fisher, T.",
+        "Wang, Y.",
+        "Asay, B.",
+        "Patel, K.",
+        "Mauldin, M. R.",
+        "Amuguni, J. H.",
+        "Gass, J. D.",
+        "Nosamiefan, D.",
+        "Eromon, P.",
+        "Knoll, H.",
+        "Rojas-Puente, E.",
+        "Wilkason, C.",
+        "I'Anson, C.",
+        "Wewior, N.",
+        "Paye, M. F.",
+        "Park, D. J.",
+        "Blumenstiel, B.",
+        "Ozonoff, A."
+      ],
+      "doi": "10.64898/2026.12.07.26369868",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Automated genomic surveillance report cards to enable pathogen control and elimination exemplified by cholera",
+      "source": "medRxiv",
+      "date": "2026-12-09T00:00:00+00:00",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.07.26369863v1",
+      "abstract": "Falling sequencing costs have made pathogen genomic surveillance increasingly attainable, but its true value depends on whether genomic data reach decision-makers in formats that inform actionable decisions. Several vaccine-preventable diseases, including cholera, are targeted for elimination by 2030. Meeting such targets requires genomic evidence to be interpretable by public health teams and decision-makers, not by bioinformaticians alone. Genomic definitions have been incorporated into international cholera control guidelines by the Global Task Force on Cholera Control (GTFCC), offering an opportunity to use genomic reporting to support data-driven public health decision-making. Here, we use cholera as the exemplar for genomic reporting in support of pathogen elimination by presenting VibReport, an open-source application that converts the output of a routine analysis in the Pathogenwatch platform, into four 'genomic surveillance report cards', tailored to distinct audiences, from one-page Executive Summaries to exhaustive reports. Crucially, our reports assess Vibrio cholerae genomes against the GTFCC definition for epidemic cholera, with direct implications for a country's cholera-free status. Together, Pathogenwatch and VibReport lower the barrier to using genomics to inform and report on cholera outbreaks, with VibReport's reporting framework being applicable to any pathogen for which a genomic case definition exists.",
+      "authors": [
+        "Naughton, E. P.",
+        "Kasonde, M.",
+        "Coghlan, A.",
+        "Mokaya, J.",
+        "van de Steeg, G.",
+        "Lassalle, F.",
+        "Pepper, K.",
+        "Bote, L.",
+        "Murphy, D.",
+        "Ng'ombe, H.",
+        "Luchen, C. C.",
+        "Chisenga, C.",
+        "Thomson, N. R.",
+        "Dorman, M. J."
+      ],
+      "doi": "10.64898/2026.12.07.26369863",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Patient-Reported Listening Needs, Audiometry, Age, and Sex Among Hearing Aid Candidates in France",
+      "source": "medRxiv",
+      "date": "2026-12-09T00:00:00+00:00",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.08.26369953v1",
+      "abstract": "Importance : Hearing aid fitting is planned mainly from the audiogram, yet patients seek help for specific listening situations. Whether audiometry predicts these situations is unknown. Objective : To quantify how much audiometric thresholds, speech-in-noise performance, age, and sex explain the listening needs patients prioritize on the Client Oriented Scale of Improvement (COSI), and, secondarily, whether low income is associated with these needs. Design, Setting, and Participants : Cross-sectional study of routinely collected data from 780 audiology centers of a national hearing care provider in France, September 2020 to December 2022. Participants were adults aged 18 to 99 years with symmetrical hearing thresholds, seeking hearing aids for the first time, with complete audiometric and COSI data. Exposures : Pure-tone average (PTA), speech-in-noise signal-to-noise ratio (SNR), age, sex, and enrollment in means-tested health coverage. Main Outcomes and Measures : First-ranked COSI need, classified from free text into standard categories with a validated language model; diversity of needs by degree of hearing loss (normalized entropy). Results : Among 91,287 participants (44,525 [48.8%] female; mean [SD] age, 72.1 [11.8] years; mean [SD] PTA, 42.9 [11.2] dB HL), the most frequent first-ranked needs were group conversation in noise (22.7%), one-to-one conversation in quiet (19.0%), and television or radio (12.0%); 22.5% of needs fell outside the standard categories. A model with PTA, SNR, age, and sex reached a cross-validated macro area under the curve of 0.59 (age and sex alone, 0.57; audiometry alone, 0.55). From 30 to 60 dB HL, the probability of choosing one-to-one conversation in quiet rose by about 10 percentage points. Need heterogeneity was similar from mild to severe hearing loss (normalized entropy, 0.86 to 0.87). Women more often prioritized feeling embarrassed and unfamiliar speakers on the phone; men, group conversation in noise. Independently of age, sex, and audiometry, the 2341 participants with means-tested coverage less often prioritized group conversation in noise (difference, -6.2 percentage points; 95% CI, -7.8 to -4.7). Conclusions and Relevance : In this study, the audiogram shifted the average need profile but did not identify individual needs. Systematic use of patient-reported outcome measures may help tailor rehabilitation at every degree of hearing loss",
+      "authors": [
+        "Morvan, P.",
+        "Campi, M.",
+        "Peters, G.",
+        "Thai-Van, H."
+      ],
+      "doi": "10.64898/2026.12.08.26369953",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Engaging healthcare consumers for priority setting and acceptability of genomics and precision medicine approaches in pregnancy healthcare and research: A mixed methods study",
+      "source": "medRxiv",
+      "date": "2026-12-09T00:00:00+00:00",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.09.29.26363624v2",
+      "abstract": "Background: Pregnancy is a uniquely complex ethical and clinical context in which precision medicine approaches, including genomics-driven risk prediction tools, biomarker-based stratification, and data-intensive analytics, are rapidly evolving. There is a need for community consultation on the ethical, social, and practical implications of precision medicine in pregnancy research and healthcare. Aim: The primary aim of this study was to engage healthcare consumers to assess acceptability of precision medicine approaches in pregnancy research and healthcare. We also identified consumers priorities for future research. Methods: A mixed method study was conducted to determine consumer opinions on the use of precision medicine approaches in pregnancy research and healthcare. Seven in-person workshops were held, with purposeful recruitment to ensure a representative group of healthcare consumers who engage with the healthcare system during pregnancy. These included first-time parents, culturally and linguistically diverse women, First Nations women, and women and their partners who had experienced previous pregnancy complications. Recruitment was conducted through established advocacy networks, and each workshop was facilitated by representatives from each organization. Qualitative analysis of workshop content identified consumer concerns and benefits for the use of precision medicine in pregnancy. Research priorities were also identified, with a quantitative online survey determining priorities of greatest interest for future research. Results: Precision medicine research and the implementation of new technologies in clinical care were acceptable to participants; however, the need for transparency and trust between participants and researchers regarding the use and storage of genetic material was highlighted, particularly among First Nations and culturally and linguistically diverse participants. Quantitative analysis revealed outcomes related to survival and perinatal complications (stillbirth, preterm birth, and labor complications) were the highest-rated consumer research priorities, along with maternal mental health and breastfeeding. When asked whether participants would like to see precision medicine available as part of routine pregnancy care for conditions with available treatments, the participants in this study agreed this would be beneficial. Conclusion: Healthcare consumers supported the use of precision medicine in pregnancy research and its translation into routine clinical care, particularly when effective interventions are available. However, implementation must be underpinned by transparency, trust, culturally appropriate governance, and clear communication about the collection, storage, and use of genetic material. These findings provide a consumer-informed framework for prioritizing future precision medicine research and guiding its responsible translation into pregnancy care.",
+      "authors": [
+        "Grace, T.",
+        "Hoskins, S.",
+        "Pringle, K.",
+        "Cruz, M.",
+        "Ludski, K.",
+        "Usher, L.",
+        "Ghafourniah, N.",
+        "Pennell, C. E."
+      ],
+      "doi": "10.64898/2026.09.29.26363624",
+      "arxiv_id": "",
+      "pubmed_id": ""
     }
   ],
   "source_statuses": [
     {
       "source": "PubMed",
       "success": true,
-      "count": 50,
+      "count": 66,
       "error": ""
     },
     {
       "source": "bioRxiv",
       "success": true,
-      "count": 14,
+      "count": 9,
       "error": ""
     },
     {
       "source": "medRxiv",
       "success": true,
-      "count": 27,
+      "count": 32,
       "error": ""
     }
   ]
