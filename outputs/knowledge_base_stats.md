@@ -1,33 +1,33 @@
 # 知识库统计
 
-更新时间：2026-12-10 15:19:07
+更新时间：2026-12-11 16:18:56
 
-- 累计论文：5555
-- 最近一次新增：65
+- 累计论文：5579
+- 最近一次新增：59
 - 来源数：4
 - 主题数：5
 
 ## 来源统计
 
-- arXiv: 3977
-- bioRxiv: 727
-- PubMed: 462
+- arXiv: 3991
+- bioRxiv: 735
+- PubMed: 464
 - medRxiv: 389
 
 ## 类别统计
 
-- foundation_model: 2654
-- methods: 1675
-- dataset: 630
-- clinical_application: 413
+- foundation_model: 2665
+- methods: 1683
+- dataset: 634
+- clinical_application: 414
 - general: 183
 
 ## 主题统计
 
-- foundation_model_agent: 3702
-- pathogenomics: 195
-- sequencing_bioinformatics: 158
-- application_monitoring: 63
+- foundation_model_agent: 3719
+- pathogenomics: 196
+- sequencing_bioinformatics: 160
+- application_monitoring: 64
 - data_fair_training: 2
 
 ## 索引键
