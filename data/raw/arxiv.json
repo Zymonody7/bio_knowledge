@@ -1,158 +1,33 @@
 {
-  "fetched_at": "2026-12-13T14:21:31.864573+00:00",
+  "fetched_at": "2026-12-14T15:31:08.407213+00:00",
   "query": "(ti:\"pathogen foundation model\" OR abs:\"pathogen foundation model\" OR (all:pathogen AND all:foundation AND all:model)) OR (ti:\"biological foundation model pathogen\" OR abs:\"biological foundation model pathogen\" OR (all:biological AND all:foundation AND all:model)) OR (ti:\"llm for pathogen genomics\" OR abs:\"llm for pathogen genomics\" OR (all:pathogen AND all:genomics)) OR (ti:\"llm for pathogen detection\" OR abs:\"llm for pathogen detection\" OR (all:pathogen AND all:detection)) || (ti:\"agent for clinical microbiology\" OR abs:\"agent for clinical microbiology\" OR (all:agent AND all:clinical AND all:microbiology)) OR (ti:\"multimodal pathogen model\" OR abs:\"multimodal pathogen model\" OR (all:multimodal AND all:pathogen AND all:model)) OR (ti:\"biomedical ai agent\" OR abs:\"biomedical ai agent\" OR (all:biomedical AND all:agent)) OR (ti:\"scientific discovery agent biology\" OR abs:\"scientific discovery agent biology\" OR (all:scientific AND all:discovery AND all:agent)) || (ti:\"llm bioinformatics\" OR abs:\"llm bioinformatics\") OR (ti:\"llm genomics\" OR abs:\"llm genomics\") OR (ti:\"llm proteomics\" OR abs:\"llm proteomics\") OR (ti:\"llm clinical genomics\" OR abs:\"llm clinical genomics\" OR (all:clinical AND all:genomics)) || (ti:\"gene language model\" OR abs:\"gene language model\" OR (all:gene AND all:language AND all:model)) OR (ti:\"protein foundation model\" OR abs:\"protein foundation model\" OR (all:protein AND all:foundation AND all:model)) OR (ti:\"protein language model biomedical\" OR abs:\"protein language model biomedical\" OR (all:protein AND all:language AND all:model)) OR (ti:\"clinical agent infectious disease\" OR abs:\"clinical agent infectious disease\" OR (all:clinical AND all:agent AND all:infectious)) || (ti:\"medical agent microbiology\" OR abs:\"medical agent microbiology\" OR (all:medical AND all:agent AND all:microbiology)) OR (ti:\"language model infectious disease\" OR abs:\"language model infectious disease\" OR (all:language AND all:model AND all:infectious)) OR (ti:\"ai copilot bioinformatics\" OR abs:\"ai copilot bioinformatics\" OR (all:copilot AND all:bioinformatics)) OR (ti:\"multi-agent biomedical research\" OR abs:\"multi-agent biomedical research\" OR (all:multi AND all:agent AND all:biomedical)) || (ti:\"retrieval augmented generation biomedical\" OR abs:\"retrieval augmented generation biomedical\" OR (all:retrieval AND all:augmented AND all:generation)) OR (ti:\"rag clinical microbiology\" OR abs:\"rag clinical microbiology\" OR (all:clinical AND all:microbiology)) OR (ti:\"genomics agent workflow\" OR abs:\"genomics agent workflow\" OR (all:genomics AND all:agent AND all:workflow)) OR (ti:\"fair pathogen dataset\" OR abs:\"fair pathogen dataset\" OR (all:fair AND all:pathogen AND all:dataset))",
-  "count": 7,
+  "count": 1,
   "papers": [
     {
-      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+      "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
       "source": "arXiv",
-      "date": "2026-12-10T18:25:25+00:00",
-      "updated": "2026-12-10T18:25:25+00:00",
-      "url": "http://arxiv.org/abs/2612.17246v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.17246v1",
-      "abstract": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its formation and organization, relate it to parametric and implicit knowledge and to dark knowledge in distillation, and compare studies by content, internal carrier, method, and supporting evidence. Behavioral comparisons reveal when answers change, but attributing a change to knowledge access requires accounting for the evidence each condition provides. Probes can recover information absent from an answer, while targeted interventions on components and computational paths test whether the model uses it to reach a decision. When performance improves, we must also ask where the information comes from. A prompt may cue prior knowledge, a supervised readout may learn part of the task, and a donor model may supply an item-specific clue. We therefore assess reuse by asking how recipients perform on new inputs, whether they still need the donor at inference, and which original capabilities they retain. We also review how studies measure accessibility and stability, use internal signals to assess answer reliability and model capabilities, and weigh gains against computational costs. Open questions include how to validate perceptual and action knowledge that is hard to verbalize, distinguish elicitation from new learning, and trace changes across architectures and updates. For scientific discovery, world models, and agents, the question is whether inferred regularities withstand independent tests, guide prediction and action in new settings, and can be revised in light of counterexamples.",
+      "date": "2026-12-11T16:19:19+00:00",
+      "updated": "2026-12-11T16:19:19+00:00",
+      "url": "http://arxiv.org/abs/2612.18769v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.18769v1",
+      "abstract": "Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field. As frontier agents begin executing long-horizon machine learning and scientific workflows, turning self-improvement (SI) and recursive self-improvement (RSI) from speculation into empirical science has become a central challenge. Yet existing evaluations leave a major blind spot: autonomous research benchmarks freeze the agent and grade only a single task outcome, whereas agent self-evolution benchmarks rely on short, simplified tasks that neither reflect real research complexity nor test whether gains transfer or compound. We introduce RSI-Compass, an open, extensible evaluation framework and benchmark suite for measuring autonomous research, self-improvement, and recursive self-improvement under leakage-free controls. Evaluating six frontier research systems and three distinct self-evolution paradigms uncovers three main findings: (i) no single frontier system dominates across AI systems and scientific discovery; (ii) outer-loop self-improvement reliably boosts long-horizon research, enabling a mid-tier agent to rival or surpass stronger static frontier systems; yet (iii) naive evolution is brittle, as aggressive updates trigger negative transfer when target models scale up and harness gains attenuate across environments. Built to be plug-and-play and algorithm-agnostic, RSI-Compass provides open tasks, verifiable containers, and a live leaderboard for researchers building and benchmarking the next generation of self-improving agents. Code: https://github.com/hypervolve-ai/rsi-compass",
       "authors": [
-        "Fei Shen",
-        "Linrui Xu",
-        "Chuancheng Shi",
-        "Chenhang Cui",
-        "Yixin Xiang",
-        "Yue Feng",
-        "Shuyi Miao",
-        "Jian Yu",
-        "Xiaohao Liu",
-        "Jinhe Bi",
-        "Pengyang Shao",
-        "Yanpeng Sun",
-        "Xiaobo Xia",
-        "Tat-Seng Chua"
+        "Lucian Gu",
+        "Hugo Liu",
+        "Phoenix Yang",
+        "Qianjun Pan",
+        "Harold Liu",
+        "Daniel Zhao",
+        "Tong Li",
+        "Bob Ye",
+        "Cyrus Lin",
+        "Gilfoyle Xu",
+        "Yan Qiao",
+        "Orleans Ou",
+        "Kai Chen"
       ],
       "doi": "",
-      "arxiv_id": "2612.17246v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Iterative Value-Guided Tilting for Fine-Tuning Discrete Diffusion Models",
-      "source": "arXiv",
-      "date": "2026-12-10T17:55:55+00:00",
-      "updated": "2026-12-10T17:55:55+00:00",
-      "url": "http://arxiv.org/abs/2612.17203v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.17203v1",
-      "abstract": "Discrete diffusion models have demonstrated considerable success across generative tasks ranging from natural language to biological sequences. However, fine-tuning these models on fine-grained black-box rewards, such as binding affinity or molecular property scores, remains challenging. We propose a novel algorithm for discrete diffusion models that requires only black-box reward evaluations and iteratively alternates between learning a soft-value function from samples of the current model and updating the generative model using the resulting value estimates. This iterative procedure progressively steers the model toward higher-reward distributions without requiring reward gradients or a pre-collected reward-labeled dataset. We validate our method on DNA sequence design, protein inverse folding, and sentiment-controlled text generation, where it achieves competitive results using only black-box reward evaluations. Using a simple two-dimensional example, we further illustrate the benefit of successive rounds of value estimation and model optimization over a single optimization round.",
-      "authors": [
-        "Jawad Chemaou",
-        "Le-Tuyet-Nhi Pham",
-        "Giovanni Conforti",
-        "Eric Moulines",
-        "Yazid Janati",
-        "Alain Durmus"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.17203v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "RoMem: Role-Owned Memory with Collaboration Traces for Multi-Agent Systems",
-      "source": "arXiv",
-      "date": "2026-12-10T17:09:35+00:00",
-      "updated": "2026-12-10T17:09:35+00:00",
-      "url": "http://arxiv.org/abs/2612.17124v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.17124v1",
-      "abstract": "LLM-based multi-agent systems (MAS) solve complex tasks through role specialization and collaboration, but continual improvement requires reusing past collaborative experience. Existing MAS memory designs are commonly shared, role-aware, or decentralized, yet many still organize memory around task- or episode-level histories. This creates a structural mismatch with how MAS collaborative experience is generated: it emerges from agent-owned structured records connected by communication, handoffs, feedback, and dependencies. We propose RoMem, a role-owned memory framework that aligns memory organization with this collaborative generation process. RoMem stores agent-produced records in owner-specific raw memory pools, represents collaboration traces with a SegmentGraph, and evolves recurring patterns into private, pairwise, and subteam insights. During retrieval, complete raw records remain directly accessible only to their owners, while graph-hop retrieval exposes controlled graph views and scoped insights for role-aware memory augmentation. Experiments on MARBLE/MultiAgentBench and G-Memory show that RoMem achieves the highest overall average score of 67.94, outperforming the strongest baseline by 5.69 points. Across nine framework-task settings under AutoGen, DyLAN, and MacNet, RoMem obtains the best result in eight cases while maintaining favorable runtime-token trade-offs. These results suggest that MAS memory should preserve record ownership, collaboration structure, and evidence-grounded reusable experience.",
-      "authors": [
-        "Yuanyuan Liu",
-        "Zhenbo Fu",
-        "Chaoyi Chen",
-        "Qiange Wang",
-        "Yanfeng Zhang"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.17124v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Coling-UniA at GermEval 2025 Shared Task on Candy Speech Detection: Retrieval Augmented Generation for Identifying Expressions of Positive Attitudes in German YouTube Comments",
-      "source": "arXiv",
-      "date": "2026-12-10T17:02:58+00:00",
-      "updated": "2026-12-10T17:02:58+00:00",
-      "url": "http://arxiv.org/abs/2612.17109v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.17109v1",
-      "abstract": "We present our system for the GermEval 2025 Shared Task on Candy Speech Detection, which focuses on identifying and categorizing positive expressions in German YouTube comments. To address the task, we apply a Retrieval-Augmented Generation approach using large language models, experimenting with two target output formats, an XML-style and a CoNLL-style format. Our few-shot setup, which selects relevant training examples as demonstrations using dense encoders, enables the model to predict labeled spans effectively. Among all configurations, the XML-style prompt with the Qwen model achieved the best performance. Our system ranked third in the official evaluation, highlighting the potential of few-shot prompting of large language models for fine-grained span classification tasks, especially in low-resource scenarios.",
-      "authors": [
-        "Georg Hofmann",
-        "Annemarie Friedrich"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.17109v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Taxonomy-Augmented Synthetic Training Improves Dense Candidate-Job Retrieval: An ESCO Fine-Tuning Study with Multi-Judge LLM Evaluation",
-      "source": "arXiv",
-      "date": "2026-12-10T16:17:08+00:00",
-      "updated": "2026-12-10T16:17:08+00:00",
-      "url": "http://arxiv.org/abs/2612.17026v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.17026v1",
-      "abstract": "We compare ESCO-augmented Cached-MNRL fine-tuning with the Source encoder from our companion study on semantic candidate-job matching. Source is that study's iteration-3 MNRL EmbeddingGemma checkpoint, trained on 110,483 North American applicant-tracking positives. We append 100,000 synthetic job-resume positives generated by GPT-5-mini (temperature $0$) from sampled ESCO occupation and skill attributes and filtered by six rule-based quality gates, yielding 200,099 training pairs. Starting from the released EmbeddingGemma-300M weights rather than the Source checkpoint, we train with the same Cached Multiple Negatives Ranking Loss family for three epochs (37,518 steps). On 2,315 Portugal job descriptions, we compare the released base model (Base), Source, and the ESCO-augmented model under cosine Top-20 vector retrieval in Azure Cosmos DB; five LLM judges score every retrieved candidate on a 1--5 rubric. The ESCO-augmented model outperforms Source: it wins 45.4% to 51.8% of jobs per judge and 1,121 jobs (48.4%) under a three-of-five majority vote, and its mean relevance over the top 20 exceeds Source by 0.06 to 0.12 points and Base by 0.14 to 0.18. Pairwise judge agreement on the winning encoder ranges from 62.7% to 71.0% (Fleiss' $κ= 0.49$). No human relevance labels were available, and Source and ESCO also differ in resume location filtering, training steps, and index provenance, so the gain cannot be attributed to the synthetic pairs alone. Metrics use a corrected nearest-first Top-20 order, although judges saw pre-correction ranks. GPT-5-mini both generated the synthetic pairs and served as a judge, yet it shows a smaller ESCO-Source lead (0.06; 45.4% wins) than the other four judges (0.10--0.12; 45.7%--51.8% wins).",
-      "authors": [
-        "Sai Yashwant",
-        "Siddhartha Jain",
-        "Lori Srivastava",
-        "Samaroha Chatterjee",
-        "Shubham"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.17026v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "When Should Retrieval Trust Its Imagination? From Generated Visual Queries to Retrieval Utility",
-      "source": "arXiv",
-      "date": "2026-01-28T08:58:57+00:00",
-      "updated": "2026-12-10T16:07:41+00:00",
-      "url": "http://arxiv.org/abs/2601.20391v2",
-      "pdf_url": "https://arxiv.org/pdf/2601.20391v2",
-      "abstract": "Interactive text-to-image retrieval refines queries over dialogue turns to locate a target photograph. Rendering dialogues as visual proxies supplies complementary cues, yet per-turn synthesis incurs nearly 2,000-fold latency over text search and forces generators to invent unstated details that promote rivals and hurt ranking. Building reliable, low-latency systems therefore hinges on whether dialogue faithfulness predicts utility and when to fuse proxies, fall back to text, or skip synthesis. On our 1.36M VisDial corpus (GA-VisDial), we introduce Text-Anchored Residual Fusion (TARFuSE) and a portable multi-view alignment objective, crossing standard and multi-view supervision across feature addition, our prior scalar-gated ADaFuSE, and TARFuSE alongside post-generation routing and pre-generation schedules. Three generalizable insights emerge. First, utility reflects gallery competition rather than isolated faithfulness, because top rivals rise nearly in lockstep (94-97% of the target's gain), letting faithful proxies hurt search while conflicting ones often help. Second, strong unimodal fallback outweighs post-hoc routing; enabling multi-view alignment within fixed architectures eliminates weak text branches and shrinks per-dialogue routing gains (from +1.57 to +0.33 points for addition and +0.94 to +0.20 for ADaFuSE), while compact text-dominant gating lets 13.39M ADaFuSE match 57.92M TARFuSE on recall and trajectory quality where unweighted addition degrades fused search. Third, synthesis pays off mainly in late, detailed turns; post-generation routing saves zero latency, whereas late-round scheduling keeps recall within 0.3 points while skipping over half of generations. Generation-augmented retrieval should thus prioritize multi-view alignment, lightweight gating, and late-round synthesis.",
-      "authors": [
-        "Zijun Long",
-        "Yixiao Liu",
-        "Kangheng Liang",
-        "Zhuocheng Zhang",
-        "Xingwu Zhang",
-        "Guanxuan Li",
-        "Quan Zhou",
-        "Paul Henderson",
-        "Richard McCreadie"
-      ],
-      "doi": "",
-      "arxiv_id": "2601.20391v2",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Can Coding Agents Build Search Engines?",
-      "source": "arXiv",
-      "date": "2026-12-10T15:59:56+00:00",
-      "updated": "2026-12-10T15:59:56+00:00",
-      "url": "http://arxiv.org/abs/2612.16984v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.16984v1",
-      "abstract": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization. Search-Engine Bench comprises 47 realistic tasks spanning the modern search stack, including building and optimizing search pipelines, training backbone models, and developing retrieval-augmented generation systems. Each task separates interactive development on public validation data from isolated evaluation on private held-out queries. We further evaluate representative proprietary and open-weight LLMs paired with widely used coding-agent harnesses. Our experimental results show that, although coding agents can produce executable solutions on most runs, substantial limitations remain in adapting to task-specific requirements, balancing search quality against latency and resource constraints, effectively leveraging validation feedback, and generalizing to unseen queries. These findings highlight key directions for advancing coding agents in autonomous search engine development. We publicly release the complete benchmark data and evaluation toolkit to facilitate future research, and welcome community contributions to continuously expand the benchmark.",
-      "authors": [
-        "Jianlyu Chen",
-        "Bingyu Yan",
-        "Haoran Jin",
-        "Niklas Muennighoff",
-        "Jianjin Zhang",
-        "Nan Wang",
-        "Jiahao Wang",
-        "Lei Xiong",
-        "Siqi Bao",
-        "Chaozhuo Li",
-        "Qiwei Ye",
-        "Defu Lian",
-        "Zheng Liu"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.16984v1",
+      "arxiv_id": "2612.18769v1",
       "pubmed_id": ""
     }
   ],
@@ -160,7 +35,7 @@
     {
       "source": "arXiv",
       "success": true,
-      "count": 7,
+      "count": 1,
       "error": ""
     }
   ]
