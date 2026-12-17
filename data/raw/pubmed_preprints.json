@@ -1,8 +1,264 @@
 {
-  "fetched_at": "2026-12-16T12:19:15.890263+00:00",
+  "fetched_at": "2026-12-17T07:11:07.509714+00:00",
   "query": "(\"pathogenomics\"[Title/Abstract]) OR (\"infectious disease genomics\"[Title/Abstract] OR (infectious[Title/Abstract] AND disease[Title/Abstract] AND genomics[Title/Abstract])) OR (\"pathogen genomics\"[Title/Abstract] OR (pathogen[Title/Abstract] AND genomics[Title/Abstract])) OR (\"microbial genomics\"[Title/Abstract] OR (microbial[Title/Abstract] AND genomics[Title/Abstract])) OR (\"microbial genetics infectious disease\"[Title/Abstract] OR (microbial[Title/Abstract] AND genetics[Title/Abstract] AND infectious[Title/Abstract] AND disease[Title/Abstract])) OR (\"pathogen gene regulation\"[Title/Abstract] OR (pathogen[Title/Abstract] AND gene[Title/Abstract] AND regulation[Title/Abstract])) OR (\"pathogen virulence gene\"[Title/Abstract] OR (pathogen[Title/Abstract] AND virulence[Title/Abstract] AND gene[Title/Abstract])) OR (\"resistance gene pathogen\"[Title/Abstract] OR (resistance[Title/Abstract] AND gene[Title/Abstract] AND pathogen[Title/Abstract])) OR (\"host gene expression infection\"[Title/Abstract] OR (host[Title/Abstract] AND gene[Title/Abstract] AND expression[Title/Abstract] AND infection[Title/Abstract])) OR (\"host response transcriptomics infection\"[Title/Abstract] OR (host[Title/Abstract] AND response[Title/Abstract] AND transcriptomics[Title/Abstract] AND infection[Title/Abstract])) OR (\"pathogen evolution\"[Title/Abstract] OR (pathogen[Title/Abstract] AND evolution[Title/Abstract])) OR (\"pathogen surveillance\"[Title/Abstract] OR (pathogen[Title/Abstract] AND surveillance[Title/Abstract])) OR (\"unknown pathogen discovery\"[Title/Abstract] OR (unknown[Title/Abstract] AND pathogen[Title/Abstract] AND discovery[Title/Abstract])) OR (\"clinical metagenomics\"[Title/Abstract] OR (clinical[Title/Abstract] AND metagenomics[Title/Abstract])) OR (\"metagenomics pathogen detection\"[Title/Abstract] OR (metagenomics[Title/Abstract] AND pathogen[Title/Abstract] AND detection[Title/Abstract])) OR (\"host-pathogen interaction\"[Title/Abstract] OR (host[Title/Abstract] AND pathogen[Title/Abstract] AND interaction[Title/Abstract])) OR (\"infectious disease surveillance\"[Title/Abstract] OR (infectious[Title/Abstract] AND disease[Title/Abstract] AND surveillance[Title/Abstract])) OR (\"pathogen variant tracking\"[Title/Abstract] OR (pathogen[Title/Abstract] AND variant[Title/Abstract] AND tracking[Title/Abstract]))",
-  "count": 50,
+  "count": 55,
   "papers": [
+    {
+      "title": "Future applications of radiomics in immuno-oncology drug development.",
+      "source": "PubMed",
+      "date": "2026-12-16T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199071/",
+      "abstract": "Immuno-oncology drug development is increasingly challenged by the need to define biologically effective doses, identify clinically meaningful biomarkers, and interpret atypical response patterns in heterogeneous trial populations. As immunotherapies expand beyond checkpoint blockade, immune-mediated tumor control has become biologically more complex than conventional development frameworks can fully capture. Response Evaluation Criteria in Solid Tumors (RECIST) remains essential for standardized response assessment, but size-based criteria may not adequately reflect delayed tumor regression, inflammatory enlargement, pseudoprogression, mixed responses across metastatic sites, or clinical benefit beyond initial radiologic progression. Similarly, established tissue-based and blood-based biomarkers provide important mechanistic information but remain incomplete: tissue assays are limited by sampling bias and restricted spatial coverage, whereas blood-based biomarkers enable serial monitoring but often lack lesion-level resolution.Radiomics offers a complementary imaging biomarker strategy by converting routine CT, MRI, and positron emission tomography (PET) images into quantitative, lesion-specific phenotypes that capture tumor architecture, spatial heterogeneity, stromal context, and imaging correlates of the tumor-immune microenvironment. When incorporated prospectively into early-phase immuno-oncology trials, radiomics may provide preliminary pharmacodynamic evidence of immune engagement by detecting tumor and stromal remodeling before conventional radiographic response becomes apparent. By assessing each lesion individually and longitudinally, radiomics can clarify heterogeneous response patterns, distinguish indolent progression from latent benefit, characterize organ-specific patterns of resistance, and support dose and schedule selection when maximum tolerated dose is not informative. Beyond tumor assessment, radiomics may also enable serial evaluation of normal tissues, supporting earlier detection of organ-specific immune-mediated injury, and improved toxicity-risk stratification.Realizing this potential will require rigorous methodological and biological validation. Standardized image acquisition, segmentation, preprocessing, feature extraction, and reporting are needed to reduce technical variability and support reproducibility. Models should be externally validated across institutions, scanners, tumor types, imaging platforms, and immunotherapy classes, and should be benchmarked against clinical variables, conventional imaging, and established biomarkers. Biological anchoring through integration with pathology, genomics, transcriptomics, liquid biopsy, immune profiling, and molecular imaging will be critical to ensure interpretability and clinical relevance. With these foundations, radiomics can serve as an adjunct biomarker layer, not a replacement for RECIST, enabling more spatially resolved, biologically informed, and patient-centered development of next-generation immunotherapies across diverse early and late trials.",
+      "authors": [
+        "Harold Nathan Tan",
+        "Oriol Mirallas",
+        "Aung Naing",
+        "Laurent Dercle",
+        "Stephane Champiat"
+      ],
+      "doi": "10.1136/jitc-2026-015924",
+      "arxiv_id": "",
+      "pubmed_id": "43199071"
+    },
+    {
+      "title": "Clinical and Genetic Characteristics of Children with Suspected Thyroid Dyshormonogenesis: A Single-Center Experience.",
+      "source": "PubMed",
+      "date": "2026-12-16T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198926/",
+      "abstract": "Thyroid dyshormonogenesis is a genetically heterogeneous cause of congenital hypothyroidism. This study aimed to investigate the clinical and genetic characteristics of children with suspected thyroid dyshormonogenesis using targeted next-generation sequencing and to evaluate genotype-phenotype correlations associated with genetic variants. This retrospective single-center study included 52 children with suspected thyroid dyshormonogenesis who underwent targeted congenital hypothyroidism gene panel sequencing between May 2021 and May 2024. Demographic, clinical, biochemical, treatment, and genetic data were reviewed. Genetic variants were classified according to the recommendations of the American College of Medical Genetics and Genomics. Clinical characteristics were compared according to variant status. Genetic variants were detected in 18 of 52 children (34.6%). After excluding one individual from each of the three sibling pairs, comparative analyses were performed in 49 unrelated patients, including 15 patients with detected variants and 34 patients without detected variants. A family history of congenital hypothyroidism, a family history of thyroid disease, parental consanguinity, and goiter were significantly more frequent among patients with detected variants. These patients also had slightly lower baseline free thyroxine concentrations and higher final levothyroxine doses. However, baseline and final thyroid-stimulating hormone concentrations did not differ significantly between groups. Genetic variants were detected in approximately one-third of children with suspected thyroid dyshormonogenesis. However, variant detection should not be equated with a definitive molecular diagnosis. Family history, parental consanguinity, and goiter were associated with variant detection. Given the heterogeneity of the cohort, potential selection bias, and the lack of adjustment for age and treatment duration in levothyroxine dose comparisons, these findings should be interpreted with caution.",
+      "authors": [
+        "Berna Singin",
+        "Hale Tuhan",
+        "Sezin Yakut Uzuner",
+        "Ebru Barsal Çetiner",
+        "Kürşat Çetin",
+        "Zeynep Donbaloğlu",
+        "Özden Altiok Clark",
+        "Mesut Parlak"
+      ],
+      "doi": "10.1055/a-3016-8635",
+      "arxiv_id": "",
+      "pubmed_id": "43198926"
+    },
+    {
+      "title": "Drivers of Avipoxvirus Prevalence in Wild Birds: A Case Study and Global Meta-Analysis.",
+      "source": "PubMed",
+      "date": "2026-12-16T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198913/",
+      "abstract": "Avipoxvirus is a globally distributed, vector-borne pathogen causing variable signs that are often overlooked. Although infections can appear benign, their effects on survival, reproduction, and population dynamics remain poorly understood. Herein, we initially conducted a case study of avipoxvirus prevalence in two fairy-wren species: Malurus coronatus (Purple-crowned Fairy-wren) and Malurus cyaneus (Superb Fairy-wren). The comprehensive PCR screening of symptomatic and asymptomatic individuals of the two wild fairy-wren species (n=1,395 samples) yielded no positives, suggesting either a true absence or an extremely low prevalence of the virus, possibly reflecting host immunity, limited exposure, or the inherent limitations of noninvasive sampling. After the prevalence study, we performed a meta-analysis of published avipoxvirus prevalence in wild birds to investigate biogeographic and methodologic influences. The meta-analysis comprised 46 studies, including this fairy-wren study, covering 72 avian species across 10 taxonomic orders from diverse climates and regions. Overall prevalence was 6.9%, with substantial heterogeneity among studies (0-97%). Landmass type was the strongest predictor of variation, with islands having a higher prevalence than mainland regions. The avipoxvirus detection method used was also a predictor of variation: serologic (antibody-based) studies reported the highest prevalence, whereas PCR-based studies reported the lowest prevalence. By contrast, climate (tropical, subtropical, temperate), geographic location (Asia-Pacific, Europe and Africa, North America and the Caribbean, and South America), and study duration did not significantly influence prevalence. Although vector-borne pathogens are often more prevalent in tropical regions, the absence of variation across continents or climates highlights avipoxvirus as a global phenomenon. These results indicate that avipoxvirus may be absent or rare in Australian fairy-wrens and that methodologic differences partly explain variation in global prevalence, although much heterogeneity remains unexplained. Standardized laboratory methods and broader sampling are needed to improve understanding of avipoxvirus dynamics and assess its impacts on free-living bird populations.",
+      "authors": [
+        "Jessica Guster",
+        "Franziska Hacker",
+        "Ian R Hoppe",
+        "Samuele Ramellini",
+        "Subir Sarker",
+        "Niki Teunissen",
+        "Anne Peters",
+        "Justin R Eastwood"
+      ],
+      "doi": "10.7589/JWD-D-26-00023",
+      "arxiv_id": "",
+      "pubmed_id": "43198913"
+    },
+    {
+      "title": "Establishment and application of a TaqMan RT-qPCR assay for the rapid detection of Penaeus vannamei picornavirus (PvPV).",
+      "source": "PubMed",
+      "date": "2026-12-16T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198853/",
+      "abstract": "As an emerging viral pathogen, the Penaeus vannamei picornavirus (PvPV) poses a growing threat to the sustainable development of global shrimp aquaculture. In this study, a highly sensitive TaqMan reverse-transcription quantitative PCR (RT-qPCR) assay specifically targeting the PvPV genome was developed and optimized. Following the optimization of primer/probe designs and reaction parameters, the absolute limits of detection (LOD) for the pMD18T-PvPV recombinant plasmid and standard RNA were established at 4.14 and 5.09 copies per reaction, respectively, with both correlation coefficients (R 2 ) exceeding 0.99. The assay demonstrated excellent reproducibility, with both intra- and inter-assay CV below 1.82% and 1.98%, respectively. Clinical screening of 286 shrimp samples collected from various aquaculture regions in China revealed a PvPV detection rate of 84.6% (95% CI: 77.98% - 88.34%) based on the newly developed method. Furthermore, parallel histopathological evaluations of the TaqMan RT-qPCR-positive samples via hematoxylin and eosin (H&E) staining and in situ hybridization (ISH) unequivocally confirmed localized PvPV infection and active viral replication within the hepatopancreas of the affected P. vannamei. In summation, the developed TaqMan RT-qPCR assay provides a rapid and robust tool for the qualitative and quantitative detection of PvPV in shrimp culture, offering critical technical support for PvPV epidemiological surveillance and its effective prevention and control.",
+      "authors": [
+        "Zhanqing Sun",
+        "Ping Li",
+        "Jimusi Ren",
+        "Jiwu Zhang",
+        "Shuang Liu",
+        "Yichen Liu",
+        "Qingli Zhang"
+      ],
+      "doi": "10.1016/j.jip.2026.108807",
+      "arxiv_id": "",
+      "pubmed_id": "43198853"
+    },
+    {
+      "title": "Mycoplasma pneumoniae infection and immune profiles of hospitalized children in Beijing during 2023-2025.",
+      "source": "PubMed",
+      "date": "2026-12-16T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198766/",
+      "abstract": "To investigate the epidemiological characteristics, co-detection patterns and immune profiles of Mycoplasma pneumoniae infection in hospitalized children during 2023-2025 in Beijing. A total of 14,802 children hospitalized between January 2023 and December 2025 were retrospectively enrolled. M. pneumoniae infection was confirmed by PCR and/or serology. Multi-repiriatory pathogen detection was performed in 470 children using comprehensive multiplex molecular assays. Lymphocyte subsets and serum cytokine levels were also analyzed. Among 14,802 patients, the overall M. pneumoniae positivity rate was 27.7% (4096/14802). The annual positivity rate increased from 21.7% in 2023 to 43.8% in 2024 and declined to 8.4% in 2025. Positivity was highest in school-age children (44.0%), and was higher in boys than in girls (29.0% vs. 26.5%, P < 0.001). Among 470 patients underwent complete multi-pathogen testing, 144 (30.6%) had at least one additional pathogen detected. The main co-detected pathogens included human rhinovirus, adenovirus, Streptococcus pneumoniae, RSV, and human metapneumovirus. Viral co-detection was associated with significantly decreased CD3 + and CD4 + T-cell counts, whereas co-detection overall was associated with elevated IL-6, IL-8, and TNF-a levels (P < 0.05). M. pneumoniae infection in children exhibited a distinct epidemiological pattern during 2023-2025, with school-age children being the most affected population. Viral co-detection was associated with altered cellular immune profiles, while co-detection overall was associated with elevated pro-inflammatory cytokine levels.",
+      "authors": [
+        "Yuhan Pu",
+        "Yanling Feng",
+        "Shao Sun",
+        "Yueqing Liang",
+        "Bing Du",
+        "Hanqing Zhao",
+        "Yu Sun",
+        "Feng He",
+        "Linqing Zhao",
+        "Lijuan Ma",
+        "Liwei Gao",
+        "Guanhua Xue"
+      ],
+      "doi": "10.1016/j.ijid.2026.109362",
+      "arxiv_id": "",
+      "pubmed_id": "43198766"
+    },
+    {
+      "title": "Genomic epidemiology of the 2017-2023 outbreak of Mycoplasma bovis sequence type ST21 in New Zealand.",
+      "source": "PubMed",
+      "date": "2026-12-16T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197772/",
+      "abstract": "Mycoplasma bovis was first detected in cattle in New Zealand in 2017, prompting an eradication programme that incorporated extensive surveillance and a test-and-cull policy. Genome sequence data and phylodynamic models were used to inform decision making throughout the eradication programme. Isolates from 697 cattle on 126 farms were collected and sequenced between July 2017 and December 2023. Phylodynamic models were used to estimate the time of most recent common ancestor, the effective reproduction number (Reff) and effective population size, and long-range and local between-farm transmission dynamics. The analysis revealed the dramatic impact of movement restrictions and culling up to early 2020, with a sharp reduction in the Reff to less than 1 in 2018/9 and the extinction of two of three major lineages in 2020. This was followed by three-years of residual infection in farms in the South Island, associated with persistent infection of a large feedlot farm and nearby farms. The comprehensive dataset of genomic and epidemiological data provided a unique opportunity to study the dynamics of a country-wide outbreak of a single-host pathogen from first detection to potential eradication, underlining the utility of integrated genomic surveillance during an outbreak response.",
+      "authors": [
+        "Nigel P French",
+        "Amy Burroughs",
+        "Barbara Binney",
+        "Samuel J Bloomfield",
+        "Simon M Firestone",
+        "Jonathan Foxwell",
+        "Edna Gias",
+        "Kate Sawford",
+        "Mary van Andel",
+        "David Welch",
+        "Patrick J Biggs"
+      ],
+      "doi": "10.1371/journal.ppat.1014155",
+      "arxiv_id": "",
+      "pubmed_id": "43197772"
+    },
+    {
+      "title": "TabPFN-Based Cross-Platform Transcriptomic Classification and Candidate Biomarker Prioritization in Lung Adenocarcinoma.",
+      "source": "PubMed",
+      "date": "2026-12-16T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197155/",
+      "abstract": "Lung adenocarcinoma (LUAD) is a leading cause of cancer death, and its molecular heterogeneity creates a need for reliable diagnostic biomarkers. We evaluated TabPFN, a pretrained transformer for tabular data, for LUAD transcriptomic classification and biomarker discovery. Three Gene Expression Omnibus (GEO) microarray cohorts were harmonized with ComBat (5,484 shared genes), whereas The Cancer Genome Atlas (TCGA)-LUAD RNA-seq cohort was kept separate as an external test set. Within the GEO training partition (stratified 80/20 split), the 2,000 most variable genes were reduced to 100 by ANOVA. TabPFN was compared with CatBoost, XGBoost and Random Forest, which were run under fixed, regularized settings. All models reached near-ceiling ROC-AUCs (≥ 0.998). On TCGA-LUAD, TabPFN achieved 98.5% accuracy, 98.3% sensitivity, 100% specificity and a Matthews correlation coefficient (MCC) of 0.924, exceeding the comparators in bootstrap analysis. Because discrimination was nearly identical, this gain reflects better cross-platform transfer of the GEO-derived decision threshold rather than superior discrimination. This performance also exceeded that reported in two recent TabPFN studies of LUAD based on clinical variables (test AUC 0.842) and CT radiomic features (external macro-AUC 0.781-0.911), although differences in task and data preclude a direct head-to-head comparison. SHAP ranking on GEO data, protein-protein interaction analysis and single-cell RNA-seq profiling prioritized 11 candidate genes: CAT, CAV1, EPAS1, FABP4, FCN3, GPM6B, HBB, RAMP2, SERINC2, SERPING1 and SFTPC. Most separated tumor from normal tissue with AUC > 0.96. In exploratory univariable analysis CAT (HR = 0.68), SFTPC (HR = 0.69) and GPM6B (HR = 0.74) expression showed nominal associations with longer overall survival in TCGA-LUAD, whereas the other genes were not prognostic. The application of the TabPFN transformer- based model to LUAD transcriptomics identifies potential biomarkers and therapeutic targets, thereby laying a crucial foundation for future clinical interventions.",
+      "authors": [
+        "Adil Farooq",
+        "Yiran Zhang",
+        "Muhammad Rizwan",
+        "Haseeb Nisar",
+        "Muhammad Imran",
+        "Kashif Iqbal Sahibzada",
+        "Bo Yan",
+        "Shulin Zhang",
+        "Timo Teimonen",
+        "Waqar Ali",
+        "Janne Kulpakko",
+        "Xiaotong Song",
+        "Saleh Alwahaishi",
+        "Yonghong Zhang",
+        "Dongqing Wei"
+      ],
+      "doi": "10.1007/s12539-026-00896-7",
+      "arxiv_id": "",
+      "pubmed_id": "43197155"
+    },
+    {
+      "title": "Delphi Consensus Statement: Management of Common Invasive Fungal Infections in Adult Solid Organ Transplant Recipients in India.",
+      "source": "PubMed",
+      "date": "2026-12-16T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197149/",
+      "abstract": "Invasive fungal infections (IFIs) cause significant morbidity and mortality in solid organ transplant (SOT) recipients. India faces a distinct epidemiological burden, with disproportionately high rates of mucormycosis and aspergillosis, high environmental mold exposure, and widespread uncontrolled diabetes; yet no India-specific consensus guidance exists for this population. We conducted a modified Delphi consensus with 25 experts across India representing infectious diseases, clinical microbiology, pulmonary medicine and transplant medicine. Two rounds of anonymous surveys were conducted. Consensus was defined as ≥ 70% agreement or disagreement. The process followed the Conducting and Reporting Delphi Studies reporting guideline. We evaluated epidemiology, risk stratification, clinical features, imaging, laboratory diagnosis, prophylaxis, and treatment. Key findings included: non-albicans Candida species predominate over C. albicans with rising incidence of azole-resistant Candida species, drug resistant Aspergillus spp. and mucormycosis. Diagnostic recommendations included tissue biopsy and bronchoalveolar lavage (BAL) as preferred diagnostic specimens; sputum as an acceptable alternative in resource limited settings, galactomannan thresholds for BAL (> 1.0) and serum (> 0.7/1.0); commercial polymerase chain reactions (PCRs) (not in-house assays) endorsed for Aspergillus and Mucorales; no consensus on β-D-glucan (BDG) for routine screening though serial testing is useful in invasive candidiasis. Treatment recommendations included echinocandins as first-line therapy for invasive candidiasis with fluconazole step-down; liposomal amphotericin B as unequivocal first-line therapy for mucormycosis. No consensus was achieved on first-line therapy for invasive aspergillosis (voriconazole vs. liposomal amphotericin B). Prophylaxis with fluconazole for liver transplant recipients, mold-active azoles for lung transplant recipients for six months (agent: no consensus), and trimethoprim- sulfamethoxazole (TMP-SMX) prophylaxis for all SOT recipients was recommended. We provide region-specific, resource-sensitive guidance for IFI management in SOT recipients, complementing international recommendations while identifying key priorities for prospective evaluation across South and Southeast Asia. A key strength of this consensus is its adaptation to the Indian epidemiological context, where there is a higher burden of aspergillosis and mucormycosis, likely driven by environmental mold exposure and uncontrolled diabetes mellitus, resulting in a strong emphasis on early suspicion and aggressive management of mold infections.",
+      "authors": [
+        "Nandini Sethuraman",
+        "Ram Gopalakrishnan",
+        "Ramasubramanian Venkatasubramanian",
+        "Vidya Krishna",
+        "Ritesh Agarwal",
+        "Valliappan Muthu",
+        "Kathirvel Soundappan",
+        "Subramanian Swaminathan",
+        "Suneetha Narreddy",
+        "P Senthur Nambi",
+        "Parikshit Prayag",
+        "Inderpaul Singh",
+        "Tanu Singhal",
+        "Vishnu Rao Polati",
+        "Swati Rajagopal",
+        "Surabhi Madan",
+        "Subash Verma",
+        "Biju George",
+        "Joseph John",
+        "Vasant Nagvekar",
+        "Shivaprakash Rudramurthy",
+        "Priscilla Rupali",
+        "Kirti Sabnis",
+        "Sachin Jadhav",
+        "Santanu Sen",
+        "Arunaloke Chakrabarti"
+      ],
+      "doi": "10.1007/s11046-026-01125-x",
+      "arxiv_id": "",
+      "pubmed_id": "43197149"
+    },
+    {
+      "title": "Artificial Intelligence for Integrated One Health Disease Intelligence: From Multisectoral Surveillance to Implementation.",
+      "source": "PubMed",
+      "date": "2026-12-16T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197104/",
+      "abstract": "Emerging infectious diseases and antimicrobial resistance arise across interconnected human, animal, environmental, and food systems, yet surveillance remains fragmented. This critical narrative review examines how artificial intelligence (AI) can integrate heterogeneous multisectoral data to support One Health disease intelligence and distinguishes demonstrated applications from developmental and conceptual approaches. We evaluate AI applications in zoonotic disease surveillance, antimicrobial resistance, pathogen genomics, environmental and wastewater monitoring, and food and agricultural systems, with particular attention to fungal genomic surveillance and antifungal resistance. Across these domains, major barriers include data fragmentation, limited external and prospective validation, geographic and population bias, weak interoperability, and uncertain integration into operational decision-making. We propose an iterative data-to-action framework linking multisectoral data harmonization, AI analysis, human-validated decision support, coordinated cross-sector action, and outcome evaluation. Effective deployment will require transparent governance, human oversight, equitable data representation, and evaluation based on measurable public-health and One Health outcomes.",
+      "authors": [
+        "Taha Majid Mahmood Sheikh",
+        "Naveed Ahmed",
+        "Abdur Rauf Khalid",
+        "Xiaoyang Jiao",
+        "Gustavo Henrique Goldman"
+      ],
+      "doi": "10.1007/s44197-026-00683-z",
+      "arxiv_id": "",
+      "pubmed_id": "43197104"
+    },
+    {
+      "title": "Distinguishing Acinetobacter baumannii within the Acinetobacter calcoaceticus-baumannii complex using a topA -targeted RPA/CRISPR-Cas13a-based detection assay.",
+      "source": "PubMed",
+      "date": "2026-12-16T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196512/",
+      "abstract": "Accurate differentiation of Acinetobacter baumannii from other members of the Acinetobacter calcoaceticus-baumannii complex presents a persistent clinical challenge due to their high phenotypic and genotypic similarities. In this study, we developed a rapid RPA/CRISPR-Cas13a-based diagnostic platform targeting the topA gene to achieve precise species-level identification. This assay integrates isothermal recombinase polymerase amplification with Cas13a-mediated detection, supporting both real-time fluorescent and end-point lateral flow readouts. The assay demonstrates a limit of detection of 1.2 copies/µL after a 60-min Cas13a reaction. Validation across 70 clinical isolates confirmed that the topA -targeted assay effectively discriminates A. baumannii from closely related species, including A. nosocomialis , A. seifertii , and A. pittii . When evaluated against quantitative PCR, the assay yielded 100% sensitivity (95% confidence interval [CI]: 88.43%-100.00%) and 100% specificity (95% CI: 91.19%-100.00%). The colony-to-result workflow requires 60 to 90 min, providing a substantial reduction in diagnostic turnaround time compared with traditional culture methods. By circumventing the specificity limitations of conventional molecular targets, such as bla OXA-51 , this portable platform offers high-precision A. baumannii detection suitable for resource-limited settings.IMPORTANCE Acinetobacter baumannii is a primary cause of severe nosocomial infections, frequently involving multidrug-resistant strains. Accurate identification of this pathogen is confounded by its phenotypic similarity to other species within the Acinetobacter calcoaceticus-baumannii complex. Diagnostic misidentification can delay appropriate antimicrobial treatment. This study details a rapid, highly specific CRISPR-based assay targeting the topA gene. The assay achieves 100% accuracy across 70 clinical isolates within 60 to 90 min compared with multi-day culture. Requiring no specialized thermocycling equipment, this cost-effective assay can be adopted in laboratories without molecular infrastructure, supporting antimicrobial stewardship and improved patient outcomes.",
+      "authors": [
+        "Rattapha Chinli",
+        "Ngamnete Phongpratheepchai",
+        "Perapon Nitayanon",
+        "Usa Kijsinthopchai",
+        "Pensiri Disthaporn",
+        "Supathep Tansirichaiya",
+        "Iyarit Thaipisuttikul",
+        "Chayasith Uttamapinant",
+        "Claire Chewapreecha",
+        "Phoom Chairatana"
+      ],
+      "doi": "10.1128/spectrum.01525-26",
+      "arxiv_id": "",
+      "pubmed_id": "43196512"
+    },
+    {
+      "title": "Development of a Diagnostic Prenatal Genomics Program in Southeastern Mexico: Insights Into Fetal Presentation of Genetic Syndromes in the Latino Population.",
+      "source": "PubMed",
+      "date": "2026-12-16T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196289/",
+      "abstract": "Although recent progress in prenatal genomics has advanced knowledge on fetal genetic disorders, limited diversity in large studies hinders our understanding of fetal phenotypes in some groups, such as Latinos. Deep fetal phenotyping and access to genetic testing in Latin America are scarce. This study introduces a private prenatal genetic program serving a population with predominantly Amerindian ancestry in Southeast Mexico. This retrospective cohort study involved patients requiring prenatal genetic diagnosis. Overall, 91 diagnostic procedures (72 amniocentesis, 9 chorionic villus samplings, and 10 terminations of pregnancy) were performed. Patients were evaluated by maternal-fetal medicine specialists and were referred for clinical genetics consultation to optimize testing. Various genetic testing methods were used, including karyotyping, microarray analysis, rapid FISH for common trisomies, gene panels, and exome sequencing. Trisomy 18 was the most frequent cytogenetic abnormality. Pathogenic or likely pathogenic variants were detected in 25% of the exome-sequencing pregnancies, while definitive diagnoses were achieved in 70% of patients with terminations of pregnancy. Our findings highlight the challenges in establishing a prenatal diagnosis program in the private sector of a developing country. They also provide insights into prenatal manifestations of genetic syndromes and expand the spectrum of phenotypes associated with well-characterized disorders.",
+      "authors": [
+        "Raul E Piña-Aguilar",
+        "María A Araiza-Illán",
+        "Valeria M Barrón-de la Cruz",
+        "Abraham A Martínez-León",
+        "Alonso Ortegón-López",
+        "Cinthia R Molina-Queb",
+        "Azucena Salazar-Oroz",
+        "Eduardo Guzmán-González",
+        "Daniela Paz-Cervantes",
+        "Leticia E Burgos-Mora",
+        "Mario A Patrón-Vázquez",
+        "Silvia Pacheco-León",
+        "Mónica G Castillo-Medellin",
+        "Jaime León-Cabrera",
+        "Ji Hye Kim",
+        "Go Hun Seo",
+        "Sergio H Hernández-López"
+      ],
+      "doi": "10.1002/ajmg.c.70046",
+      "arxiv_id": "",
+      "pubmed_id": "43196289"
+    },
     {
       "title": "The impact of structural genomics on chemical probes.",
       "source": "PubMed",
@@ -33,6 +289,42 @@
       "pubmed_id": "43193733"
     },
     {
+      "title": "Long non-coding RNAs in poultry immune responses: Epigenetic mechanisms and roles in major bacterial diseases.",
+      "source": "PubMed",
+      "date": "2026-12-16T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192740/",
+      "abstract": "Infectious diseases of poultry impose enormous economic burdens on global agricultural systems. However, conventional control strategies including vaccination, antimicrobial therapy, and biosecurity are increasingly constrained by pathogen antigenic variation, the accelerating spread of antimicrobial resistance (AMR), and the structural vulnerabilities inherent to high-density commercial production. Long non-coding RNAs (lncRNAs), defined as non-protein-coding transcripts exceeding 200 nucleotides, have emerged as key regulators of immune gene expression, acting predominantly through epigenetic reprogramming of the host transcriptome. The review discusses the epigenetic regulation of immune responses by lncRNAs in the context of three major poultry bacterial pathogens, Salmonella enterica, avian pathogenic Escherichia coli (APEC) and Mycoplasma gallisepticum, and the three epigenetic axes in which lncRNAs have been proposed to work: DNA methylation regulated by DNA methyltransferases (DNMTs), post-translational modifications of histones regulated by histone acetyltransferases (HATs), histone deacetylases (HDACs) and histone methyltransferases, and ATP-dependent chromatin remodeling. The evidence base is markedly uneven, and we grade it explicitly. For APEC, two chicken macrophage lncRNAs have been functionally validated. For M. gallisepticum, a single chicken lncRNA has been functionally characterised, and it acts as a competing endogenous RNA rather than through a demonstrated chromatin mechanism. For Salmonella, no chicken lncRNA has yet been functionally characterised; the available non-coding RNA data come from duck granulosa cells, so a regulatory role for lncRNAs in chicken salmonellosis is suggested by microRNA and DNA-methylation studies but remains to be verified experimentally in chickens. Because almost all functional work to date has been performed in cultured macrophage or fibroblast cell lines, extrapolation to intact birds of different breeds, ages and tissues is not yet warranted. We emphasize this unequal evidence base as a key research gap and evaluate the potential translatability of lncRNAs as early-detection diagnostic markers, targets for antisense oligonucleotide (ASO)-based therapy, and markers for genomic selection of disease-resistant bird lines, while setting these prospects against the nucleic-acid delivery, flock-scale administration, cost and regulatory barriers that remain unresolved in poultry. Overall, lncRNA-mediated epigenetic regulation remains a promising yet under-characterised area in avian bacterial diseases.",
+      "authors": [
+        "Irtqa Hassan",
+        "M Khuzema Niaz",
+        "Talha Umar",
+        "Huan Li",
+        "Hongyan Sun"
+      ],
+      "doi": "10.1016/j.micpath.2026.108970",
+      "arxiv_id": "",
+      "pubmed_id": "43192740"
+    },
+    {
+      "title": "Evaluation of targets for normalization of viral pathogen concentrations in building dust.",
+      "source": "PubMed",
+      "date": "2026-12-16T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42993587/",
+      "abstract": "Building dust is potentially an important public health tool for monitoring human pathogens because it contains genetic material from pathogens. However, building dust is heterogeneous and presents technical challenges for environmental pathogen surveillance. To effectively use pathogen measurements in building dust for environmental surveillance, normalization procedures that account for human contribution to dust may be necessary and could help account for variability in occupancy and temporal resolution. Our analysis investigates potential indicators of human emission that could be used to normalize data on concentration of pathogens in dust. Ninety-nine vacuum dust samples were collected from 33 buildings and concentrations were measured for three emission indicators ( i.e. , human cytochrome B gene, Carjivirus communis (previously crAssphage), and pepper mild mottle virus) and two respiratory pathogens ( i.e. SARS-CoV-2 and influenza A virus). All of these were detected in ≥91% of the samples, with the exception of influenza A virus (73%). Most pairings of indicators (nine of 10) showed a weak to moderate positive correlation with one another (Kendall's τ ≤ 0.28). Correlations between occupancy and emission indicators and respiratory pathogens were weak (Kendall's τ < |0.15|) and non-significant ( p > 0.1). Among all potential markers, MT-CYB was most promising, with detection in 96% of the samples, higher concentration than others, and stronger correlation with other potential measures of occupancy.",
+      "authors": [
+        "Jon C King",
+        "Austin Shamblin",
+        "Devin North",
+        "Calissa Carlisle",
+        "Kien A Vu",
+        "Kyle Bibby",
+        "Karen C Dannemiller"
+      ],
+      "doi": "10.1039/d6em00345a",
+      "arxiv_id": "",
+      "pubmed_id": "42993587"
+    },
+    {
       "title": "Proactive Surveillance of Public Swimming Pools to Prevent Delayed Detection of Cryptosporidiosis Outbreaks.",
       "source": "PubMed",
       "date": "2026-12-16T00:00:00+00:00",
@@ -53,6 +345,34 @@
       "doi": "10.1093/infdis/jiag319",
       "arxiv_id": "",
       "pubmed_id": "42412976"
+    },
+    {
+      "title": "Tomato Early Blight and Its Management in Sub-Saharan Africa.",
+      "source": "PubMed",
+      "date": "2026-12-16T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42363619/",
+      "abstract": "Early blight (EB) and related diseases are caused by various Alternaria species and pose a serious threat to global tomato production. In sub-Saharan Africa (SSA), EB remains largely underreported and poorly characterized. Limited field surveys and molecular studies have hindered understanding of the pathogen's diversity, epidemiology, and local impact. While some countries have observed EB outbreaks, few have consistently monitored the disease or adapted management practices accordingly. Heavy reliance on synthetic fungicides, despite rising resistance in Alternaria populations, has yielded limited success and may exacerbate environmental risks. Moreover, integrated disease management approaches are often lacking or inconsistently applied. This review synthesizes existing data on EB in SSA, highlights critical research gaps, and outlines the need for coordinated surveillance, pathogen characterization, and sustainable control strategies. Addressing these issues is essential to improving tomato resilience in SSA and mitigating broader implications for safeguarding tomato production in the region.[Formula: see text] Copyright © 2026 The Author(s). This is an open access article distributed under the CC BY 4.0 International license.",
+      "authors": [
+        "Moses Akindele Abiala",
+        "Remco Stam"
+      ],
+      "doi": "10.1094/PDIS-03-26-0508-FE",
+      "arxiv_id": "",
+      "pubmed_id": "42363619"
+    },
+    {
+      "title": "Development and analytical validation of a semi-quantitative indirect ELISA for detection of anti-avipoxvirus antibodies in Florida Scrub-Jays ( Aphelocoma coerulescens ) using purified chorioallantoic membrane antigen.",
+      "source": "PubMed",
+      "date": "2026-01-01T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196065/",
+      "abstract": "Avian poxvirus is a globally distributed pathogen of wild birds and a recognized threat to small, isolated populations, yet tools to quantify exposure in threatened species remain scarce. Serological monitoring of the federally threatened Florida Scrub-Jay (FSJ) ( Aphelocoma coerulescens ) has been constrained by the cost and availability of validated assays. Antigen propagated on the chorioallantoic membrane of chicken eggs is inexpensive and accessible, but the detection antibody binds maternal chicken immunoglobulin Y in the membrane homogenate regardless of a test sample's antibody status, masking specific signal in indirect immunoassays. We developed a two-step antigen purification workflow, acid dissociation of immune complexes followed by plate-based negative immunoaffinity capture, that reduced detectable contaminating antibody by 96.3%. This approach allowed us to use an inexpensive, commercially available membrane homogenate as an effective coating antigen. We then analytically validated a semi-quantitative indirect assay for anti-poxvirus antibodies using plasma from 120 wild FSJs sampled in Brevard County, FL, between 2017 and 24. Signal-to-background ratios exceeded the conventional minimum of three; precision and spike-and-recovery met ligand-binding acceptance criteria at and above the lower limit of quantification, and antibody concentrations were expressed in arbitrary units interpolated from a heterologous chicken standard curve. FSJ dilutions showed no detectable departure from parallelism with the chicken standard, whereas Tree Swallow ( Tachycineta bicolor ) dilutions were not parallel, demonstrating limits of cross-species application. In a panel of 17 birds, a urea-based avidity index varied widely and was unrelated to antibody concentration, suggesting that avidity adds information that concentration alone does not provide. Our optimized purification workflow should be applicable to other indirect immunoassays built on membrane-propagated antigen, provided each antigen and host is validated. Once its diagnostic performance is established, the assay offers conservation programs a low-cost foundation for serological surveillance and immune monitoring of threatened bird populations.",
+      "authors": [
+        "Andrew R Carlson",
+        "Anna M Forsman"
+      ],
+      "doi": "10.1093/conphys/coag101",
+      "arxiv_id": "",
+      "pubmed_id": "43196065"
     },
     {
       "title": "A Gibbs Sampler for Detecting Significant Chromatin Interactions from ChIA-PET data.",
@@ -109,23 +429,6 @@
       "doi": "10.1016/j.jgar.2026.12.004",
       "arxiv_id": "",
       "pubmed_id": "43192799"
-    },
-    {
-      "title": "Long Non-Coding RNAs in Poultry Immune Responses: Epigenetic Mechanisms and Roles in Major Bacterial Diseases.",
-      "source": "PubMed",
-      "date": "2026-12-15T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43192740/",
-      "abstract": "Infectious diseases of poultry impose enormous economic burdens on global agricultural systems. However, conventional control strategies including vaccination, antimicrobial therapy, and biosecurity are increasingly constrained by pathogen antigenic variation, the accelerating spread of antimicrobial resistance (AMR), and the structural vulnerabilities inherent to high-density commercial production. Long non-coding RNAs (lncRNAs), defined as non-protein-coding transcripts exceeding 200 nucleotides, have emerged as key regulators of immune gene expression, acting predominantly through epigenetic reprogramming of the host transcriptome. The review discusses the epigenetic regulation of immune responses by lncRNAs in the context of three major poultry bacterial pathogens, Salmonella enterica, avian pathogenic Escherichia coli (APEC) and Mycoplasma gallisepticum, and the three epigenetic axes in which lncRNAs have been proposed to work: DNA methylation regulated by DNA methyltransferases (DNMTs), post-translational modifications of histones regulated by histone acetyltransferases (HATs), histone deacetylases (HDACs) and histone methyltransferases, and ATP-dependent chromatin remodeling. The evidence base is markedly uneven, and we grade it explicitly. For APEC, two chicken macrophage lncRNAs have been functionally validated. For M. gallisepticum, a single chicken lncRNA has been functionally characterised, and it acts as a competing endogenous RNA rather than through a demonstrated chromatin mechanism. For Salmonella, no chicken lncRNA has yet been functionally characterised; the available non-coding RNA data come from duck granulosa cells, so a regulatory role for lncRNAs in chicken salmonellosis is suggested by microRNA and DNA-methylation studies but remains to be verified experimentally in chickens. Because almost all functional work to date has been performed in cultured macrophage or fibroblast cell lines, extrapolation to intact birds of different breeds, ages and tissues is not yet warranted. We emphasize this unequal evidence base as a key research gap and evaluate the potential translatability of lncRNAs as early-detection diagnostic markers, targets for antisense oligonucleotide (ASO)-based therapy, and markers for genomic selection of disease-resistant bird lines, while setting these prospects against the nucleic-acid delivery, flock-scale administration, cost and regulatory barriers that remain unresolved in poultry. Overall, lncRNA-mediated epigenetic regulation remains a promising yet under-characterized area in avian bacterial diseases.",
-      "authors": [
-        "Irtqa Hassan",
-        "M Khuzema Niaz",
-        "Talha Umar",
-        "Huan Li",
-        "Hongyan Sun"
-      ],
-      "doi": "10.1016/j.micpath.2026.108970",
-      "arxiv_id": "",
-      "pubmed_id": "43192740"
     },
     {
       "title": "Multimodal Oncology Agent for IDH1 Mutation Prediction in Diffuse Glioma.",
@@ -600,7 +903,7 @@
       "pubmed_id": "43188373"
     },
     {
-      "title": "Bacterial Pathogens and Antimicrobial Susceptibility in Culture-Positive Milk Samples from Bovine Mastitis in Northeastern Thailand: Genetic Diversity and Novel Sequence Types of Staphylococcus chromogenes.",
+      "title": "Bacterial pathogens and antimicrobial susceptibility in culture-positive milk samples from bovine mastitis in northeastern Thailand: Genetic diversity and novel sequence types of Staphylococcus chromogenes.",
       "source": "PubMed",
       "date": "2026-12-14T00:00:00+00:00",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43186995/",
@@ -796,199 +1099,13 @@
       "doi": "10.1021/acsbiomaterials.6c00948",
       "arxiv_id": "",
       "pubmed_id": "42817018"
-    },
-    {
-      "title": "Genomic landscape of lung cancer brain metastasis reveals a TP53/EGFR-defined stratification with distinct clinical associations.",
-      "source": "PubMed",
-      "date": "2026-12-13T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43181915/",
-      "abstract": "Lung cancer brain metastasis (LCBM) is a distinct manifestation of lung cancer with a poor prognosis and is regarded as a disease entity separate from its primary counterpart. We sought to characterize the genomic landscape of LCBM and establish a novel molecular framework. We integrated a multi-center LCBM genomic cohort by combining our in-house (n = 169) and public (n = 346) sequencing data, comprising both whole-exome sequencing (WES) and targeted panel sequencing. Guided by OncoclassfieR, our in-house Jaccard-based clustering method, we characterized population-associated mutational and clinical features and applied a practical TP53/EGFR-based stratification to map the mutational landscape, co-mutation networks, and subclonal evolutionary trajectories across clinical and histological boundaries. The WES datasets served for genome-wide characterization and for evaluating the same stratification. Comparison of the two panel cohorts revealed population-associated differences in genomic and clinical features. A practical TP53/EGFR-based stratification, guided by OncoclassfieR, defined four groups: TP53 + EGFR + was enriched for non-smoking female patients, whereas TP53 - EGFR - frequently harbored concurrent KRAS-STK11-KEAP1 mutations. TP53 + EGFR - showed the highest tumor mutational burden, dominant tobacco-associated signatures and the least favorable overall survival in Huashan_panel, whereas TP53 - EGFR + was characterized by recurrent CTNNB1 mutations and a more indolent clinical course. The same four groups were recovered in the independent WES datasets, and subclonal reconstruction in one case was consistent with EGFR/CTNNB1 subclone expansion after treatment. A practical TP53/EGFR-based stratification defines four LCBM groups with distinct genomic and clinical associations. The TP53 + EGFR - group is associated with a highly aggressive, tobacco-driven and high-TMB phenotype, whereas the TP53 - /EGFR + group frequently harbors CTNNB1 mutations and confers a relatively indolent clinical course. These findings provide a basis for future risk stratification and biomarker-driven studies.",
-      "authors": [
-        "Muyuan You",
-        "Minjie Fu",
-        "Zhewei Shen",
-        "Licheng Zhang",
-        "Yuhang Wang",
-        "Ruixin Wu",
-        "Fufang Qiu",
-        "Jinsen Zhang",
-        "Guichang Zeng",
-        "Ziyang Lin",
-        "Yang Xing",
-        "Xuan Wang",
-        "Xiaoyu Ji",
-        "Xinli Zhou",
-        "Xiaofeng Chen",
-        "Ying Mao",
-        "Wei Hua"
-      ],
-      "doi": "10.1186/s40364-026-01055-2",
-      "arxiv_id": "",
-      "pubmed_id": "43181915"
-    },
-    {
-      "title": "Multi-Environment Genomics Resolves Stable Adult-Plant Stripe Rust Resistance Loci and Defence-Associated Haplotypes in Diverse Wheat Germplasm.",
-      "source": "PubMed",
-      "date": "2026-12-13T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43181675/",
-      "abstract": "Stripe rust (YR), caused by Puccinia striiformis f. sp. tritici, is strongly influenced by host genotype, pathogen pressure and environmental conditions, yet few resistance loci that remain effective across contrasting disease environments are limited. We evaluated 5,618 diverse wheat accessions for adult-plant YR resistance across six location-year environments at three Indian sites under artificially established epidemics. The panel was genotyped using the 35 K Axiom Wheat Breeders' Array, from which 20,337 high-quality single-nucleotide polymorphisms (SNPs) were retained. GWAS (Genome-wide association study) identified 55 significant marker-trait associations (MTAs) across 21 chromosomes, of which 28 were detected by both models and in at least two environments. Affx-92514141 (2 A) and Affx-92620538 (3D) were detected in four environments, while prominent clusters of resistance associations occurred on chromosomes 1D, 2B and 4B. Five associations mapped within 1 Mb of previously reported YR resistance QTL and seventeen occurred within 5 Mb, whereas the remaining associations represented putatively novel resistance regions, requiring fine mapping. Of one hundred thirty-nine putative genes identified around fifty-two associations, fifty-four encoded defence-associated proteins, including receptor-like and serine/threonine kinases, leucine-rich-repeat proteins, P-loop NTPases, F-box proteins, MYB transcription factors and RING-type zinc-finger proteins. Analysis of public infection transcriptomes provided independent expression support for TraesCS4D02G018100 and TraesCS2D02G019600, which were induced during early and late stages of pathogen infection. Gene-based haplotype analysis identified H001, H003 and H004 at TraesCS1D02G219200; H003 and H005 at TraesCS2B02G188800 and H001 and H005 at TraesCS1D02G125400, as favourable haplotypes associated with lower disease severity. Disease severity declined consistently with the accumulation of favourable alleles across all six environments. Four GWAS-derived SNPs were converted into KASP (Kompetitive allele specific PCR) assays and showed significant allele-phenotype associations in a contrasting validation panel. Incorporating significant associations as fixed effects produced marginal improvements in rrBLUP predictive ability, with a maximum increase of 0.03. Together, these findings identify environmentally stable components of adult-plant YR resistance and provide testable defence-associated candidates, favourable haplotypes and diagnostic markers for wheat YR resistance breeding.",
-      "authors": [
-        "Divya Sharma",
-        "Safoora Shafi",
-        "Farkhandah Jan",
-        "R Sathishkumar",
-        "Jaspal Kaur",
-        "Dhanashree Mhatre",
-        "Harmandeep Kaur",
-        "Sarabjit Kaur",
-        "Thamaraikannan Sivakumar",
-        "Ankita Mohapatra",
-        "Chandra Kant",
-        "Uttam Kumar",
-        "Pradeep Kumar Bhati",
-        "Manish Vishwakarma",
-        "Mohd Anwar Khan",
-        "Gyanendra Pratap Singh",
-        "Amit Kumar Singh",
-        "Reyaz Rouf Mir",
-        "Satinder Kaur",
-        "Sundeep Kumar"
-      ],
-      "doi": "10.1111/pce.71120",
-      "arxiv_id": "",
-      "pubmed_id": "43181675"
-    },
-    {
-      "title": "From genetic discovery to precision medicine in metabolic dysfunction-associated steatotic liver disease (MASLD): the emerging role of phenome-wide association studies (PheWAS).",
-      "source": "PubMed",
-      "date": "2026-12-13T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43180988/",
-      "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) is a heterogeneous disorder with substantial variation in hepatic progression and extrahepatic outcomes. Genome-wide association studies (GWAS) have identified susceptibility loci and biologically distinct pathways underlying steatosis, inflammation, fibrosis, and hepatocellular carcinoma, but do not systematically characterize the broader phenotypic consequences of genetic variation. Phenome-wide association studies (PheWAS) provide a complementary framework by evaluating selected genetic exposures across multiple clinical and molecular phenotypes. To examine how GWAS and PheWAS can be integrated to clarify the hepatic and systemic consequences of genetic variation in MASLD and related liver diseases. This narrative review was informed by targeted searches of the literature on GWAS, PheWAS, cross-phenotype analyses, polygenic risk score, and related approaches in MASLD and liver disease. Cross-phenotype and phenome-wide studies show that susceptibility loci may have concordant, divergent, or context-dependent associations with liver injury, cardiometabolic traits, cirrhosis, and other diseases. PheWAS extends susceptibility-locus discovery toward characterization of broader phenotypic consequences and may help clarify disease heterogeneity, genetically distinct pathways, therapeutic target effects, and opportunities for risk stratification. Interpretation requires careful consideration of phenotype ascertainment, pleiotropy, linkage disequilibrium, selection bias, ancestry, and causal inference. Integration of PheWAS with fine-mapping, functional genomics, multi-omics, longitudinal clinical data, and independent replication may advance MASLD genetics toward biologically informed precision prevention and personalized care.",
-      "authors": [
-        "Mei-Hsuan Lee",
-        "Xia-Rong Liu",
-        "Zobair M Younossi"
-      ],
-      "doi": "10.1007/s12072-026-11180-7",
-      "arxiv_id": "",
-      "pubmed_id": "43180988"
-    },
-    {
-      "title": "Genomic insights into multidrug-resistant neonatal Klebsiella pneumoniae from Pakistan: pan-genome diversity, plasmid-mediated resistance, and evolutionary adaptation.",
-      "source": "PubMed",
-      "date": "2026-12-13T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43180976/",
-      "abstract": "Multidrug-resistant isolates of K. pneumoniae are the leading cause of neonatal sepsis and a major concern for Neonatal Intensive Care Units (NICUs). To address gaps in genomic knowledge from low- and middle-income countries, we performed pan-genome analysis and comparative population genomics of 77 neonatal K. pneumoniae isolates, including eight recently sequenced MDR/XDR strains from Pakistani NICUs. Whole-genome sequencing data were subjected to pan-genome analysis and phylogenetic reconstruction. Multilocus sequence typing (MLST) and capsular locus (KL) typing were performed to assess population structure. Plasmid content and resistance gene profiles were characterized through in silico analysis, and functional annotation was conducted to identify relevant metabolic and adaptive pathways. An open pan-genome (b = 0.16) was observed, reflecting ongoing horizontal gene transfer and high genetic diversity. Phylogenetic analysis revealed substantial variation across multiple sequence types and capsular loci. A local strain (kp184; ST2096) harbored mosaic plasmids carrying carbapenem resistance genes and β-lactamases, alongside an accessory genome enriched in stress-response and resistance determinants. Functional annotation identified pathways related to metabolism, environmental adaptation, and stress response. The findings of our study shed light on the genomic diversity, antibiotic resistance, and adaptation of K. pneumoniae in neonates. Identification of potentially high-risk lineages, mosaic resistance plasmids, and multidrug-resistant strains reveals that the pathogen is a difficult treatment target in the neonatal setting.",
-      "authors": [
-        "Sidra Rahmat Ullah",
-        "Khola Zafar",
-        "Abdur Rahman",
-        "Amjad Ali",
-        "Saadia Andleeb"
-      ],
-      "doi": "10.1080/17460913.2026.2766899",
-      "arxiv_id": "",
-      "pubmed_id": "43180976"
-    },
-    {
-      "title": "A health world model for quantitative reasoning on longitudinal health profiles",
-      "source": "medRxiv",
-      "date": "2026-12-13T00:00:00+00:00",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.10.03.26364142v3",
-      "abstract": "Medical large language models have shown promise in medical knowledge retrieval and clinical reasoning but remain limited in quantitative reasoning over longitudinal health data, partly due to the lack of effective data construction and model training strategies tailored to large-scale prospective cohorts. Here, we present HealthFound, a health world model trained on 12.4 million constructed examples, including 14-year longitudinal biomedical records from 501,936 participants and datasets for medical knowledge and general reasoning. We propose a three-stage training framework comprising progressive curriculum supervised fine-tuning, rejection-sampled retention fine-tuning, and task-verifiable policy optimization. This enables the model to effectively parse heterogeneous quantitative data and perform robust quantitative reasoning about incident diseases and health trajectories. HealthFound achieves the highest mean accuracy across eight public medical benchmarks. On the task of predicting 1,074 future disease onsets, it outperforms the closest large language model by approximately 10 percentage points on average. In two independent external validations (MIMIC-IV and NHANES), it demonstrates superior zero-shot generalization, achieving improvements of over 5.2% across 417 disease endpoints. The model also achieves top results on tasks involving literature-derived question answering and quantitative indicator imputation. Furthermore, HealthFound generates interpretable reasoning rationales that are consistent with established biomedical knowledge. Collectively, our results demonstrate that HealthFound enables medical LLMs to evolve from static knowledge repositories into dynamic quantitative reasoning engines over longitudinal health data.",
-      "authors": [
-        "Guo, H.",
-        "Song, L.",
-        "Ren, P.",
-        "Han, J.",
-        "Wang, Y.",
-        "Li, H.",
-        "Deng, J.",
-        "Wang, J.",
-        "Gong, W.",
-        "Feng, J.",
-        "Cheng, W."
-      ],
-      "doi": "10.64898/2026.10.03.26364142",
-      "arxiv_id": "",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Extended analysis of EIN-RECAP: Evidence-Grounded Multi-Agent Summarization and Retrieval of Infectious-Disease Expert Discussions",
-      "source": "medRxiv",
-      "date": "2026-12-14T00:00:00+00:00",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.05.26367381v2",
-      "abstract": "Infectious disease experts exchange practical knowledge through clinical discussions, but identifying relevant information across years of conversations is difficult. These discussions often contain differing opinions and emerging observations that are not yet reflected in published evidence. We present EIN-RECAP, an AI-assisted platform developed with Emerging Infections Network (EIN) experts and deployed in beta to summarize and search historical discussions. The system combines retrieval-grounded summarization, citation validation, and hybrid search while distinguishing published evidence from community experience. We evaluated summarization methods across 3,185 threads and conducted blinded expert review on a recent subset. Although a multi-agent workflow achieved stronger automated scores, experts favored a simpler generation pipeline and identified repetition, inaccuracies, and overconfident recommendations in the more complex system. This feedback motivated an ensemble that improved discussion coverage and key clinical points on nine high-disagreement threads, although retrieval relevance remained a limitation. Our findings demonstrate the importance of expert involvement in clinical AI development and show why automated evaluation alone is insufficient to guide system selection.",
-      "authors": [
-        "Choudhuri, A.",
-        "Zhong, Y.",
-        "Beekmann, S.",
-        "Hodges, J.",
-        "Jha, K.",
-        "Segre, A. M.",
-        "Adhikari, B.",
-        "Polgreen, P. M."
-      ],
-      "doi": "10.64898/2026.11.05.26367381",
-      "arxiv_id": "",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Effects of claim-level verification on error detection in medical responses generated by large language models",
-      "source": "medRxiv",
-      "date": "2026-12-15T00:00:00+00:00",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370308v1",
-      "abstract": "Large language models (LLMs) can integrate multiple medical claims into a single response. Even when most claims are supported by biomedical evidence, errors in individual details, such as drug dosage or patient eligibility, may influence treatment decisions. The influence of evaluation granularity on error detection under identical evidence conditions remains unclear. Here we show that claim-level verification improves the detection of errors introduced into medical statements. We developed Claim-Level Grounding Verification (CGV) to decompose medical responses into independently verifiable claims and assess each against evidence retrieved from PubMed. Across 100 sentences containing a single injected error, claim-level verification increased detection sensitivity from 50% to 92%, identifying 88% of the errors missed by sentence-level evaluation. In a separate benchmark, extending the detection criterion to include insufficiently supported and unverified claims increased recall from 0.480 to 0.940 while reducing precision from 1.000 to 0.839. Among 229 evaluable claims generated by three LLMs, 72.9% were supported, 24.5% were insufficiently supported, and 2.6% were contradicted. These findings provide an empirical basis for selecting evaluation units and evidence criteria according to whether the objective is to detect explicit contradictions or identify claims requiring further review.",
-      "authors": [
-        "Yi, H.",
-        "Choi, S.",
-        "Jo, J.",
-        "Baik, S."
-      ],
-      "doi": "10.64898/2026.12.13.26370308",
-      "arxiv_id": "",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Large Language Models for Statistical Analysis in Electronic Health Record-Based Real-World Evidence Generation",
-      "source": "medRxiv",
-      "date": "2026-12-15T00:00:00+00:00",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370269v1",
-      "abstract": "Large language models (LLMs) have the potential to automate statistical analysis for real-world evidence (RWE) generation from electronic health records. We developed BioStatLLM, a structured zero-shot prompting framework designed to guide LLMs through statistical method selection, assumption evaluation, effect estimation, uncertainty quantification, visualization, and interpretation. We evaluated BioStatLLM against a baseline LLM on 20 clinically grounded statistical questions derived from the MIMIC-IV dataset on generating complete R Markdown analysis files. We knitted the R Markdown files and manually evaluated using a prespecified 130-point rubric covering reproducibility, statistical rigor, and communication. Results show that BioStatLLM outperformed the baseline LLM on all questions on statistical rigor and communication while underperforming on reproducibility. These findings demonstrate that BioStatLLM can substantially improve the rigor and transparency of LLM-generated statistical analyses for EHR-based RWE generation, while highlighting the need to jointly optimize executable reproducibility for reliable end-to-end automation.",
-      "authors": [
-        "Liu, L.",
-        "Su, E.",
-        "Wu, X.",
-        "Wang, N.",
-        "Visweswaran, S.",
-        "Wang, Y."
-      ],
-      "doi": "10.64898/2026.12.11.26370269",
-      "arxiv_id": "",
-      "pubmed_id": ""
-    },
-    {
-      "title": "A Rapid, Sensitive, and Field-Deployable Method for Detecting Avian Influenza Virus in Wastewater",
-      "source": "medRxiv",
-      "date": "2026-12-15T00:00:00+00:00",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370228v1",
-      "abstract": "Rapid detection of avian influenza virus in environmental samples could expand surveillance capabilities, particularly in settings where access to centralized laboratory testing is limited. Wastewater pathogen detection can support monitoring of zoonotic viruses, but limited laboratory infrastructure can restrict its broad use. We evaluated a portable, cartridge-based reverse transcription loop-mediated isothermal amplification (RT-LAMP) assay using a single wastewater grab sample spiked with synthetic H5N1 RNA and compared its performance with RT-qPCR. Both methods detected H5 at concentrations down to 600 copies/uL in the original spiked wastewater. The RT-LAMP workflow required approximately one hour without separate RNA extraction, compared with over 3 hours from sample to result for RT-qPCR; there are additional time savings for testing 'at the point of collection' because transit time to the laboratory is eliminated. These findings support further evaluation of the assay for rapid environmental screening as a complement to laboratory-based surveillance.",
-      "authors": [
-        "Myskova, E.",
-        "Tyml, T.",
-        "Mouncey, N. J.",
-        "Schulz, F."
-      ],
-      "doi": "10.64898/2026.12.11.26370228",
-      "arxiv_id": "",
-      "pubmed_id": ""
     }
   ],
   "source_statuses": [
     {
       "source": "PubMed",
       "success": true,
-      "count": 45,
+      "count": 55,
       "error": ""
     },
     {
@@ -999,9 +1116,9 @@
     },
     {
       "source": "medRxiv",
-      "success": true,
-      "count": 5,
-      "error": ""
+      "success": false,
+      "count": 0,
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     }
   ]
 }
