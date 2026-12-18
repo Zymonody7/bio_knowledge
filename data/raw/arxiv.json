@@ -1,8 +1,107 @@
 {
-  "fetched_at": "2026-12-17T07:08:42.372824+00:00",
+  "fetched_at": "2026-12-18T06:27:34.501542+00:00",
   "query": "(ti:\"pathogen foundation model\" OR abs:\"pathogen foundation model\" OR (all:pathogen AND all:foundation AND all:model)) OR (ti:\"biological foundation model pathogen\" OR abs:\"biological foundation model pathogen\" OR (all:biological AND all:foundation AND all:model)) OR (ti:\"llm for pathogen genomics\" OR abs:\"llm for pathogen genomics\" OR (all:pathogen AND all:genomics)) OR (ti:\"llm for pathogen detection\" OR abs:\"llm for pathogen detection\" OR (all:pathogen AND all:detection)) || (ti:\"agent for clinical microbiology\" OR abs:\"agent for clinical microbiology\" OR (all:agent AND all:clinical AND all:microbiology)) OR (ti:\"multimodal pathogen model\" OR abs:\"multimodal pathogen model\" OR (all:multimodal AND all:pathogen AND all:model)) OR (ti:\"biomedical ai agent\" OR abs:\"biomedical ai agent\" OR (all:biomedical AND all:agent)) OR (ti:\"scientific discovery agent biology\" OR abs:\"scientific discovery agent biology\" OR (all:scientific AND all:discovery AND all:agent)) || (ti:\"llm bioinformatics\" OR abs:\"llm bioinformatics\") OR (ti:\"llm genomics\" OR abs:\"llm genomics\") OR (ti:\"llm proteomics\" OR abs:\"llm proteomics\") OR (ti:\"llm clinical genomics\" OR abs:\"llm clinical genomics\" OR (all:clinical AND all:genomics)) || (ti:\"gene language model\" OR abs:\"gene language model\" OR (all:gene AND all:language AND all:model)) OR (ti:\"protein foundation model\" OR abs:\"protein foundation model\" OR (all:protein AND all:foundation AND all:model)) OR (ti:\"protein language model biomedical\" OR abs:\"protein language model biomedical\" OR (all:protein AND all:language AND all:model)) OR (ti:\"clinical agent infectious disease\" OR abs:\"clinical agent infectious disease\" OR (all:clinical AND all:agent AND all:infectious)) || (ti:\"medical agent microbiology\" OR abs:\"medical agent microbiology\" OR (all:medical AND all:agent AND all:microbiology)) OR (ti:\"language model infectious disease\" OR abs:\"language model infectious disease\" OR (all:language AND all:model AND all:infectious)) OR (ti:\"ai copilot bioinformatics\" OR abs:\"ai copilot bioinformatics\" OR (all:copilot AND all:bioinformatics)) OR (ti:\"multi-agent biomedical research\" OR abs:\"multi-agent biomedical research\" OR (all:multi AND all:agent AND all:biomedical)) || (ti:\"retrieval augmented generation biomedical\" OR abs:\"retrieval augmented generation biomedical\" OR (all:retrieval AND all:augmented AND all:generation)) OR (ti:\"rag clinical microbiology\" OR abs:\"rag clinical microbiology\" OR (all:clinical AND all:microbiology)) OR (ti:\"genomics agent workflow\" OR abs:\"genomics agent workflow\" OR (all:genomics AND all:agent AND all:workflow)) OR (ti:\"fair pathogen dataset\" OR abs:\"fair pathogen dataset\" OR (all:fair AND all:pathogen AND all:dataset))",
   "count": 59,
   "papers": [
+    {
+      "title": "MisLocus: A single-cell imaging benchmark for protein mislocalization",
+      "source": "arXiv",
+      "date": "2026-12-17T17:33:38+00:00",
+      "updated": "2026-12-17T17:33:38+00:00",
+      "url": "http://arxiv.org/abs/2612.29218v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29218v1",
+      "abstract": "Genetic variants that alter the location of proteins within cells can disrupt protein function and contribute to disease. Microscopy can detect protein mislocalization, but benchmarking image representations for automated detection requires data for reference (healthy) proteins and their variants, with replicates that separate biological signal from technical variation. We introduce MisLocus, a single-cell imaging benchmark for variant-induced protein mislocalization. It contains approximately 3.3 million single-cell images, covering 250 reference proteins and 1,291 variants, with experimental replicates spanning imaging wells, plates, and batches. We evaluate 19 image representations from five model families (CellProfiler, Cytoself, SubCell, MorphEM, and DINOv3), including handcrafted features, pretrained representations, and models retrained or fine-tuned on MisLocus, alongside four intensity and cell-count baselines. We assess representations along three complementary axes: detecting variant-induced mislocalizations, testing agreement between mislocalization scores and clinical pathogenicity, and organizing reference proteins by annotated subcellular localization. We find that no single representation dominates all evaluation axes. When a supervised classifier is trained for each reference-variant pair, all image representations achieve similar agreement with expert visual mislocalization annotations and clinical variant classifications. However, when evaluated directly in embedding space without classifier training (via nearest-neighbor retrieval), representations diverge sharply: a SubCell model fine-tuned on MisLocus best aligns with expert and clinical labels and best organizes proteins by subcellular localization. MisLocus establishes a controlled and reproducible framework for benchmarking how well single-cell microscopy representations detect protein mislocalization.",
+      "authors": [
+        "Johan Fredin Haslum",
+        "Alán F. Muñoz",
+        "Cihan Ruan",
+        "Anne E. Carpenter",
+        "Shantanu Singh",
+        "Runxi Shen"
+      ],
+      "doi": "",
+      "arxiv_id": "2612.29218v1",
+      "pubmed_id": ""
+    },
+    {
+      "title": "TGCell: Temporal Graph Learning for Modeling Cellular Dynamics",
+      "source": "arXiv",
+      "date": "2026-05-27T15:57:40+00:00",
+      "updated": "2026-12-17T13:44:04+00:00",
+      "url": "http://arxiv.org/abs/2605.28659v2",
+      "pdf_url": "https://arxiv.org/pdf/2605.28659v2",
+      "abstract": "Biological processes, such as embryonic development, cell differentiation, and disease progression, emerge from complex networks of molecular regulatory interactions that dynamically evolve over time. While recent single-cell foundation models (FMs) have demonstrated remarkable capabilities in learning representations from large-scale transcriptomic data, they predominantly operate on static gene-expression profiles, without explicitly accounting for the temporal evolution of regulatory interactions. In this work, we introduce TGCell, a framework that represents cellular development through evolving gene regulatory networks (GRNs) inferred from single-cell transcriptomic data. TGCell models regulatory dynamics through temporal graph neural networks (GNNs) equipped with diffusion-based convolutions and recurrent representations. We systematically evaluate this approach against static and temporal GNNs, machine learning baselines, and single-cell FMs across four mouse and human developmental datasets and three forecasting tasks: gene-expression changes, regulatory interactions prediction, and future gene centrality. Our results show that TGCell achieves strong performance across all three tasks obtaining the best average ranking among the evaluated models. To investigate the TGCell underlying mechanisms, we analyze learned graph-filter responses and ablate its temporal modeling components. The results reveal that effective forecasting benefits from preserving both low- and high-frequency graph signals in GRNs and that temporal information is captured through complementary mechanisms involving parameter and node-representation evolution. Overall, our findings establish temporal graph learning as a promising framework for modeling regulatory dynamics and provide empirical insights into the spatial and temporal inductive biases required for learning from evolving biological networks.",
+      "authors": [
+        "Manuel Dileo",
+        "Andrea Sottoriva"
+      ],
+      "doi": "",
+      "arxiv_id": "2605.28659v2",
+      "pubmed_id": ""
+    },
+    {
+      "title": "MolToken: Scaling a Molecular Foundation Model with Unified Graph Tokenization across Chemical and Biological Space",
+      "source": "arXiv",
+      "date": "2026-12-17T13:13:26+00:00",
+      "updated": "2026-12-17T13:13:26+00:00",
+      "url": "http://arxiv.org/abs/2612.28622v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28622v1",
+      "abstract": "A central goal of molecular foundation modeling is to jointly model chemical and biological space. However, existing molecular foundation models often retain class-specific representations and encoding schemes even in joint modeling, while scaling behavior under a unified chemical representation remains underexplored. We introduce MolToken, a molecular foundation model with unified graph tokenization across chemical and biological space. MolToken maps small molecules, peptides, proteins, DNA, and RNA into a unified atom-level graph space. Strictly reversible Frequency Dual Depth First Search (FDDFS) serialization and Byte Pair Encoding (BPE) yield a unified vocabulary for joint pre-training with a single autoregressive Transformer. BPE reduces the total length of FDDFS sequences by a factor of approximately 71.8, making atom-level modeling more tractable. We systematically compare joint and single-domain pre-training across model sizes and data scales. Within the evaluated range, compute-optimal model and data scales follow power laws, while optimal loss decreases approximately linearly with log compute. Out-of-sample experiments support loss prediction at substantially larger compute. Cross-domain comparisons reveal domain-dependent benefits and trade-offs of joint training and suggest that single-domain scaling cannot substitute for cross-domain data coverage. Downstream fine-tuning further demonstrates the adaptability of the unified pretrained backbone to molecular generation and design.",
+      "authors": [
+        "Shanyuan Cui",
+        "Zeyuan Guo",
+        "Enmao Diao",
+        "Xinhao Song",
+        "Chunchen Wang",
+        "Li Sun",
+        "Philip S. Yu",
+        "Chuan Shi"
+      ],
+      "doi": "",
+      "arxiv_id": "2612.28622v1",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Edge Intelligence with Spiking Neural Networks: A Survey",
+      "source": "arXiv",
+      "date": "2025-07-18T16:47:52+00:00",
+      "updated": "2026-12-17T11:01:29+00:00",
+      "url": "http://arxiv.org/abs/2507.14069v2",
+      "pdf_url": "https://arxiv.org/pdf/2507.14069v2",
+      "abstract": "The convergence of artificial intelligence and edge computing has spurred growing interest in enabling intelligent services directly on resource-constrained devices. While traditional deep learning models require significant computational resources and centralized data management, the resulting latency, bandwidth consumption, and privacy concerns have exposed critical limitations in cloud-centric paradigms. Brain-inspired computing, particularly Spiking Neural Networks (SNNs), offers a promising alternative by emulating biological neuronal dynamics to achieve low-power, event-driven computation. This survey provides a comprehensive overview of Edge Intelligence based on SNNs (EdgeSNNs), examining their potential to address the challenges of on-device learning, inference, and security in edge scenarios. We present a systematic taxonomy of EdgeSNN foundations, encompassing neuron models, learning algorithms, and supporting hardware platforms. Three representative practical considerations of EdgeSNN are discussed in depth: on-device inference using lightweight SNN models, resource-aware training and updating under non-stationary data conditions, and secure and privacy-preserving issues. Furthermore, we highlight the limitations of evaluating EdgeSNNs on conventional hardware and introduce a dual-track benchmarking strategy to support fair comparisons and hardware-aware optimization. Through this study, we aim to bridge the gap between brain-inspired learning and practical edge deployment, offering insights into current advancements, open challenges, and future research directions. To the best of our knowledge, this is the first dedicated and comprehensive survey on EdgeSNNs, providing an essential reference for researchers and practitioners working at the intersection of neuromorphic computing and edge intelligence.",
+      "authors": [
+        "Shuiguang Deng",
+        "Di Yu",
+        "Yuxuan Hou",
+        "Linshan Jiang",
+        "Xiaofan Zhao",
+        "Xin Du",
+        "Changze Lv",
+        "Bin Cao",
+        "Jing Fan"
+      ],
+      "doi": "",
+      "arxiv_id": "2507.14069v2",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Adaptive Bayesian computation for efficient biobank-scale genomic inference",
+      "source": "arXiv",
+      "date": "2025-09-12T22:52:38+00:00",
+      "updated": "2026-12-17T00:44:42+00:00",
+      "url": "http://arxiv.org/abs/2509.10736v4",
+      "pdf_url": "https://arxiv.org/pdf/2509.10736v4",
+      "abstract": "Motivation: Modern biobanks, with unprecedented sample sizes and phenotypic diversity, have become foundational resources for genomic studies, enabling powerful cross-phenotype and population-scale analyses. As studies grow in complexity, Bayesian hierarchical models offer a principled framework for jointly modeling multiple units such as cells, traits, and experimental conditions, increasing statistical power through information sharing. However, adoption of Bayesian hierarchical models in biobank-scale studies remains limited due to computational inefficiencies, particularly in posterior inference over high-dimensional parameter spaces. Deterministic approximations such as variational inference provide scalable alternatives to Markov chain Monte Carlo, yet current implementations do not fully exploit the structure of genome-wide multi-unit modeling, especially when biological effects of interest are concentrated in a few units. Results: We propose an adaptive focus (AF) strategy within a block coordinate ascent variational inference (CAVI) framework that selectively updates subsets of parameters at each iteration, corresponding to units deemed relevant based on current estimates. We illustrate this approach in protein quantitative trait locus (pQTL) mapping using a joint model of hierarchically linked regressions with shared parameters across traits. In both simulated data and real proteomic data from the UK Biobank, AF-CAVI achieves up to a 50% reduction in runtime while maintaining statistical performance. We also provide a genome-wide pipeline for multi-trait pQTL mapping across thousands of traits, demonstrating AF-CAVI as an efficient scheme for large-scale, multi-unit Bayesian analysis in biobanks.",
+      "authors": [
+        "Yiran Li",
+        "John Whittaker",
+        "Sylvia Richardson",
+        "Helene Ruffieux"
+      ],
+      "doi": "",
+      "arxiv_id": "2509.10736v4",
+      "pubmed_id": ""
+    },
     {
       "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
       "source": "arXiv",
@@ -33,78 +132,23 @@
       "pubmed_id": ""
     },
     {
-      "title": "Reclassification Is All You Missed: Surfacing Variant Reinterpretation Need in Online Health Communities at Population Scale",
+      "title": "Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data",
       "source": "arXiv",
-      "date": "2026-11-04T19:13:45+00:00",
-      "updated": "2026-12-15T04:34:13+00:00",
-      "url": "http://arxiv.org/abs/2611.07054v2",
-      "pdf_url": "https://arxiv.org/pdf/2611.07054v2",
-      "abstract": "Genetic variants are routinely reclassified in ClinVar after a patient is tested, sometimes from uncertain to pathogenic, yet patient recontact is inconsistent, with no clear duty and responsibility diffused among labs, providers, and patients. Many affected people discuss their results in public online health communities that clinical recontact often does not reach. We built PRISM, an agentic large-language-model pipeline that screens these posts, checks whether the variant was later reclassified, and drafts a disclaimer-bearing outreach message, in a no-contact dry run. Across 3.9 million posts from 32 communities, agent-predicted reinterpretation-relevant discussion is rare (0.288%) but concentrated in specialist genetics communities (6.30% versus 0.10% in general medical-advice communities) and growing fivefold since 2014; PRISM surfaces 123 candidate classification differences, 5 of them from an uncertain submission to pathogenic or likely pathogenic. On a held-out set of 30 real-post drafts, a clinician judged 27 factually grounded and 15 fit to send: factual accuracy is necessary but not sufficient for clinically acceptable outreach. PRISM contributes a population-scale reinterpretation-need map with public code and data.",
+      "date": "2026-12-17T09:52:00+00:00",
+      "updated": "2026-12-17T09:52:00+00:00",
+      "url": "http://arxiv.org/abs/2612.28288v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28288v1",
+      "abstract": "Large language models (LLMs) are becoming central tools in scientific discovery. We present a chemically grounded agentic nuclear magnetic resonance (NMR) elucidation pipeline that assigns molecular connectivity from a formula and experimental 1D data ($^{1}\\text{H}$, $^{13}\\text{C}$), reducing errors by verifying each candidate via forward simulation, which single-pass solvers lack and spectral libraries cannot offer for novel compounds. It pairs physics-guided simulation with a modular Gemini agent and simulated 2D correlations (COSY, HSQC, HMBC, NOESY) to aid structure elucidation and verification. Forward simulation achieves 0.101-0.168 ppm non-labile $^{1}\\text{H}$ mean absolute error (MAE) across four datasets. On a 20-compound experimental inverse-problem benchmark designed to challenge the base agent, standalone models score 50.0%-80.0% exact match, reflecting frontier LLMs' growing capability in chemistry. Without web or database access, the agentic pipeline (operated by an Agents Team with Gemini 4 Argon) reaches 95.0% (19/20) Top-1 and 100.0% (20/20) Top-3 exact match (mean Morgan Tanimoto 0.98), nearly saturating the benchmark and demonstrating capabilities for frontier structure elucidation. A 2$\\times$2 ablation on Gemini 4 Argon suggests this lift requires both multi-agent reasoning and the NMR verifier (single agent with verifier 65.0%; Agents Team without verifier 35.0%). Deeper Search stress-tests ambiguous predictor-agent picks against 10.26$\\times$ more close contenders on average without changing Top-1 accuracy, and localized parity analysis separates isomers whose global shift errors differ by only 0.045-0.069 ppm ($^{1}\\text{H}$) and 0.15-0.28 ppm ($^{13}\\text{C}$). We release the reference specification, benchmark dataset, and Antigravity Teamwork guides in the Supplementary Information to regenerate and adapt a variant of the pipeline.",
       "authors": [
-        "Kamalakkannan Ravi",
-        "Mengshu Nie",
-        "Annapurna Poduri",
-        "Cong Liu"
+        "Hadi Tavassol",
+        "Wujing Xian",
+        "Eric First",
+        "Shashir Reddy",
+        "Vahab Mirrokni",
+        "MohammadHossein Bateni"
       ],
       "doi": "",
-      "arxiv_id": "2611.07054v2",
-      "pubmed_id": ""
-    },
-    {
-      "title": "BCG-FM 2: Poly-Window Contrastive Learning for Estimating Biological Age from Ambient Cardiac Health Sensing",
-      "source": "arXiv",
-      "date": "2026-12-14T20:11:18+00:00",
-      "updated": "2026-12-14T20:11:18+00:00",
-      "url": "http://arxiv.org/abs/2612.23270v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.23270v1",
-      "abstract": "Ambient bed ballistocardiography (BCG) captures mechanical signals from heartbeats, breathing, and body movements during sleep. A foundation model for bed BCG (BCG-FM) showed that frozen features learned from pairs of windows can be used to estimate age. We introduce BCG-FM 2, which extends this approach with poly-view contrastive pretraining across several windows from a user's nights. BCG-FM 2 uses a revised encoder with attention pooling and an updated optimization procedure. For test users aged 18-70, a linear ridge probe on frozen BCG-FM 2 features yields a person-level mean absolute error of 3.27 years. Among test users with at least six nights, BCG-FM 2 reaches BCG-FM's six-night accuracy with just one or two nights, and its error falls further as more nights are averaged. BCG-FM 2 reaches an overall test error of 2.97 years, between the 2.43 and 3.19 years reported in state-of-the-art studies of age estimation from wearable photoplethysmography (PPG).",
-      "authors": [
-        "Alex Fedorov",
-        "Magnus Ruud Kjaer",
-        "Haejun Han",
-        "David Q. Sun"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.23270v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "TabOmics: A Small, Open Tabular Foundation Model for Wide Omics Data",
-      "source": "arXiv",
-      "date": "2026-11-11T11:08:50+00:00",
-      "updated": "2026-12-14T14:12:16+00:00",
-      "url": "http://arxiv.org/abs/2611.15329v2",
-      "pdf_url": "https://arxiv.org/pdf/2611.15329v2",
-      "abstract": "Omics studies often produce tables with thousands to tens of thousands of molecular features and few samples. Tabular foundation models use diverse strategies to predict labels for such tables, with some relying on in-context learning, while approaches to wide tables may involve subsampling, grouping, or compressing features. We present TabOmics, a small, open family of tabular foundation models with 7.3M parameters, pretrained exclusively on synthetic tables. TabOmics processes all features retained after preprocessing jointly and derives predictions, attention-derived feature-importance scores, and test-sample embeddings from the same forward pass. On 46 classification tasks from three benchmarks of high-dimensional, low-sample-size tables, TabOmics v2.5 with eight ensemble members achieves the highest mean area under the receiver operating characteristic curve (AUROC) among the evaluated models (0.943), outperforming TabPFN-3.5 with eight members on 32 tasks despite having about 30 times fewer parameters. With a single member, TabOmics v2.5 reaches a mean AUROC of 0.941, versus 0.942 for TabPFN-3.5 with eight members, with no significant paired difference under the reported task-level analysis. In an independent TabBench-Bio evaluation, TabOmics v2.5 with a single ensemble member ranks first among 37 models across three classification metrics on gene-expression datasets with all available features and up to 100 training samples. On synthetic tables, its feature-importance scores achieve feature recovery similar to that of TabPFN-Wide, and its predictions remain above chance at 30,000 features. On breast cancer tasks, the top-ranked genes include PAM50 genes, which define the subtype labels, indicating concordance with the label definition rather than independent biological validation. The code, model weights, training recipes, and experimental artifacts are publicly available.",
-      "authors": [
-        "Andrea López-García",
-        "Luis Bote-Curiel",
-        "Francisco Javier Gimeno-Blanes",
-        "José Luis Rojo-Álvarez",
-        "Sergio Muñoz-Romero"
-      ],
-      "doi": "",
-      "arxiv_id": "2611.15329v2",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Parameter-Efficient Adaptation of SAM-3 for Renal Tubule Segmentation: Cross-Species Generalization and Instance-Level Comparison with nnU-Net",
-      "source": "arXiv",
-      "date": "2026-12-14T12:35:28+00:00",
-      "updated": "2026-12-14T12:35:28+00:00",
-      "url": "http://arxiv.org/abs/2612.22134v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.22134v1",
-      "abstract": "Automated renal tubule segmentation could facilitate quantitative histomorphometry, but robustness across biological domains remains challenging. Whether parameter-efficient adaptation of foundation models can address this challenge remains unclear. We evaluated parameter-efficient adaptation of Segment Anything Model 3 (SAM-3) using Low-Rank Adaptation (LoRA) and compared it with nnU-Net for segmentation of periodic acid-Schiff-stained renal tissue. Models were trained on 76 porcine image crops and evaluated on an independent porcine test set (N=10) and an external human Kidney Precision Medicine Project cohort (N=50). Performance was assessed using pixel-level Dice and Intersection over Union (IoU), instance-level F1, object-count error, and false-positive error profiling. On porcine tissue, LoRA SAM-3 and nnU-Net achieved comparable pixel-level performance (median Dice: 0.932 vs. 0.935) and instance-level F1 (0.836 vs. 0.723; p=0.2617). On human tissue, pixel-level performance remained similar (Dice: 0.938 vs. 0.934; p=0.6254), whereas LoRA SAM-3 achieved higher instance-level F1 (0.852 vs. 0.735; p<0.0001). Error analysis showed comparable partial-overlap errors but fewer zero-overlap false-positive objects with LoRA SAM-3, as nnU-Net generated numerous small stromal false positives that required post-processing size filtering to match LoRA SAM-3's native instance F1. LoRA adaptation required approximately 1.5 h of training compared with 14 h for nnU-Net, although inference was slower (282 ms vs. 45 ms per 1024x1024-pixel crop). These findings demonstrate comparable regional segmentation accuracy but distinct object-level behavior under cross-species domain shift, supporting parameter-efficient foundation-model adaptation as a promising approach for renal histopathology while motivating further multicenter validation and controlled component ablations.",
-      "authors": [
-        "Aryo Zare",
-        "Emil Mededovic",
-        "Jan-Theile Suhren",
-        "Johannes Stegmaier",
-        "René H. Tolba",
-        "Lisa Ernst"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.22134v1",
+      "arxiv_id": "2612.28288v1",
       "pubmed_id": ""
     },
     {
@@ -401,98 +445,23 @@
       "pubmed_id": ""
     },
     {
-      "title": "Controlling False Discoveries via Auditing Scientific Agents",
+      "title": "Interpretable Multimodal Cancer Prototyping with Whole Slide Images and Incompletely Paired Genomics",
       "source": "arXiv",
-      "date": "2026-12-15T05:04:43+00:00",
-      "updated": "2026-12-15T05:04:43+00:00",
-      "url": "http://arxiv.org/abs/2612.23740v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.23740v1",
-      "abstract": "Scientific discovery agents can test hundreds of hypotheses on a single dataset, but the same agent typically decides what to report. We evaluate five agent systems in synthetic and semi-synthetic environments with known ground truth. Although the agents find many true candidates, 18-66% of their reported claims are false. To control false discoveries, we introduce Audited Discovery, an agent-agnostic protocol that separates exploration from reporting. The agent explores one portion of the data and registers candidate claims for an audit. The audit tests these candidates on data withheld from exploration and selects claims to report under false discovery rate (FDR) control. Across all five agents, auditing reduces observed FDR to at most 1.3%. Auditing also improves the reliability-yield frontier. At a matched observed FDR, it reports more true discoveries than correction on the exploration data or the agents' own reporting, partly by recovering true claims the agents omitted. Compared with the agents' own reports without FDR control, the audit reports 63% more true discoveries for one agent but 5.5-35% fewer for the other four. On real neuroscience data, blinded experts judge claims selected by the audit more credible than claims passing only an individual holdout test. Together, these results support audited discovery as a way to scale exploration while keeping reported discoveries reliable.",
+      "date": "2025-11-26T21:53:17+00:00",
+      "updated": "2026-12-17T09:29:15+00:00",
+      "url": "http://arxiv.org/abs/2511.21937v2",
+      "pdf_url": "https://arxiv.org/pdf/2511.21937v2",
+      "abstract": "Multimodal approaches that integrate histology and genomics hold strong potential for precision oncology. However, phenotypic and genotypic heterogeneity limits the quality of intra-modal representations and hinders effective inter-modal integration. Furthermore, most existing methods overlook real-world clinical scenarios where genomics may be partially missing or entirely unavailable. We propose a flexible multimodal prototyping framework to integrate whole slide images and incomplete genomics for precision oncology. Our approach has four key components: 1) Biological Prototyping using text prompting and prototype-wise weighting; 2) Multiview Alignment through sample- and distribution-wise alignments; 3) Bipartite Fusion to capture both shared and modality-specific information for multimodal fusion; and 4) Semantic Genomics Imputation to handle missing data. Extensive experiments demonstrate the consistent superiority of the proposed method compared to other state-of-the-art approaches on multiple downstream tasks. The code is available at https://github.com/helenypzhang/Interpretable-Multimodal-Prototyping.",
       "authors": [
-        "Ziang Liu",
-        "Ryan Ye",
-        "Yuan Sui",
-        "Lauren Hyoseo Yoon",
-        "Adriane Otopalik",
-        "Yisong Yue",
-        "Kristin Branson",
-        "Jennifer J. Sun"
+        "Yupei Zhang",
+        "Yating Huang",
+        "Wanming Hu",
+        "Lequan Yu",
+        "Hujun Yin",
+        "Chao Li"
       ],
-      "doi": "",
-      "arxiv_id": "2612.23740v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Biomedical AI Agent Efficiency: Benchmarking and Improvement with TraceCoach",
-      "source": "arXiv",
-      "date": "2026-12-15T03:13:23+00:00",
-      "updated": "2026-12-15T03:13:23+00:00",
-      "url": "http://arxiv.org/abs/2612.23640v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.23640v1",
-      "abstract": "Biomedical AI agents solve research tasks through iterative reasoning, retrieval, tool use, and code execution, yet evaluation typically emphasizes final-answer accuracy rather than end-to-end resource use. We instrument the open-source Biomni framework and serialize visible trajectories as normalized, step-aligned traces of outcomes, tokens, rounds, model-call and execution time, and tool activity. We benchmark four reasoning-model conditions on Biomni Eval1-100 and CompBioBench-100. Eval1 accuracy ranges from 62% to 68% despite a 17-fold difference in mean main-model tokens, while CompBioBench shows wider variation in accuracy (39-78%), completion, and long-running execution. Trace analysis further shows that costly and incomplete trajectories account for a disproportionate share of resource use and differ in their execution mechanisms across task regimes. We also introduce TraceCoach, which derives reusable efficiency guidance from paired development traces for a frozen target model. TraceCoach shows the clearest resource reductions on Eval1-100, where it reduced main-model tokens by 31.8% with essentially unchanged accuracy (62% to 63%); on held-out CompBioBench, resource-use changes were favorable in point estimate but most intervals included zero, and accuracy differences in both evaluations were within statistical uncertainty. These results support trajectory-level resource accounting as a framework for evaluating and improving biomedical AI agent efficiency.",
-      "authors": [
-        "Zheren Zhu",
-        "Kento Tokuyama",
-        "Alisha Saboowala",
-        "Jiaqi Hu",
-        "Yogesh Pandit",
-        "Jin Liu"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.23640v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "OpenCosmo: Community Portal and Analysis Framework for Flagship Cosmological Simulations",
-      "source": "arXiv",
-      "date": "2026-07-17T15:38:12+00:00",
-      "updated": "2026-12-14T20:38:15+00:00",
-      "url": "http://arxiv.org/abs/2607.16059v7",
-      "pdf_url": "https://arxiv.org/pdf/2607.16059v7",
-      "abstract": "Cosmology is a precision observational science, and large simulations are necessary components of many analyses. These simulations are computationally expensive and produce massive, complex datasets; sharing them widely -- to enable further explorations, comparison with observations, and communication with general audiences -- is crucial to realizing their scientific value. In this paper, we introduce the OpenCosmo project, which provides flexible access to, and analysis of, flagship cosmological simulations performed with HACC. A web-based portal (https://opencosmo.science) serves custom subsets -- halo catalogs, profiles, particles, galaxy catalogs, and lightcone catalogs and maps -- from simulations including the two-trillion-particle Frontier-E gravity-only run, Last Journey, Discovery, and a 64-member hydrodynamic suite. A companion Python toolkit analyzes the returned data and scales without modification from laptop-sized subsets to full simulations on supercomputers. OpenCosmo supports multiple levels of interaction, from browser-based search and download to programmatic and AI-agent-driven workflows, by integrating with existing high-performance computing and data infrastructure. Its architecture, built on Globus services, provides a scalable and adaptable framework that can be extended to other scientific domains seeking to couple data sharing with computational capability.",
-      "authors": [
-        "Patrick R. Wells",
-        "Michael Buehlmann",
-        "Patricia Larsen",
-        "William M. Hicks",
-        "Manpreet Dhillon",
-        "Idunnuoluwa A. Adeniji",
-        "Katrin Heitmann",
-        "Salman Habib",
-        "Benoit Côté",
-        "Thomas Uram",
-        "Gideon McFarland",
-        "Andrew Hearin",
-        "Ezar Shinabro",
-        "Michael E. Papka"
-      ],
-      "doi": "",
-      "arxiv_id": "2607.16059v7",
-      "pubmed_id": ""
-    },
-    {
-      "title": "VitaKernels: Unlocking Hidden Speedups in Scientific AI via Agentic GPU Kernel Optimization",
-      "source": "arXiv",
-      "date": "2026-12-14T13:26:31+00:00",
-      "updated": "2026-12-14T13:26:31+00:00",
-      "url": "http://arxiv.org/abs/2612.22237v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.22237v1",
-      "abstract": "Artificial intelligence (AI) has enabled major scientific discoveries across disciplines, driven by billion-parameter domain models and high-throughput inference pipelines. However, existing acceleration efforts focus mainly on non-neural stages, such as homology search, or on model approximations that alter the learned computation and risk accuracy trade-offs. Model-intrinsic GPU kernel optimization offers an AI-native, accuracy-preserving route to faster scientific computing, but has received limited systematic study. Using life-science AI as a representative entry point, we introduce VitaKernels, a two-level GPU kernel benchmark derived from 54 curated models across six biological domains, comprising 72 source-faithful Level-2 module tasks (53 families) and 36 Level-1 atomic operations (33 families) evaluated in an isolated harness against community implementations. Across 864 evaluations of eight open-source kernel-design agents on NVIDIA H100 GPUs, every task is accelerated by at least one agent, with a median best speedup of 6.27x (up to 58.30x) at Level 2 and 1.63x (up to 17.75x) at Level 1. Gains persist against torch.compile (median best Level-2 speedup of 4.42x with CUDA Graphs), emerge under modest budgets (3.85x mean effective Level-2 speedup within 0.5M tokens per task), and lower peak GPU memory on 54.3% of passing Level-2 evaluations. Agents exhibit strong complementarity (six of eight produce the fastest kernel on at least one Level-2 task) and a clear efficiency-versus-ceiling trade-off under matched token budgets. Yet substantial headroom remains relative to H100 Speed-of-Light limits (median 50.9x away across Level 2), concentrated in geometric, tensor-interaction, and graph modules, where 240 search trajectories surface 16 recurring failure patterns guiding next-generation kernel agents. Code and benchmark: https://github.com/xinwuye/VitaKernels.",
-      "authors": [
-        "Xinwu Ye",
-        "Ziyang Cheng",
-        "Yuqi Guo",
-        "Fan Zhang",
-        "Jielin Feng",
-        "Hao Li",
-        "Yijingxiu Lu",
-        "Ziqi Gao",
-        "Yu Li",
-        "He Cao",
-        "Shenghua Gao"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.22237v1",
+      "doi": "10.1109/TMI.2026.3739483",
+      "arxiv_id": "2511.21937v2",
       "pubmed_id": ""
     },
     {
@@ -515,6 +484,114 @@
       ],
       "doi": "",
       "arxiv_id": "2612.26724v1",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Executable annotations of SAE features",
+      "source": "arXiv",
+      "date": "2026-12-17T18:56:59+00:00",
+      "updated": "2026-12-17T18:56:59+00:00",
+      "url": "http://arxiv.org/abs/2612.29416v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29416v1",
+      "abstract": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the feature. In this work, we show that annotating a feature is equivalent to learning a Boolean function over the one-hot encoding of a token and its context. We annotate every feature of three GemmaScope dictionaries by learning this function using a monotone linear threshold function (LTF) over (offset, token) literals, and evaluate it directly as a per-token detector on held-out text. These annotations outscore LLM descriptions on the field's own benchmarks, and score $\\sim$5-24$\\times$ higher at natural prevalence. Scored at this scale, the dictionary resolves into strata that balanced evaluation cannot distinguish, and the LTF weights expose multilingual concepts, boilerplate templates, and superposition directly. Applied without modification to a protein language model, the same method recovers established structural motifs such as zinc-finger spacing, Kelch repeats, and P-loop motifs from sequence-only representations. 147k features across the three Gemma dictionaries are annotated and evaluated in 7 hours on one quad-GH200 node, with no LLM in the pipeline. Code and annotations available at: https://github.com/ansingh1214/feature-dissection.",
+      "authors": [
+        "Aditya N. Singh"
+      ],
+      "doi": "",
+      "arxiv_id": "2612.29416v1",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+      "source": "arXiv",
+      "date": "2026-12-17T18:50:48+00:00",
+      "updated": "2026-12-17T18:50:48+00:00",
+      "url": "http://arxiv.org/abs/2612.29391v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29391v1",
+      "abstract": "Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting antigen binding. Softmax attention has the form of the Boltzmann distribution and sequence negative log-probability has the form of a free energy: a convergence defining computational thermodynamics and prescribing Thermodynamic Language Models (TLMs) for pairwise (two-body) semantic specificity. Here we report codeTLM, coupling a frozen LLM (Qwen2.5-Coder-7B) with 40.2M trainable parameters (6.3M Global Pair Head, 6.3M Per-Test Head, and 27.6M Cross-Attention Decoder) trained in 99.8 GPU-hours by semantic mutational learning across 11,065 Python problems (verifier false-pass error <1%), 1.24M candidate programs, 78.2M single-token deep mutational scanning variants, and 12.9M combinatorial variants under cluster-disjoint splits. On held-out problems, codeTLM lifts same-generator pass-versus-fail accuracy from 56.8% (frozen cosine) and 50.3% (1-body log-likelihood ratio) to 65.2%, outperforming CLIP-, CLM-, JEPA-, and EBT-like objectives. Without execution (0.019 GPU-s/program), codeTLM lifts first-call solving from 20.0% to 56.2%, compounds top-5% enrichment 24.0-fold with two sample tests, prunes 43% of frontier LLM-judge calls without accuracy loss, and predicts single-token (AUROC 0.896) and multi-token (0.806) edit survival and broken tests (0.773). Trained on 6,222 problems, the decoder generates 95.1% non-copied solutions at 8.9-fold higher verified hits/GPU-s than Qwen-7B and scales without saturation, motivating a testable path toward frontier coding performance within ~$5 \\times 10^4$ GPU-hours.",
+      "authors": [
+        "Sai T. Reddy",
+        "Evangelos Stamkopoulos",
+        "Théo Schifferli",
+        "Thomas Bikias"
+      ],
+      "doi": "",
+      "arxiv_id": "2612.29391v1",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Logical Distillation of Transformer Encoders",
+      "source": "arXiv",
+      "date": "2026-12-17T17:31:52+00:00",
+      "updated": "2026-12-17T17:31:52+00:00",
+      "url": "http://arxiv.org/abs/2612.29214v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29214v1",
+      "abstract": "We present an algorithm that distills transformer encoders into logical formulas. Interpretable surrogates for transformers are important for safety and scientific knowledge discovery. Recent work extracts sparse latent features from transformer activations, but these features alone do not express how information is composed across a sequence. Building on theoretical connections between transformer expressivity and linear temporal logic (LTL), we introduce iterated temporal decision trees (ITDTs), a model that can express any LTL formula as a sequence of decision trees. Each decision tree builds on the previous ones, producing LTL formulas of increasing temporal depth. Our algorithm distills a transformer encoder into an ITDT. Empirically, our algorithm recovers succinct and accurate formulas on established LTL learning benchmarks and distills interpretable rules for multiple protein sequence datasets from ESM-2-T6, an established protein language model.",
+      "authors": [
+        "Matteo Forasassi",
+        "Thomas Gärtner",
+        "Thomas Lukasiewicz",
+        "Sagar Malhotra"
+      ],
+      "doi": "",
+      "arxiv_id": "2612.29214v1",
+      "pubmed_id": ""
+    },
+    {
+      "title": "ToolMol: Evolutionary Agentic Framework for Multi-objective Drug Discovery",
+      "source": "arXiv",
+      "date": "2026-05-12T21:58:14+00:00",
+      "updated": "2026-12-17T17:14:48+00:00",
+      "url": "http://arxiv.org/abs/2605.12784v3",
+      "pdf_url": "https://arxiv.org/pdf/2605.12784v3",
+      "abstract": "Advances in large language models (LLMs) have recently opened new and promising avenues for small-molecule drug discovery. Yet existing LLM-based approaches for molecular generation often suffer from high rates of invalid and low-quality ligand candidates, a result of the syntactic limitations of current models with regard to molecular strings. In this paper, we introduce $\\texttt{ToolMol}$, an evolutionary agentic framework for de novo drug design. $\\texttt{ToolMol}$ combines a multi-objective genetic algorithm with an agentic LLM operator that iteratively updates the ligand population. We build a comprehensive toolbox of RDKit-backed functions that allows our agentic operator to consisently make precise ligand modifications. $\\texttt{ToolMol}$ achieves state-of-the-art performance on multi-objective property optimization tasks, discovering drug-like and synthesizable ligands that have $>10\\%$ stronger predicted binding affinity compared to existing methods, evaluated on three protein targets. $\\texttt{ToolMol}$ ligands additionally achieve state-of-the-art results in gold-standard Absolute Binding Free Energy scores, gaining over existing methods by over $35\\%$. By studying chain-of-thought reasoning traces, we observe that tool-calling enables the model to more faithfully execute its planned modifications, efficiently exploiting the strong chemical prior knowledge in LLMs.",
+      "authors": [
+        "Andrew Y. Zhou",
+        "Sharvaree Vadgama",
+        "Sumanth Varambally",
+        "Peter Eckmann",
+        "Michael K. Gilson",
+        "Rose Yu"
+      ],
+      "doi": "",
+      "arxiv_id": "2605.12784v3",
+      "pubmed_id": ""
+    },
+    {
+      "title": "EnzymeForge: Enzyme Function Prediction Under Entry-Disjoint Evaluation",
+      "source": "arXiv",
+      "date": "2026-12-17T13:44:04+00:00",
+      "updated": "2026-12-17T13:44:04+00:00",
+      "url": "http://arxiv.org/abs/2612.28687v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28687v1",
+      "abstract": "Computational enzyme function prediction annotates protein sequences that lack experimental characterization, but on standard benchmarks, most test enzymes have a close homolog in the training data, so accuracy may overstate performance on novel enzymes. We describe MechSplit, a benchmark of 34,644 enzymes from 1,003 Mechanism and Catalytic Site Atlas entries, assigning whole entries to training or test. Only 10.0% of its 6,309 test proteins retain a full-length training homolog, against 83.2% on the standard split, and retrained on MechSplit, a leading method (CLEAN) falls from 0.951 on the standard split to 0.372 first-level accuracy (means of four training runs). We evaluate EnzymeForge, a multimodal classifier that combines protein language model embeddings, structure, cofactor context and a predicted active-site feature, using paired intervals combining class resampling with run-to-run training variance. On MechSplit the best configuration exceeds CLEAN's four-run mean by 10.84 percentage points at the first level (95% interval 2.15 to 19.53), and four configurations that share an autoregressive hierarchical output head exceed it at the second level; these intervals are not corrected for the 66 comparisons made, and the configurations were selected on the test set. Among component effects, the one resolved is that output head, which raises second-level accuracy over a flat head by 6.65 points (0.73 to 12.56), but not first-level accuracy. A control using only the language model embedding with that head is not separable from two of three multimodal configurations, so we find no resolved benefit from structure or cofactor inputs, and an active-site contribution remains unresolved. On the standard benchmark the classifier matches CLEAN. Of 66 comparisons, seven exclude zero.",
+      "authors": [
+        "Han Le Hoang Ngoc",
+        "Hieu Nguyen Van",
+        "Truong-Son Hy"
+      ],
+      "doi": "",
+      "arxiv_id": "2612.28687v1",
+      "pubmed_id": ""
+    },
+    {
+      "title": "PROPEL: Global Evolutionary Latents for Autoregressive Protein Language Models",
+      "source": "arXiv",
+      "date": "2026-12-17T06:54:07+00:00",
+      "updated": "2026-12-17T06:54:07+00:00",
+      "url": "http://arxiv.org/abs/2612.28043v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28043v1",
+      "abstract": "Autoregressive protein language models capture rich sequence regularities, but represent protein family information implicitly through shared model parameters and token-level hidden states. We introduce PROPEL (Protein Retargeting by Optimized Posterior over Evolutionary Latents), an autoregressive protein language model with a compact global representation of evolutionary context that complements local autoregressive modeling. A target-specific latent state is shared across the sequence and injected into every decoder layer through cross-attention, separating persistent family-level information from token-level sequence computation. The latent is inferred through iterative variational optimization without an encoder, while the backbone remains frozen at inference time. This representation provides a reusable interface for incorporating both unlabelled homologs and limited fitness supervision, while preserving a single autoregressive model for variant scoring and sequence generation. Across 217 ProteinGym substitution assays, increasing posterior optimization from 16 to 128 steps improves grouped Spearman correlation from 0.209 to 0.360 without fitness labels or backbone updates. With limited experimental supervision, refining the same representation enables parameter-efficient adaptation and improved fitness prediction beyond the labelled sequence neighborhood. These results demonstrate the potential of explicit global representations for inference-time refinement and efficient target adaptation in autoregressive protein language models.",
+      "authors": [
+        "Jingbang Chen",
+        "Chunhe Wang",
+        "Edouardo Honig",
+        "Deqian Kong",
+        "Jianwen Xie",
+        "Ying Nian Wu"
+      ],
+      "doi": "",
+      "arxiv_id": "2612.28043v1",
       "pubmed_id": ""
     },
     {
@@ -620,40 +697,6 @@
       "pubmed_id": ""
     },
     {
-      "title": "Free-Energy-Inspired Tokenization of Antibody-Antigen Complexes",
-      "source": "arXiv",
-      "date": "2026-12-15T04:43:27+00:00",
-      "updated": "2026-12-15T04:43:27+00:00",
-      "url": "http://arxiv.org/abs/2612.23719v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.23719v1",
-      "abstract": "Discrete structural representations provide a crucial foundation for applying modern machine learning frameworks, including language modeling and large multimodal models to protein structures and their integration with sequences and functional annotations. Despite the central role of antibodies in therapeutic development, effective tokenization of antibody-antigen complex structures remains a challenging problem. In particular, accurately capturing binding sites is difficult due to their high sensitivity to local geometric and energetic perturbations. To address this challenge, we propose a structure tokenization method that preserves binding-relevant compatibility signals during token-based reconstruction. Motivated by a free-energy decomposition of the antibody-antigen complex, we introduce two complementary consistency objectives: a sequence-compatibility term based on inverse-folding distributions and a structural-compatibility term based on distogram distributions. Both are obtained from decoder heads already present in the tokenizer, requiring no additional pretrained scoring model or architectural modification. We evaluate the proposed method on the Rosetta AntibodyDesign (RAbD) benchmark, demonstrating substantial improvements in Binding-lDDT and DockQ, reductions in I-RMSD, and transfer of the resulting tokens to downstream antibody modeling.",
-      "authors": [
-        "Junseok Lee",
-        "Yunhak Oh",
-        "Namkyeong Lee",
-        "Hyunchul Kim",
-        "Chanyoung Park"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.23719v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Boltzmann Is All You Need",
-      "source": "arXiv",
-      "date": "2026-12-14T12:00:26+00:00",
-      "updated": "2026-12-14T12:00:26+00:00",
-      "url": "http://arxiv.org/abs/2612.22072v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.22072v1",
-      "abstract": "Boltzmann defined entropy as the logarithm of physical microstates (1877), Shannon derived the same form for message uncertainty (1948), and Jaynes proved that maximizing Shannon entropy at fixed mean energy yields the Boltzmann distribution (1957). Deep learning implements this convergence: softmax attention is the Boltzmann distribution, and sequence negative log-probability has the form of a free energy. Here we apply computational thermodynamics, where statistical mechanics provides the framework and neural networks estimate its parameters. Protein and large language models (LLMs) learn single-sequence energy landscapes as proposal generators without a partner. Binding moves molecular pairs to lower free energy; selection under competition and uncertainty favors the lowest-energy partner, defining molecular specificity. Likewise, a matching question and answer move to lower semantic free energy; competitive selection defines semantic specificity, our operational definition of intelligence (human or artificial) wherever a verifier determines correctness. This prescribes one architecture: pretrained models supply single-sequence landscapes, a contrastive encoder computes pairwise energies via scaled dot-product attention under symmetric InfoNCE, and a cross-attentive decoder synthesizes target-conditioned candidates. Extending our Specificity Foundation Model (SFM) for molecular specificity, we derive the Thermodynamic Language Model (TLM) for semantic specificity. Applying directed evolution to ground-truth domains defines semantic engineering: generators propose candidates, verifiers screen them, and TLMs select and generate solutions. Like immune positive and negative selection, verifier-coupled TLMs favor verified answers and reject off-target responses rather than reshaping LLM landscapes, unifying molecular and semantic specificity.",
-      "authors": [
-        "Sai T. Reddy"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.22072v1",
-      "pubmed_id": ""
-    },
-    {
       "title": "An evidence-traceable knowledge graph of dengue research cases",
       "source": "arXiv",
       "date": "2026-12-16T02:07:58+00:00",
@@ -674,6 +717,144 @@
       ],
       "doi": "",
       "arxiv_id": "2612.25748v1",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Reasoning Language Models: A Blueprint",
+      "source": "arXiv",
+      "date": "2025-01-20T02:16:19+00:00",
+      "updated": "2026-12-17T13:32:01+00:00",
+      "url": "http://arxiv.org/abs/2501.11223v5",
+      "pdf_url": "https://arxiv.org/pdf/2501.11223v5",
+      "abstract": "Reasoning language models (RLMs), also known as Large Reasoning Models (LRMs), such as OpenAI's o1 and o3, DeepSeek-R1, and Alibaba's QwQ, have redefined AI's problem-solving capabilities by extending large language models (LLMs) with advanced reasoning mechanisms. Yet, their high costs, proprietary nature, and complex architectures - uniquely combining reinforcement learning (RL), search heuristics, and LLMs - present accessibility and scalability challenges. To address these, we propose a comprehensive blueprint that organizes RLM components into a modular framework, based on a survey and analysis of all RLM works. This blueprint incorporates diverse reasoning structures (chains, trees, graphs, and nested forms), reasoning strategies (e.g., MCTS, Beam Search), RL concepts (policy, value models and others), supervision schemes (Outcome-Based and Process-Based Supervision), and other related concepts (e.g., Test-Time Compute, Retrieval-Augmented Generation, agent tools). We also provide detailed mathematical formulations and algorithmic specifications to simplify RLM implementation. By showing how schemes like LLaMA-Berry, QwQ, Journey Learning, and Graph of Thoughts fit as special cases, we demonstrate the blueprint's versatility and unifying potential. To illustrate its utility, we introduce x1, a modular implementation for rapid RLM prototyping and experimentation. Using x1 and a literature review, we provide key insights, such as when multi-stage policy/value training is stable, and the importance of familiar training distributions. Finally, we discuss scalable RLM cloud deployments and we outline how RLMs can integrate with a broader LLM ecosystem. Our work demystifies RLM construction, democratizes advanced reasoning capabilities, and fosters innovation, aiming to mitigate the gap between \"rich AI\" and \"poor AI\" by lowering barriers to RLM design and experimentation.",
+      "authors": [
+        "Maciej Besta",
+        "Julia Barth",
+        "Eric Schreiber",
+        "Ales Kubicek",
+        "Afonso Catarino",
+        "Robert Gerstenberger",
+        "Piotr Nyczyk",
+        "Patrick Iff",
+        "Yueling Li",
+        "Sam Houliston",
+        "Tomasz Sternal",
+        "Marcin Copik",
+        "Grzegorz Kwaśniewski",
+        "Jürgen Müller",
+        "Łukasz Flis",
+        "Hannes Eberhard",
+        "Zixuan Chen",
+        "Hubert Niewiadomski",
+        "Torsten Hoefler"
+      ],
+      "doi": "10.1109/TPAMI.2026.3763604",
+      "arxiv_id": "2501.11223v5",
+      "pubmed_id": ""
+    },
+    {
+      "title": "QMMR: Quantum-Inspired Redundancy Control for Retrieval-Augmented Generation",
+      "source": "arXiv",
+      "date": "2026-12-17T12:14:09+00:00",
+      "updated": "2026-12-17T12:14:09+00:00",
+      "url": "http://arxiv.org/abs/2612.28510v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28510v1",
+      "abstract": "Retrieval-Augmented Generation has rapidly emerged as a cornerstone for grounding Large Language Models (LLMs) in domain-specific knowledge. In this context, query-focused retrieval over related documents requires selecting content that is both relevant to a user query and minimally redundant, so that a bounded context window is not spent on near-duplicates. This paper investigates whether quantum and quantum-inspired reranking mechanisms can improve this relevance--redundancy trade-off, and at what computational cost. We frame our approach within a query-focused, multi-document summarisation task and propose a retrieve-then-rerank pipeline that retrieves candidate passages and reranks them using four alternatives: 1) a BGE-based baseline without explicit redundancy control; 2) Classical MMR; 3) QMMR-pure, which estimates similarities with a SWAP test; and 4) QMMR-inspired, which represents the selected set as a density matrix. The selected passages are then used either directly, as an extractive summary, or as context for an LLM to generate an abstractive summary. Experiments across six summarisation datasets covering biomedical, news, scientific, and opinion domains show that all redundancy-aware strategies reduce semantic redundancy with respect to the relevance-only baseline, by up to 35.9% in the extractive setting and up to 46.5% in the abstractive one, at the cost of a moderate drop in BERTScore. QMMR-pure yields the lowest redundancy and the best quality--redundancy balance on the news datasets in the extractive setting, whereas Classical MMR loses the least quality in most settings and offers the best balance in most abstractive ones. Redundancy-aware reranking is most beneficial in extractive settings, while LLM generation naturally mitigates redundancy in short abstractive summaries.",
+      "authors": [
+        "Mónica Sánchez-Bellido",
+        "Juan Pablo Consuegra-Ayala",
+        "Rafael Muñoz",
+        "Elena Lloret"
+      ],
+      "doi": "",
+      "arxiv_id": "2612.28510v1",
+      "pubmed_id": ""
+    },
+    {
+      "title": "EntroPrefill: Renyi-Guided Context Pruning with Conditional Stability Guarantees for Retrieval-Augmented Generation",
+      "source": "arXiv",
+      "date": "2026-10-07T09:44:59+00:00",
+      "updated": "2026-12-17T11:36:37+00:00",
+      "url": "http://arxiv.org/abs/2610.09757v2",
+      "pdf_url": "https://arxiv.org/pdf/2610.09757v2",
+      "abstract": "Mid-prefill pruning can reduce the sequence processed by deeper transformer layers, but attention concentration alone does not certify that discarded context is dispensable. We formulate EntroPrefill as a Renyi-guided proposal mechanism coupled to explicit constraints on discarded attention mass. Sink-isolated, regularized head pooling respects grouped-query attention while exposing a quantitative trade-off between specialization and worst-head coverage. We derive a mixture-to-head deletion envelope, a computable upper bound on feasible token removal, and a finite-sample observer guarantee that remains valid when the pruning layer is selected adaptively. We then establish a conditional transformer perturbation bound with explicit sufficient Lipschitz constants and a first-token decision-margin corollary. A counterexample shows why shallow observations alone cannot imply an unconditional future-output guarantee. The systems analysis distinguishes query-head unions, physical page allocation, and KV-transfer payload, and gives an arithmetic break-even condition for pruning. This manuscript is theoretical in scope: it defines the procedure, its assumptions, and its formal limits, but does not report measured acceleration or task-accuracy preservation. Experiments are reserved for subsequent validation of the assumptions, approximation tightness, and end-to-end resource trade-offs.",
+      "authors": [
+        "Inbasekaran S"
+      ],
+      "doi": "",
+      "arxiv_id": "2610.09757v2",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Retrieval-Augmented Memory Is Not Enough: The Monotonic Retrieval Paradox in Long-Term Conversations",
+      "source": "arXiv",
+      "date": "2026-12-17T07:47:48+00:00",
+      "updated": "2026-12-17T07:47:48+00:00",
+      "url": "http://arxiv.org/abs/2612.28115v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28115v1",
+      "abstract": "Conversational validity is non-monotonic: a later utterance can invalidate an earlier commitment. Candidate-local retrieval support moves the other way, since extending the history cannot lower a stored item's score unless its record is rewritten or the scorer reads supersession relations. We call the mismatch the Monotonic Retrieval Paradox (MRP): a superseded commitment loses validity, keeps its support, and can outrank its replacement. Our position: a relevance-only path cannot guarantee current validity unless supersession information is represented and consumed before generation, and where stored state is rewritten the burden moves to verification prevailing evaluations cannot supply. Verification requires a conjunctive four-stage contract, detection through readout, which a paired intervention audit measures stage by stage. An LLM extraction memory escapes score invariance at ingest and meets our supersession marker on all 30 single-event items, yet serves a superseded value in 46\\% of eight-relation conversations. A snapshot arm isolates composition failure: all 400 revisions reach the store, and of 37 conversations whose every update is marked, 2 answer correctly. A closed-family, single-slot state machine reaches 100\\% at every tested depth. Where the transcript underdetermines validity, a total-variation data processing argument gives an error floor no passive design removes, whatever its context length or store. The position therefore has two levels: an engineering failure where explicit evidence is present, and an observational limit, of unmeasured size on real conversations, where it is absent; no universal open-language impossibility claim is made. We specify the retraction-labelled corpus the surveyed benchmarks do not supply, and release our audit protocol and generators.",
+      "authors": [
+        "Chi-Jen Wu",
+        "Jerry Chun-Wei Lin"
+      ],
+      "doi": "",
+      "arxiv_id": "2612.28115v1",
+      "pubmed_id": ""
+    },
+    {
+      "title": "A Visual-First Multimodal RAG for Retrieval-Assisted Question Answering and Compliance Checking of Civil Standard Plans",
+      "source": "arXiv",
+      "date": "2026-08-26T17:54:24+00:00",
+      "updated": "2026-12-16T23:39:15+00:00",
+      "url": "http://arxiv.org/abs/2608.26091v2",
+      "pdf_url": "https://arxiv.org/pdf/2608.26091v2",
+      "abstract": "Engineering compliance review requires interpreting dimensions and spatial relationships in legacy two-dimensional plans, which text extracted through optical character recognition (OCR) alone cannot preserve. This study presents PlanSightRAG, a visual-first multimodal retrieval-augmented generation framework combining ColNomic-3B retrieval, a Planner-Retriever-Auditor-Synthesizer workflow, and MaxSim heatmaps. A benchmark contains 4,056 question-answer pairs from five state departments of transportation. Retrieval achieves 92.69% Recall@5 on a page-disjoint split using a 1,898-page index and 91.40% on an unseen Michigan agency corpus without adaptation. On synthetic drawings, Qwen2.5-VL-72B achieves 97% compliance verdict accuracy when reading design values from drawings and 100% when values are supplied as text. The framework also extracts numeric limits from specification sheets without supplied rules. On a real 931-page specification corpus, relevant sheets are retrieved within the top 15 results for 93.08% of tasks, while numeric-limit extraction succeeds on 18.46%. These findings support retrieval-assisted engineering review rather than end-to-end automated compliance checking.",
+      "authors": [
+        "Nabaraj Subedi",
+        "Shuvo Dip Datta",
+        "Ahmed Abdelaty",
+        "Shivanand Venkanna Sheshappanavar"
+      ],
+      "doi": "",
+      "arxiv_id": "2608.26091v2",
+      "pubmed_id": ""
+    },
+    {
+      "title": "What Did You Retrieve? Recovering Query Routing from Shared RAG Vector Indices",
+      "source": "arXiv",
+      "date": "2026-12-16T21:12:25+00:00",
+      "updated": "2026-12-16T21:12:25+00:00",
+      "url": "http://arxiv.org/abs/2612.27538v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27538v1",
+      "abstract": "Production retrieval-augmented generation (RAG) systems may share read-only vector indices across co-located workers to reduce memory duplication. We show that this sharing exposes query-dependent approximate nearest neighbor (ANN) routing through shared physical pages. A co-resident process with read access to the same index can use Flush+Reload to recover retrieval identity without observing the query, embedding, retrieved text, or generated response. We uncover a granularity hierarchy with a consistent spatial-temporal asymmetry. \\textbf{Set narrowing} recovers the spatial footprint, identifying the active partition or unordered IVF probe set, and is the more robust channel: on unmodified Qdrant and Milvus deployments, it recovers routed partitions or shards at 0.98 to 1.00 top-1 accuracy, and on an enterprise corpus it recovers query department at 0.97 from a single retrieval. In contrast, \\textbf{order pinning} uses first-touch timing to identify the winning IVF cell, reaching 0.33 top-1 from a single traversal, but degrades under co-resident concurrency and serving parallelism. Without a synchronized query window, spatial region decoding remains possible, while designated-victim attribution closely tracks traffic share. The same asymmetry governs defense cost. Randomizing IVF scan order suppresses the temporal order signal at 2.5\\% latency overhead while preserving the returned top-$k$. Hiding spatial routing instead requires query-independent coverage, incurring 14$\\times$ to 69$\\times$ end-to-end latency in our measurements. Shared ANN indices therefore create an access-pattern privacy boundary that must be considered alongside the memory savings of physical index sharing.",
+      "authors": [
+        "Hongming Fei",
+        "Zeming Fei",
+        "Siddhant Dash",
+        "Ankit Garg",
+        "Xiaoyang Wang",
+        "Ying Zhang",
+        "Biplab Sikdar"
+      ],
+      "doi": "",
+      "arxiv_id": "2612.27538v1",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation",
+      "source": "arXiv",
+      "date": "2026-12-16T19:24:09+00:00",
+      "updated": "2026-12-16T19:24:09+00:00",
+      "url": "http://arxiv.org/abs/2612.27440v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27440v1",
+      "abstract": "Indoor robots typically rely on predefined, region-based navigation, which limits their capability of interpreting natural language commands. This paper presents a two-stage, lightweight pipeline that integrates foundation models including GroundingDINO, Segment Anything Model (SAM), and Contrastive Language-Image Pre-Training (CLIP) with a structured scene graph and LLM-based reasoning with Retrieval-Augmented Generation (RAG) mechanism. The system interprets both object-driven, explicit commands and users' intent-driven, implicit commands. We systematically evaluate four factors: perception backbones, reasoning retrieval depth, command types, and objects' relation attributes. Our experimental results demonstrate that the downstream navigation performance is primarily subject to perception fidelity and scene graph quality rather than retrieval depth. Adding CLIP-embedding did not consistently improve our semantic map quality. Object-wise adjacency relationships led to increased success rates when using explicit commands. Implicit commands achieved higher success rates than explicit ones due to multiple appropriate truth outcomes. As users will have specific goals in mind, these findings suggest that intent-driven navigation systems need to consider methods for achieving goals even with language ambiguity. These observations highlight that robust perception and structured representation serve as critical foundations for natural language-driven indoor navigation.",
+      "authors": [
+        "Wei Liu",
+        "Jianyang Tang",
+        "Leia Stirling"
+      ],
+      "doi": "",
+      "arxiv_id": "2612.27440v1",
       "pubmed_id": ""
     },
     {
@@ -1106,181 +1287,6 @@
       ],
       "doi": "",
       "arxiv_id": "2612.23924v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "SieveVL: Dual-Granularity Evidence Selection with Calibrated Abstention for Multimodal RAG",
-      "source": "arXiv",
-      "date": "2026-11-30T04:30:07+00:00",
-      "updated": "2026-12-15T05:35:03+00:00",
-      "url": "http://arxiv.org/abs/2611.40413v2",
-      "pdf_url": "https://arxiv.org/pdf/2611.40413v2",
-      "abstract": "Multimodal retrieval-augmented generation (MRAG) faces a dual-granularity fusion bottleneck: coarse retrievers admit irrelevant distractors on empty pools, while unpruned multi-page documents and dense forms overwhelm downstream readers with redundant visual tokens. Existing 2B-8B rerankers score whole candidates without calibrated abstention, whereas document grounding models target documents alone or rely on autoregressive decoding. We introduce SieveVL-0.8B, a unified 0.873B evidence sieve (52.03M trainable parameters across top-4 vision transformer blocks, cross-modal merger, low-rank adaptation, and dual scoring/pointer heads) that executes item/page reranking, intra-page localization, and zero-threshold abstention ($τ=0$) in one non-autoregressive pass ahead of a frozen 27B reader. To resolve a synthetic-template trade-off (-5.29 pp retrieval vs. calibration), we propose zero-training cross-stage weight-space ensembling (WiSE-FT) across 432 aligned tensors, yielding one unified checkpoint. Across five public benchmarks and one internal suite, SieveVL-0.8B + 27B ranks Global #1 on the ICDAR RRC MP-DocVQA hidden test (0.9165 average normalized Levenshtein similarity (ANLS), 87.05% 0.873B page accuracy, -66.7% pages), beats 2.44x larger Utility-VES on 5/6 Visual-RAG metrics (70.32% Hit@10, matching 10x 8B), reaches 0.8775 ANLS (-88.0% tokens) on zero-shot English FUNSD and 98.94% exact localization on XFUND-zh, and lifts empty-pool area under the receiver operating characteristic curve (AUROC) to 0.7455 (+2.11 pp vs. unmerged Stage-2, 95% CI [+0.91, +3.29] pp, $p_{\\mathrm{Holm}}=0.0068$; -48.3% MRAG-Bench tokens at $τ=0$). Compact, decoupled evidence selection with weight-space calibration thus improves accuracy and token efficiency without fine-tuning readers.",
-      "authors": [
-        "Haoyue Peng",
-        "Fanliang Hu",
-        "Yuan Liu",
-        "Wenli Cai"
-      ],
-      "doi": "",
-      "arxiv_id": "2611.40413v2",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Faithful but Wrong: Romanized Code-Mixed Queries Break Retrieval While Faithfulness Metrics Barely Move",
-      "source": "arXiv",
-      "date": "2026-12-15T04:01:10+00:00",
-      "updated": "2026-12-15T04:01:10+00:00",
-      "url": "http://arxiv.org/abs/2612.23682v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.23682v1",
-      "abstract": "Hundreds of millions of people type their own languages in Latin script, mixing in English as they go. We ask what this does to retrieval-augmented generation, and find a failure that the faithfulness half of the standard monitoring stack barely registers on the answers it checks. On a 421-query testbed in Tamil, Telugu and Hindi whose romanized forms are fully human-validated, romanizing a query costs more than asking it in a different language altogether: against the strongest retriever tested, English queries beat romanized ones by +0.1426 nDCG@10 ($p = 4.4\\times 10^{-17}$), and the pattern holds in all 9 language-by-encoder cells. The damage reaches the answer -- correctness falls 21.6 pp -- but the metrics a production system watches barely move. Lexical groundedness does not change at all (-1.0 pp, $p = 8.2\\times 10^{-1}$); under two entailment models faithfulness falls 4.2 and 6.6 pp, making it 5.2x and 3.3x less sensitive than correctness to the same intervention -- though with wide intervals ([2.8, 17.9] and [1.7, 15.1]), so it is the direction that is robust and not the magnitude. We trace this to a specific blindness: among answers actually produced, correctness collapses from 68.5% to 2.3% depending on whether the answer is present in the retrieved context at all, while groundedness moves only from 79.9% to 71.3%. Finally we show the gap is partly repairable -- rank fusion over a query, its rule-based transliteration and an LLM rewrite closes 34.4% of it -- and chart how far native-script retrieval tolerates character noise.",
-      "authors": [
-        "Srinivasa Sai Chava"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.23682v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Studying and Benchmarking Automated Test Generation for SQL",
-      "source": "arXiv",
-      "date": "2026-12-15T03:05:12+00:00",
-      "updated": "2026-12-15T03:05:12+00:00",
-      "url": "http://arxiv.org/abs/2612.23632v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.23632v1",
-      "abstract": "SQL routines implement data retrieval, business logic, and persistent state changes, but unit testing them is labor-intensive because tests must recreate schema context, database state, dependencies, side effects, and execution assumptions. While LLMs show promise for automated test generation, most evidence focuses on conventional programming languages like Java. SQL routines pose a distinct challenge because routines are query-oriented and tightly coupled to database state. This paper first presents an empirical study of LLM-based SQL test generation on four open-source SQL projects and an industrial project from Company A. On open-source subjects, one-shot generation succeeds on 1,236 of 2,470 test cases (50.0%), while an agent-based generation improves success to 1,762 of 2,450 cases (71.9%). Company A remains substantially harder: one-shot generation succeeds on 103 of 427 test cases (24.1%), and the agent-based generation succeeds on 222 of 430 cases (51.6%). To explore the challenges of testing industrial SQL routines, we analyze unsuccessful routines from Company A and derive six challenge families: Hidden Dependencies, Stateful Data and Side Effects, Runtime-Constructed Context, Transaction and Test-Isolation Interaction, Environment-Coupled Logic, and Non-Trivial Behavioral Oracle. These challenges indicate that industrial SQL test generation often requires reconstructing required database state, object dependencies, execution conditions, and complex behavioral contracts that are underrepresented in existing open-source projects. Based on these findings, we propose a taxonomy-guided benchmark that augments open-source SQL routines with industrial-style challenge characteristics. The resulting BenchWWI contains 90 validated variants derived from 46 WWI seeds, covers all six challenge families.",
-      "authors": [
-        "Xiaohui Wang",
-        "Tianqin Meng",
-        "Chloe Wei",
-        "Lizhi Liao",
-        "Weiyi Shang",
-        "Andrei Toma",
-        "Catalin Sporea",
-        "Sarah Sajedi"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.23632v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Select-And-Extract: A Lightweight Plugin for Retrieval-Augmented Generation",
-      "source": "arXiv",
-      "date": "2026-08-01T13:21:55+00:00",
-      "updated": "2026-12-15T01:02:52+00:00",
-      "url": "http://arxiv.org/abs/2608.00658v2",
-      "pdf_url": "https://arxiv.org/pdf/2608.00658v2",
-      "abstract": "Retrieval-augmented generation (RAG) for language model (LM) systems fundamentally has two failure modes: retrieval failure and reading failure. The former fails to recall the right pieces of information from the external corpus, and the latter fails to produce the correct answer although the right information is retrieved. Some methods perform structured indexing for retrieval failure, but may suffer from limited generalization of the fixed structures. Some methods perform query-time structuring for reading failure, but typically require a lot of LM calls and rely heavily on the LM's capability. To this end, we propose Select-ANd-Extract (SANE), a simple yet effective plugin for RAG. For the retrieval failure, we retrieve a wide set of candidates with a semantic retriever, and leverage the LM to select the top candidates based on their synopses, which yields better recall than the original retriever. For the reading failure, we perform blueprint-guided query-time evidence extraction, which allows the generator LM to use only compact and structured key information so that it can perform better reasoning. Empirical results confirm that SANE brings solid improvements, while only introducing modest extra overhead. As a lightweight plugin for RAG, SANE offers a simple alternative to heavier approaches, and suggests a high-performance RAG framework need not be overly complex.",
-      "authors": [
-        "Chenming Tang",
-        "Jiawei Han"
-      ],
-      "doi": "",
-      "arxiv_id": "2608.00658v2",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning",
-      "source": "arXiv",
-      "date": "2026-12-03T10:18:10+00:00",
-      "updated": "2026-12-14T23:53:09+00:00",
-      "url": "http://arxiv.org/abs/2612.05414v2",
-      "pdf_url": "https://arxiv.org/pdf/2612.05414v2",
-      "abstract": "Multi-hop retrieval-augmented generation confronts a sharp cost-accuracy dilemma: flat retrieval misses cross-document bridges, OpenIE Graph-RAG invokes tens of thousands of indexing LLM calls, parent-boosted containment trees monopolize single documents, and standard cross-encoders demote unstated second-hop passages. We present Ontology-RAG, a generic retrieval architecture built purely on Entitir's executable OntologyWorld and receiver-typed Outline VirtualSet algebra. With zero offline LLM calls, raw repositories compile into a normalized 12-definition subject-document ontology whose sentence-scoped SubjectMention incidences raise complete gold-chain connectivity to 88.1%, 69.1%, and 88.9% on MuSiQue, 2WikiMultiHopQA, and HotpotQA. Over this single ontology, Ontology-RAG exposes two modes: Light Mode evaluates one fixed VirtualSet expression across every corpus with zero query LLM calls via residual-gated bipartite propagation and lazy edge-sentence provenance in VirtualSet.rerank; Heavy Mode performs multi-round receiver-typed VirtualSet traversal with pre-execution Generic Constraints Projection (GCP) self-type (~this) inference and member-guided repair. Across 3,000 Wikipedia queries, Light Mode reaches 87.32% macro Recall@5 (+13.97 pp EM / +15.60 F1 in same-reader QA) and Heavy Mode reaches 94.23% Recall@5 (72.02 F1, 1,000 queries); on 2,255 MultiHop-RAG news queries, unmodified Light Mode transfers zero-shot at 82.66% Hits@4 -- surpassing both 1-LLM Multi-Meta-RAG (79.20%) and ontology-free Hybrid+Rerank+Div. (80.71%) -- while Heavy Mode reaches 93.00% Hits@4 (n=300).",
-      "authors": [
-        "Qunhui Zhang"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.05414v2",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Glyph: A Multi-Strategy Agentic System for Column Description and Sensitivity-Ontology Tagging of Enterprise Data Catalogs",
-      "source": "arXiv",
-      "date": "2026-09-09T16:43:26+00:00",
-      "updated": "2026-12-14T19:43:20+00:00",
-      "url": "http://arxiv.org/abs/2609.10430v2",
-      "pdf_url": "https://arxiv.org/pdf/2609.10430v2",
-      "abstract": "Enterprise data lakes accumulate tables faster than human stewards can document or classify them, leaving columns with missing descriptions and unassigned governance labels. This documentation debt undermines data discovery, access control, and regulatory compliance. We present Glyph, a production system that frames two coupled problems, column description generation and column type annotation for data classification, as cooperating LLM agents orchestrated as stateful graphs. The Descriptor grounds generation in the pipeline source code that produces each column, retrieved on demand from an enterprise GitHub via a reasoning--acting tool loop (active Retrieval-Augmented Generation). The Tagger assigns labels from a governed 275-leaf Data Classification Ontology by running three complementary strategies in parallel (a description tagger, a line-of-business regex tagger, and a metadata tagger backed by a fine-tuned contrastive encoder over a vector database), then fuses their ranked outputs with Reciprocal Rank Fusion (RRF). We fine-tune a 6-layer MiniLM metadata encoder with an in-batch contrastive objective, lifting same-tag retrieval on an in-distribution held-out split from NDCG@10 0.55 to 0.92 (MAP@100 $0.19 \\rightarrow 0.90$) relative to the stock base encoder. We report end-to-end multi-label tagging quality under a recall-weighted F2 objective across three evaluation groups, an ablation isolating each strategy and the RRF fusion, and the engineering decisions that distinguish Glyph from prior column-type-annotation work and from commercial value/regex sensitivity scanners: value-free and code-grounded design, per-tag provenance, and graceful degradation. Together these make multi-agent LLM cataloging auditable and operable as a production service.",
-      "authors": [
-        "Kostia Kudriavtsev",
-        "Parvez Rafi",
-        "Sha Sundaram"
-      ],
-      "doi": "",
-      "arxiv_id": "2609.10430v2",
-      "pubmed_id": ""
-    },
-    {
-      "title": "QuERA: LLM-Augmented Selective Noise Detection for Cost-Aware Knowledge Graph Quality Assurance",
-      "source": "arXiv",
-      "date": "2026-12-14T15:20:49+00:00",
-      "updated": "2026-12-14T15:20:49+00:00",
-      "url": "http://arxiv.org/abs/2612.22469v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.22469v1",
-      "abstract": "Knowledge graphs (KGs) support many applications, such as question answering, recommendation systems, and retrieval-augmented generation. However, they often contain semantic noise, which refers to incorrect but seemingly reasonable facts (triples). Detecting these errors at scale is difficult because manual verification requires significant time. Although tri-embedding ensembles such as TREND (Tri-embedding Noise Detection) improve automated detection, they have various limitations: (i) they rely only on structural embedding signals and overlook the world knowledge captured by large language models (LLMs); (ii) they produce uncalibrated scores and cannot express uncertainty; and (iii) they require manual review of all flagged triples, keeping review costs proportional to the number of flagged triples. This study introduces QuERA, a neuro-symbolic detector that combines LLMs with KG reasoning. QuERA (a) combines KG embeddings with a retrieval-augmented LLM-based evidence verifier, (b) estimates the probability of noise and the level of uncertainty using a deep ensemble, and (c) uses a selective-routing strategy to forward only uncertain triples for further review. QuERA is evaluated on FB13 and WN11 using 10%, 20%, and 40% injected semantic noise. It achieves an average detection accuracy of 90.7%, outperforming TREND (87.1%) and KG-BERT (86.4%), with greater improvements at higher noise levels. It also reduces the Expected Reliability Error from 8.7% to 2.3%, nearly halves the Area Under the Risk-Coverage Curve (AURC) from 0.062 to 0.030 compared with a confidence-based approach, and reduces the number of triples requiring review by 60-68% while maintaining high KG accuracy after review. QuERA thus advances cost-aware, trustworthy KG quality assurance and operationalizes the LLM-based validation direction that prior work identified as future research.",
-      "authors": [
-        "Haji Gul",
-        "Piotr Koniusz"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.22469v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "VetoRAG: Claim-Graph Defense against Misinformation in Long-Form RAG",
-      "source": "arXiv",
-      "date": "2026-07-06T13:36:12+00:00",
-      "updated": "2026-12-14T11:50:11+00:00",
-      "url": "http://arxiv.org/abs/2607.05069v2",
-      "pdf_url": "https://arxiv.org/pdf/2607.05069v2",
-      "abstract": "Retrieval-Augmented Generation (RAG) improves factuality by grounding LLMs in external evidence, but topically relevant passages may contain plausible misinformation that undermines long-form answers. We introduce VetoRAG, a training-free, model-agnostic defense for long-form RAG that decides both which retrieved claims to retain and whether retrieval should influence generation at all. It extracts sentence-level claims, constructs a cross-source NLI graph, prunes inconsistent evidence, and gates generation between grounding in retained claims and falling back to the model's parametric knowledge. We further introduce a controlled minimal-edit evaluation protocol covering four corruption families and matched clean, mixed, and fully polluted retrieval regimes, while holding topical relevance and retrieval volume fixed. Across four long-form Question Answering (QA) benchmarks and five generator backbones, VetoRAG improves macro-averaged VeriScore $F_1@K$ over vanilla RAG by 26.1--30.2 points under mixed pollution and 36.0--45.2 points under full pollution, outperforming the evaluated robust-RAG baselines. Additional robustness evaluations show that VetoRAG largely preserves benign retrieval utility and generalizes beyond our controlled protocol. These findings highlight evidence adjudication and selective retrieval rejection as complementary mechanisms for robust long-form RAG. Our code and datasets are available at https://github.com/SaadElDine/VetoRAG.",
-      "authors": [
-        "Saadeldine Eletter",
-        "Ruihong Zeng",
-        "Yuxia Wang",
-        "Maxim Panov",
-        "Aleksandr Rubashevskii",
-        "Preslav Nakov"
-      ],
-      "doi": "",
-      "arxiv_id": "2607.05069v2",
-      "pubmed_id": ""
-    },
-    {
-      "title": "An Interpretable and Invertible Structure-Chemistry Distance for Crystals",
-      "source": "arXiv",
-      "date": "2026-12-14T11:48:50+00:00",
-      "updated": "2026-12-14T11:48:50+00:00",
-      "url": "http://arxiv.org/abs/2612.22052v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.22052v1",
-      "abstract": "Evaluating generative models of crystals relies on a distance between structures, but the learned featurisers give distances that cannot be decomposed and representations that cannot be inverted. The augmented average minimum distance (AAMD) framework adds chemistry, a lattice block, and a scale-shape decomposition to the average minimum distance (AMD) while keeping its exact invariances, and resolves every distance into named blocks. Among crystals sharing a formula with training crystals, its metric representation R detects copies with a ROC AUC of 0.93 against StructureMatcher, above the pointwise distance distribution (0.89) and the AMD (0.87), and varies linearly under strain, displacement, and substitution. A decoder reconstructs 64.9% of test crystals from the extended representation, 81.3% with coordinates retrieved from training crystals. One representation is both an interpretable distance and a decodable latent space, in which a flow-matching model generates crystals as a first demonstration.",
-      "authors": [
-        "Rogério Almeida Gouvêa",
-        "Anand Babu",
-        "Anfal Anjum",
-        "Gian-Marco Rignanese"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.22052v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Hierarchical Sim-GraphRAG for LLM-Assisted Conceptual Design of a Dual-Arm Space Robot Capturing Tumbling Targets",
-      "source": "arXiv",
-      "date": "2026-12-14T11:26:56+00:00",
-      "updated": "2026-12-14T11:26:56+00:00",
-      "url": "http://arxiv.org/abs/2612.22023v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.22023v1",
-      "abstract": "Conceptual design of a free-flying dual-arm space robot for tumbling-target capture requires multibody dynamics (MBD) simulations across diverse mission conditions. High solver cost restricts the number of design of experiments (DOE) cases evaluated at the early design stage. Conventional surrogate models and key performance indicator (KPI) tables also reduce time-history data to summary metrics that omit contact sequences and joint saturation behaviors. This study presents a hierarchical Simulation-Graph Retrieval-Augmented Generation (Sim-GraphRAG) framework for large language model (LLM)-assisted conceptual design. The framework combines a three-layer nondimensional DOE of feasible arm geometries with a simulation property graph that connects KPIs and phase-partitioned contact histories through group summaries, paired comparison links, and contact-posture links. Comparative evaluations with two commercial LLMs assess Sim-GraphRAG against KPI-table querying, dense text retrieval, and a Gaussian-process surrogate on a multi-class MBD capture dataset. On recorded-case queries, Sim-GraphRAG achieves higher accuracy with fewer retrieved records and lower token usage than text retrieval, and resolves contact-sequence and failure-mode questions that cannot be answered from KPI tables. At unexplored design points, Sim-GraphRAG outperforms dense text retrieval with fewer input tokens, matches the capture-probability accuracy of the Gaussian-process surrogate, and estimates contact-history quantities outside the scope of KPI-based surrogates. In an iterative arm-sizing demonstration, newly simulated candidate designs are appended directly to the graph without surrogate refitting.",
-      "authors": [
-        "Hyeon-Ho Yang",
-        "Keon-Ik Jang",
-        "Eun-Ho Jung",
-        "Jae-Hung Han"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.22023v1",
       "pubmed_id": ""
     }
   ],
