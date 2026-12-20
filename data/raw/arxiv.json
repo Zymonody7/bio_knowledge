@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-19T06:05:16.462975+00:00",
+  "fetched_at": "2026-12-20T06:08:19.042495+00:00",
   "query": "(ti:\"pathogen foundation model\" OR abs:\"pathogen foundation model\" OR (all:pathogen AND all:foundation AND all:model)) OR (ti:\"biological foundation model pathogen\" OR abs:\"biological foundation model pathogen\" OR (all:biological AND all:foundation AND all:model)) OR (ti:\"llm for pathogen genomics\" OR abs:\"llm for pathogen genomics\" OR (all:pathogen AND all:genomics)) OR (ti:\"llm for pathogen detection\" OR abs:\"llm for pathogen detection\" OR (all:pathogen AND all:detection)) || (ti:\"agent for clinical microbiology\" OR abs:\"agent for clinical microbiology\" OR (all:agent AND all:clinical AND all:microbiology)) OR (ti:\"multimodal pathogen model\" OR abs:\"multimodal pathogen model\" OR (all:multimodal AND all:pathogen AND all:model)) OR (ti:\"biomedical ai agent\" OR abs:\"biomedical ai agent\" OR (all:biomedical AND all:agent)) OR (ti:\"scientific discovery agent biology\" OR abs:\"scientific discovery agent biology\" OR (all:scientific AND all:discovery AND all:agent)) || (ti:\"llm bioinformatics\" OR abs:\"llm bioinformatics\") OR (ti:\"llm genomics\" OR abs:\"llm genomics\") OR (ti:\"llm proteomics\" OR abs:\"llm proteomics\") OR (ti:\"llm clinical genomics\" OR abs:\"llm clinical genomics\" OR (all:clinical AND all:genomics)) || (ti:\"gene language model\" OR abs:\"gene language model\" OR (all:gene AND all:language AND all:model)) OR (ti:\"protein foundation model\" OR abs:\"protein foundation model\" OR (all:protein AND all:foundation AND all:model)) OR (ti:\"protein language model biomedical\" OR abs:\"protein language model biomedical\" OR (all:protein AND all:language AND all:model)) OR (ti:\"clinical agent infectious disease\" OR abs:\"clinical agent infectious disease\" OR (all:clinical AND all:agent AND all:infectious)) || (ti:\"medical agent microbiology\" OR abs:\"medical agent microbiology\" OR (all:medical AND all:agent AND all:microbiology)) OR (ti:\"language model infectious disease\" OR abs:\"language model infectious disease\" OR (all:language AND all:model AND all:infectious)) OR (ti:\"ai copilot bioinformatics\" OR abs:\"ai copilot bioinformatics\" OR (all:copilot AND all:bioinformatics)) OR (ti:\"multi-agent biomedical research\" OR abs:\"multi-agent biomedical research\" OR (all:multi AND all:agent AND all:biomedical)) || (ti:\"retrieval augmented generation biomedical\" OR abs:\"retrieval augmented generation biomedical\" OR (all:retrieval AND all:augmented AND all:generation)) OR (ti:\"rag clinical microbiology\" OR abs:\"rag clinical microbiology\" OR (all:clinical AND all:microbiology)) OR (ti:\"genomics agent workflow\" OR abs:\"genomics agent workflow\" OR (all:genomics AND all:agent AND all:workflow)) OR (ti:\"fair pathogen dataset\" OR abs:\"fair pathogen dataset\" OR (all:fair AND all:pathogen AND all:dataset))",
-  "count": 32,
+  "count": 16,
   "papers": [
     {
       "title": "MisLocus: A single-cell imaging benchmark for protein mislocalization",
@@ -85,24 +85,6 @@
       "pubmed_id": ""
     },
     {
-      "title": "Adaptive Bayesian computation for efficient biobank-scale genomic inference",
-      "source": "arXiv",
-      "date": "2025-09-12T22:52:38+00:00",
-      "updated": "2026-12-17T00:44:42+00:00",
-      "url": "http://arxiv.org/abs/2509.10736v4",
-      "pdf_url": "https://arxiv.org/pdf/2509.10736v4",
-      "abstract": "Motivation: Modern biobanks, with unprecedented sample sizes and phenotypic diversity, have become foundational resources for genomic studies, enabling powerful cross-phenotype and population-scale analyses. As studies grow in complexity, Bayesian hierarchical models offer a principled framework for jointly modeling multiple units such as cells, traits, and experimental conditions, increasing statistical power through information sharing. However, adoption of Bayesian hierarchical models in biobank-scale studies remains limited due to computational inefficiencies, particularly in posterior inference over high-dimensional parameter spaces. Deterministic approximations such as variational inference provide scalable alternatives to Markov chain Monte Carlo, yet current implementations do not fully exploit the structure of genome-wide multi-unit modeling, especially when biological effects of interest are concentrated in a few units. Results: We propose an adaptive focus (AF) strategy within a block coordinate ascent variational inference (CAVI) framework that selectively updates subsets of parameters at each iteration, corresponding to units deemed relevant based on current estimates. We illustrate this approach in protein quantitative trait locus (pQTL) mapping using a joint model of hierarchically linked regressions with shared parameters across traits. In both simulated data and real proteomic data from the UK Biobank, AF-CAVI achieves up to a 50% reduction in runtime while maintaining statistical performance. We also provide a genome-wide pipeline for multi-trait pQTL mapping across thousands of traits, demonstrating AF-CAVI as an efficient scheme for large-scale, multi-unit Bayesian analysis in biobanks.",
-      "authors": [
-        "Yiran Li",
-        "John Whittaker",
-        "Sylvia Richardson",
-        "Helene Ruffieux"
-      ],
-      "doi": "",
-      "arxiv_id": "2509.10736v4",
-      "pubmed_id": ""
-    },
-    {
       "title": "Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data",
       "source": "arXiv",
       "date": "2026-12-17T09:52:00+00:00",
@@ -123,82 +105,6 @@
       "pubmed_id": ""
     },
     {
-      "title": "Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory",
-      "source": "arXiv",
-      "date": "2026-12-16T17:52:58+00:00",
-      "updated": "2026-12-16T17:52:58+00:00",
-      "url": "http://arxiv.org/abs/2612.27063v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.27063v1",
-      "abstract": "In open-ended scientific research, the problem may be well defined, while the mathematical structures worth discovering and the criteria for meaningful progress are not known in advance. We explore how AI research systems can pursue such questions, and how scientific investigations can help develop these systems, using cosmological wavefunctions as a laboratory. In an exploratory investigation of Born-Infeld electrodynamics, we developed the organization of AI research teams through ongoing scientific work. The investigation produced a new all-multiplicity two-minus wavefunction and demonstrated how an AI team could carry a substantial scientific problem to meaningful closure. A subsequent investigation of cosmological BCFW recursion revealed a complementary capability: a Main Agent used scientific understanding developed through sustained dialogue with the researcher to guide subsequent research decisions, revise unsuccessful approaches, and deliver a scientifically meaningful result. Together, these experiences illustrate how scientific understanding can shape the continuing work of AI research systems, while the demands of genuine scientific discovery can guide the development of new research practices.",
-      "authors": [
-        "Jiajie Mei"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.27063v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
-      "source": "arXiv",
-      "date": "2026-12-15T16:54:03+00:00",
-      "updated": "2026-12-16T17:18:12+00:00",
-      "url": "http://arxiv.org/abs/2612.24873v2",
-      "pdf_url": "https://arxiv.org/pdf/2612.24873v2",
-      "abstract": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each investigation from scratch and have limited ability to reliably accumulate capability from their own experience. This challenge is particularly prominent in biomedical science, where feedback is often missing, noisy or delayed, and where apparently plausible analytical decisions may only be shown to be incorrect through later independent or experimental validation. An agent must therefore decide what to keep from its experience before knowing whether it was correct. Here we introduce Distilled Memory Evolution (DiME), an external memory with which fixed language-model agents continually improve from scientific experience, without model retraining or correct-answer labels. DiME scores each attempt with a language model that never sees the answer and distils well-supported experience into human-readable principles that describe analysis strategies and checks rather than answers. On BioMysteryBench's open-ended bioinformatics problems on real data, DiME raises Claude Opus 5.5 to 85.6%, above the best leaderboard entry, Claude Fable 5.2 (83.7%), and lifts DeepSeek V4.1 Flash from 67.8% to 76.7%. Gains hold on six further benchmarks, and memory transfers between agents. In Crohn's disease, principles learned on practice tasks change how the same agent analyses a published study's unseen data, and blinded experts prefer its interpretations to those made without DiME. Most drug targets it nominates keep their direction of change in an independent cohort of over 3,000 patients. Because the memory is readable and checkable, DiME could help agents accumulate methodology in biomedical and other sciences where confirmation comes late.",
-      "authors": [
-        "Chen Jin",
-        "Kexin Xu",
-        "Hossein A. Rahmani",
-        "Mozhgan Saeidi",
-        "Colleen McGregor",
-        "Chloe Hyun-Jung Lee",
-        "David Fawkner-Corbett",
-        "Chaeeun Lee",
-        "Meng Zhou",
-        "Liqun Zhao",
-        "Jamie Albert Park",
-        "Yishu Malhotra",
-        "Amrutha Saseendran",
-        "Emine Yilmaz",
-        "Dino Oglic",
-        "Tom Diethe",
-        "Chris Rands",
-        "Sergio Arredondo",
-        "Greet De Baets",
-        "Daniel Muthas",
-        "Daniel J. B. Marks",
-        "Daniel C. Alexander",
-        "Mihaela van der Schaar",
-        "Agne Antanaviciute",
-        "Ryutaro Tanno",
-        "Philip Teare"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.24873v2",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions",
-      "source": "arXiv",
-      "date": "2026-12-16T06:59:39+00:00",
-      "updated": "2026-12-16T06:59:39+00:00",
-      "url": "http://arxiv.org/abs/2612.26017v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.26017v1",
-      "abstract": "In AI-train-AI, agents autonomously propose, implement, and evaluate machine learning solutions in a closed discovery loop. These experiments consume substantial resources and often fail or yield marginal gains. Under a limited budget, final solution quality depends on choosing when to refine or combine implementations and which candidates to build on. Trial-derived meta signals about improvement, failure, and cost can improve numerical source selection, yet their supporting evidence remains only partially used in experiment design. We introduce the Evidence-Driven Discovery Loop (EDL) to use these signals more fully by coupling evidence organization with operation-aware inspection and experiment construction. Its outer loop captures successful and failed trials, deterministically organizes implementations by algorithmic direction, and links modification intents to evaluated outcomes. Its inner agentic policy, Operation-aware Evidence Control (OEC), uses compact direction cards and operation-level meta signals to decide which histories and code to inspect. The acquired evidence jointly informs operations, source roles, modification plans, and execution allocations, which can be revised before commitment. Both levels serve final solution quality within a budget that accounts for decision and execution costs. Successful and failed attempts update the evidence available to later decisions, making trial and error cumulative without changing controller parameters. Experiments on machine learning engineering tasks show strong solution quality across three model backbones, and NatureBench Lite results extend the comparison to scientific algorithm development. Selected component interventions characterize organization, action control, and evidence acquisition. Further results cover nanoGPT optimizer development and EDL-guided Claude Code on AI4AI-Bench.",
-      "authors": [
-        "Yu Fu",
-        "Weizhi Wang",
-        "Che Jiang",
-        "Yuru Wang",
-        "Junlin Yang",
-        "Bowen Zhou",
-        "Kaiyan Zhang"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.26017v1",
-      "pubmed_id": ""
-    },
-    {
       "title": "Interpretable Multimodal Cancer Prototyping with Whole Slide Images and Incompletely Paired Genomics",
       "source": "arXiv",
       "date": "2025-11-26T21:53:17+00:00",
@@ -216,28 +122,6 @@
       ],
       "doi": "10.1109/TMI.2026.3739483",
       "arxiv_id": "2511.21937v2",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Hierarchical Cross-Modal Distillation for Cancer Survival Prediction from Whole Slide Images",
-      "source": "arXiv",
-      "date": "2026-12-16T14:59:45+00:00",
-      "updated": "2026-12-16T14:59:45+00:00",
-      "url": "http://arxiv.org/abs/2612.26724v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.26724v1",
-      "abstract": "Integrating whole slide images (WSIs) with genomic profiles improves cancer survival prediction, yet the high cost and limited availability of genomic sequencing hinder multimodal clinical deployment. Existing approaches for missing genomics either rely on memory-bank retrieval and generative completion, or confine training-time transfer to genomics reconstruction and aggregated representations, leaving fine-grained, position-matched patch supervision underexplored. To address this limitation, we propose Hierarchical Cross-modal Distillation (HCD), a teacher-student framework leveraging paired pathology-genomics data to transfer multimodal prognostic knowledge from a frozen teacher to a pathology-only student at complementary slide and patch levels. Specifically, Slide Prognostic Distillation (SPD) aligns global representations via centered, temperature-scaled distribution matching to transfer holistic prognostic cues. Meanwhile, Masked Patch Representation Distillation (MPRD) masks a random subset of patches and reconstructs the corresponding genomics-informed teacher representations from visible tissue context to capture fine-grained morphology-molecular interactions. After joint optimization with survival supervision, the teacher and auxiliary distillation modules are discarded, leaving a lightweight WSI-only model free of external memory banks or genomics reconstruction at inference. Across five TCGA datasets, HCD achieves the highest overall C-index (0.6781) among WSI-only inference methods, surpassing the undistilled TransMIL baseline (0.6573) and ablation variants using SPD or MPRD alone on every dataset. Kaplan-Meier and attention analyses further confirm clearer risk stratification and sharper focus on discriminative cellular and architectural patterns.",
-      "authors": [
-        "Kaiwen Sun",
-        "Qing Xia",
-        "Hui Sun",
-        "Wenji Wang",
-        "Lixing Tan",
-        "Yuting Guo",
-        "Jiahao Cui",
-        "Shuai Li"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.26724v1",
       "pubmed_id": ""
     },
     {
@@ -349,32 +233,6 @@
       "pubmed_id": ""
     },
     {
-      "title": "From Enzyme Modeling to Fault-Tolerant Quantum Computing: A Case Study of Warfarin Metabolism by CYP2C9",
-      "source": "arXiv",
-      "date": "2026-12-16T17:15:53+00:00",
-      "updated": "2026-12-16T17:15:53+00:00",
-      "url": "http://arxiv.org/abs/2612.26986v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.26986v1",
-      "abstract": "Predicting drug metabolism from first principles remains a major challenge in pharmaceutical research, owing to the complex electronic structure of catalytic centers and their interplay with the protein environment. Here we establish an end-to-end classical--quantum computational framework for cytochrome P450-mediated drug metabolism, using warfarin hydroxylation by CYP2C9 as a pharmacologically relevant example. Large-scale coupled-cluster calculations yield an electronic activation barrier of 20.17\\kcal, close to activation free energies inferred from experimental kinetics. Density matrix renormalization group calculations spanning 100 active orbitals reveal substantial multiconfigurational character and demonstrate the importance of electron correlation beyond the active space. Combining these complementary approaches yields reaction barriers largely insensitive to active-space size. Classically optimized 100-qubit circuits achieve squared overlaps exceeding 91\\% with correlated reference states using fewer than 6000 $T$ gates. Our findings establish a stringent classical benchmark for quantum computational advantage and provide a foundation for integrating fault-tolerant quantum computing into predictive drug metabolism.",
-      "authors": [
-        "Janko Čivić",
-        "Fabian Langkabel",
-        "Pi A. B. Haase",
-        "{Ö}zlem Salehi",
-        "Adam Glos",
-        "Fabio Tarocco",
-        "Cecilia Chiaracane",
-        "Caterina Foti",
-        "Daniele Sartori",
-        "Jeremy N. Harvey",
-        "Stefan Knecht",
-        "Fabijan Pavošević"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.26986v1",
-      "pubmed_id": ""
-    },
-    {
       "title": "Reasoning Language Models: A Blueprint",
       "source": "arXiv",
       "date": "2025-01-20T02:16:19+00:00",
@@ -455,200 +313,13 @@
       "doi": "",
       "arxiv_id": "2612.28115v1",
       "pubmed_id": ""
-    },
-    {
-      "title": "A Visual-First Multimodal RAG for Retrieval-Assisted Question Answering and Compliance Checking of Civil Standard Plans",
-      "source": "arXiv",
-      "date": "2026-08-26T17:54:24+00:00",
-      "updated": "2026-12-16T23:39:15+00:00",
-      "url": "http://arxiv.org/abs/2608.26091v2",
-      "pdf_url": "https://arxiv.org/pdf/2608.26091v2",
-      "abstract": "Engineering compliance review requires interpreting dimensions and spatial relationships in legacy two-dimensional plans, which text extracted through optical character recognition (OCR) alone cannot preserve. This study presents PlanSightRAG, a visual-first multimodal retrieval-augmented generation framework combining ColNomic-3B retrieval, a Planner-Retriever-Auditor-Synthesizer workflow, and MaxSim heatmaps. A benchmark contains 4,056 question-answer pairs from five state departments of transportation. Retrieval achieves 92.69% Recall@5 on a page-disjoint split using a 1,898-page index and 91.40% on an unseen Michigan agency corpus without adaptation. On synthetic drawings, Qwen2.5-VL-72B achieves 97% compliance verdict accuracy when reading design values from drawings and 100% when values are supplied as text. The framework also extracts numeric limits from specification sheets without supplied rules. On a real 931-page specification corpus, relevant sheets are retrieved within the top 15 results for 93.08% of tasks, while numeric-limit extraction succeeds on 18.46%. These findings support retrieval-assisted engineering review rather than end-to-end automated compliance checking.",
-      "authors": [
-        "Nabaraj Subedi",
-        "Shuvo Dip Datta",
-        "Ahmed Abdelaty",
-        "Shivanand Venkanna Sheshappanavar"
-      ],
-      "doi": "",
-      "arxiv_id": "2608.26091v2",
-      "pubmed_id": ""
-    },
-    {
-      "title": "What Did You Retrieve? Recovering Query Routing from Shared RAG Vector Indices",
-      "source": "arXiv",
-      "date": "2026-12-16T21:12:25+00:00",
-      "updated": "2026-12-16T21:12:25+00:00",
-      "url": "http://arxiv.org/abs/2612.27538v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.27538v1",
-      "abstract": "Production retrieval-augmented generation (RAG) systems may share read-only vector indices across co-located workers to reduce memory duplication. We show that this sharing exposes query-dependent approximate nearest neighbor (ANN) routing through shared physical pages. A co-resident process with read access to the same index can use Flush+Reload to recover retrieval identity without observing the query, embedding, retrieved text, or generated response. We uncover a granularity hierarchy with a consistent spatial-temporal asymmetry. \\textbf{Set narrowing} recovers the spatial footprint, identifying the active partition or unordered IVF probe set, and is the more robust channel: on unmodified Qdrant and Milvus deployments, it recovers routed partitions or shards at 0.98 to 1.00 top-1 accuracy, and on an enterprise corpus it recovers query department at 0.97 from a single retrieval. In contrast, \\textbf{order pinning} uses first-touch timing to identify the winning IVF cell, reaching 0.33 top-1 from a single traversal, but degrades under co-resident concurrency and serving parallelism. Without a synchronized query window, spatial region decoding remains possible, while designated-victim attribution closely tracks traffic share. The same asymmetry governs defense cost. Randomizing IVF scan order suppresses the temporal order signal at 2.5\\% latency overhead while preserving the returned top-$k$. Hiding spatial routing instead requires query-independent coverage, incurring 14$\\times$ to 69$\\times$ end-to-end latency in our measurements. Shared ANN indices therefore create an access-pattern privacy boundary that must be considered alongside the memory savings of physical index sharing.",
-      "authors": [
-        "Hongming Fei",
-        "Zeming Fei",
-        "Siddhant Dash",
-        "Ankit Garg",
-        "Xiaoyang Wang",
-        "Ying Zhang",
-        "Biplab Sikdar"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.27538v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation",
-      "source": "arXiv",
-      "date": "2026-12-16T19:24:09+00:00",
-      "updated": "2026-12-16T19:24:09+00:00",
-      "url": "http://arxiv.org/abs/2612.27440v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.27440v1",
-      "abstract": "Indoor robots typically rely on predefined, region-based navigation, which limits their capability of interpreting natural language commands. This paper presents a two-stage, lightweight pipeline that integrates foundation models including GroundingDINO, Segment Anything Model (SAM), and Contrastive Language-Image Pre-Training (CLIP) with a structured scene graph and LLM-based reasoning with Retrieval-Augmented Generation (RAG) mechanism. The system interprets both object-driven, explicit commands and users' intent-driven, implicit commands. We systematically evaluate four factors: perception backbones, reasoning retrieval depth, command types, and objects' relation attributes. Our experimental results demonstrate that the downstream navigation performance is primarily subject to perception fidelity and scene graph quality rather than retrieval depth. Adding CLIP-embedding did not consistently improve our semantic map quality. Object-wise adjacency relationships led to increased success rates when using explicit commands. Implicit commands achieved higher success rates than explicit ones due to multiple appropriate truth outcomes. As users will have specific goals in mind, these findings suggest that intent-driven navigation systems need to consider methods for achieving goals even with language ambiguity. These observations highlight that robust perception and structured representation serve as critical foundations for natural language-driven indoor navigation.",
-      "authors": [
-        "Wei Liu",
-        "Jianyang Tang",
-        "Leia Stirling"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.27440v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Alambic: Open Medical Rerankers",
-      "source": "arXiv",
-      "date": "2026-12-16T16:59:31+00:00",
-      "updated": "2026-12-16T16:59:31+00:00",
-      "url": "http://arxiv.org/abs/2612.26959v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.26959v1",
-      "abstract": "Retrieval-augmented generation for clinicians and biomedical researchers stands or falls on reranking, yet the best biomedical rerankers are language models of 4 to 8 billion parameters that need a GPU, out of reach for hospitals and small teams that must keep patient data on site. We present Alambic, three open biomedical rerankers of 68 M, 120 M and 310 M parameters that run on a CPU. Each one outperforms every open reranker of its size class on four benchmarks of biomedical, clinical and reasoning-intensive retrieval. The 68 M model scores above every open reranker up to 568 M parameters; the 120 M model outscores rerankers five to twelve times larger (43.6 against 41.5 for Qwen3-Reranker-0.6B on the HAKARI medical leaderboard); and the 310 M model retains 93 % of the quality of its 4 B teacher with thirteen times fewer parameters, and matches it on clinical-trial retrieval. The models are distilled from Qwen3-Reranker-4B on 257 k training lists. The gains come from synthetic contrastive queries rather than more question-answer pairs, from a tuned training recipe, and from a stronger 8 B teacher used only on the 35 % of queries that require reasoning. We also measure when a second teacher helps. Across 903 pairs of open rerankers, the gain of an ensemble is predicted by the performance gap and the score correlation of its two members (R^2 = 0.80-0.89); for students, the stronger of our two teachers alone is at least as good as any combination, and a weak second teacher is harmful. The comparison covers 27 open rerankers under one decontaminated protocol. Thanks to early exits, the two larger models are also 22 to 39 % faster than the Ettin rerankers of their class, and all three stay within 0.03 nDCG@10 of them outside the biomedical domain. We release the weights under the Apache 2.0 licence: high-quality biomedical retrieval can now run on site, on standard hardware.",
-      "authors": [
-        "Guillaume Béguec",
-        "Antoine de Parthenay",
-        "Elsa Doyen",
-        "Mathys Rattiname-Delaffon",
-        "Sylvain Barthelemy"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.26959v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Integrating Large Language Models with Decentralized Robotic Control for Complex Manipulation in Healthcare Environments",
-      "source": "arXiv",
-      "date": "2026-12-16T15:31:48+00:00",
-      "updated": "2026-12-16T15:31:48+00:00",
-      "url": "http://arxiv.org/abs/2612.26796v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.26796v1",
-      "abstract": "Assistive robots capable of understanding natural language instructions and performing complex manipulation tasks have the potential to enhance human--robot interaction in healthcare and rehabilitation environments. This work presents the evolution of the Embodied Large Language Model-enabled Robot (ELLMER) framework, which integrates GPT-4o with a Retrieval-Augmented Generation (RAG) architecture to enable a Kinova Gen3 robotic arm to execute long-horizon tasks based on verbal commands. The original framework was developed using ROS 1 and demonstrated the feasibility of autonomous task execution for complex manipulation scenarios, such as beverage preparation and object arrangement. In this work, we migrate the ELLMER architecture to ROS2 Jazzy and introduce a modular decentralized design with dedicated components for vision processing and task planning. This redesign aims to improve system extensibility, maintainability, and integration with modern robotic platforms while supporting real-time multimodal interaction. The developed system is evaluated via the faithfulness score metric through different representative assistive robotic tasks illustrating potentials of the proposed redesigned ELLMER framework.",
-      "authors": [
-        "Aydin Saberi",
-        "Maryam Hosseini",
-        "Arash Mohammadi"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.26796v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Optimizing RAG Performance through Regime-Dependent Causal Modeling",
-      "source": "arXiv",
-      "date": "2026-12-16T10:13:02+00:00",
-      "updated": "2026-12-16T10:13:02+00:00",
-      "url": "http://arxiv.org/abs/2612.26285v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.26285v1",
-      "abstract": "Retrieval-Augmented Generation (RAG) systems combine information retrieval with large language models to improve grounding, factual consistency, and domain adaptation. In practice, RAG performance depends on a heterogeneous set of interacting design choices, including chunking strategy, embedding models, retrieval methods, reranking, and generator selection, making configuration optimization costly and difficult to interpret. We propose a regime-dependent causal modeling framework for analyzing how RAG configurations affect downstream performance. The framework represents the RAG pipeline as a Structural Causal Model, in which discrete architectural choices define operational regimes and continuous hyperparameters act conditionally within those regimes. To estimate the performance mechanism, we employ an interaction-aware generalized additive model that captures nonlinear and regime-dependent effects while supporting interventional and counterfactual reasoning over structurally valid configuration changes. Using 315 experimentally generated RAG configurations evaluated on the COVID-QA benchmark, we demonstrate that estimated performance effects are highly configuration-dependent. Counterfactual analysis of the top-7 retained alternatives per configuration identifies language model selection, chunking strategy, and retrieval strategy as the main sources of estimated improvement potential. Language model modifications exhibit the largest average counterfactual gains, while chunking modifications provide broadly applicable improvement opportunities. Retrieval strategy exhibits substantial effect heterogeneity, whereas retrieval depth offers more moderate improvements and reranker selection shows comparatively limited benefits. These findings demonstrate how regime-aware causal modeling can identify promising configuration changes and support configuration-specific RAG optimization.",
-      "authors": [
-        "Wioletta Stobieniecka",
-        "Łukasz Wolański",
-        "Zmnako Awrahman",
-        "Bartosz Wieciech",
-        "Marcin Czelej",
-        "Victor Hugo Jaramillo Velasquez"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.26285v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "When Code Crosses Borders: A Security-Centric Study of LLM-based Code Translation",
-      "source": "arXiv",
-      "date": "2025-09-08T10:08:48+00:00",
-      "updated": "2026-12-16T09:37:25+00:00",
-      "url": "http://arxiv.org/abs/2509.06504v4",
-      "pdf_url": "https://arxiv.org/pdf/2509.06504v4",
-      "abstract": "Code translation is crucial for cross-language code-base migration, and large language models (LLMs) have emerged as a promising technique to automate this process. However, the security implications of using LLMs for code translation remain largely unexplored, as existing evaluations primarily focus on syntactic and functional correctness. To bridge this gap, we conduct a security-centric empirical study to investigate the risks of vulnerabilities being introduced or preserved during LLM-based translation. Our study involves a large-scale evaluation of five state-of-the-art LLMs on a curated dataset of 720 security-related code samples across four programming languages (Java, PHP, C, C++) and nine Common Weakness Enumeration (CWE) categories. The results reveal significant security degradation, with 28.6% to 45% of translations introducing new vulnerabilities. Web-related flaws, particularly in input validation, proved most challenging for LLMs. Furthermore, we identify and categorize the root causes of these vulnerable translations into a taxonomy of five major error types. Based on our findings, we develop and evaluate a Retrieval-Augmented Generation (RAG)-based mitigation strategy, which reduces residual violations beyond naive security prompting for both evaluated models but lowers functional retention. Our study provides the first large-scale evidence of serious security risks in LLM-based code translation and identifies challenges in preserving security and functionality jointly.",
-      "authors": [
-        "Hailong Chang",
-        "Guozhu Meng",
-        "Shuhui Xiao",
-        "Kai Chen",
-        "Yilin Li",
-        "Kun Sun"
-      ],
-      "doi": "10.1109/TIFS.2026.3746885",
-      "arxiv_id": "2509.06504v4",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Calibrating Answer Preferences with Evidence-Aware Rewardsin Video Retrieval-Augmented Generation",
-      "source": "arXiv",
-      "date": "2026-12-02T06:25:53+00:00",
-      "updated": "2026-12-16T09:25:07+00:00",
-      "url": "http://arxiv.org/abs/2612.03246v2",
-      "pdf_url": "https://arxiv.org/pdf/2612.03246v2",
-      "abstract": "Video retrieval-augmented generation (Video-RAG) enables multimodal large language models to answer questions about long videos using retrieved segments. Existing studies largely focus on retrieval. Yet generation remains challenging even when the ground-truth evidence is retrieved, as visually similar distractors from the same video inevitably come with it. In a controlled Video-RAG setup that always includes the evidence and varies only the number of distractors, single-pass accuracy declines as more chunks are retrieved, while sampling several responses often recovers the correct answer. The correct answer is thus often among the generator's candidates but is not the one it prefers. We propose ANCHOR, an evidence-grounded preference calibration framework that ranks the candidates sampled for the same input by outcome-level correctness and by their grounding in the annotated evidence, and reinforces the higher-ranked ones. On two backbones, ANCHOR consistently improves accuracy under distractors without extra inference cost, and its gains extend to an out-of-distribution benchmark and to agentic Video-RAG pipelines.",
-      "authors": [
-        "Jisu Shin",
-        "Yuho Lee",
-        "Taewon Yun",
-        "Seunghwan Bang",
-        "Hwanjun Song"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.03246v2",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Beyond Relevance: Utility-Centric Retrieval in the LLM Era",
-      "source": "arXiv",
-      "date": "2026-04-10T03:30:49+00:00",
-      "updated": "2026-12-16T07:21:02+00:00",
-      "url": "http://arxiv.org/abs/2604.08920v2",
-      "pdf_url": "https://arxiv.org/pdf/2604.08920v2",
-      "abstract": "Information retrieval systems have traditionally optimized for topical relevance, the degree to which retrieved documents match a query. However, relevance only approximates a deeper goal: utility, namely, whether retrieved information helps accomplish a user's underlying task. The emergence of retrieval-augmented generation (RAG) fundamentally changes this paradigm. Retrieved documents are no longer consumed directly by users but instead serve as evidence for large language models (LLMs) that produce answers. As a result, retrieval effectiveness must be evaluated by its contribution to generation quality rather than by relevance-based ranking metrics alone. This tutorial argues that retrieval objectives are evolving from relevance-centric optimization toward LLM-centric utility. We define LLM-centric utility as the extent to which retrieved information improves a target LLM's generation, reasoning, verification, or action quality, and unpack it along five dimensions: task, model, context, evidence set, and evidence format. We then present an operational pipeline for measuring, learning, and evaluating utility, from utility signals to the component to optimize at each candidate scale, and extend utility to agentic RAG, where query, document, and action utilities become state-dependent and are bound by trajectory-level rewards. Building on our SIGIR 2026 tutorial, this edition has been reorganized around this framework and updated with the latest research. By synthesizing recent advances, the tutorial provides conceptual foundations and practical guidance for designing retrieval systems aligned with the requirements of LLM-based information access.",
-      "authors": [
-        "Keping Bi",
-        "Minghao Tang",
-        "Jiafeng Guo"
-      ],
-      "doi": "",
-      "arxiv_id": "2604.08920v2",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Scaling Commonsense Test Oracles: Automatically Mining Testing Commonsense from Mobile App Bug Reports",
-      "source": "arXiv",
-      "date": "2026-12-16T06:24:59+00:00",
-      "updated": "2026-12-16T06:24:59+00:00",
-      "url": "http://arxiv.org/abs/2612.25981v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.25981v1",
-      "abstract": "Detecting functional bugs in mobile applications remains challenging because reliable test oracles are often unavailable. Prior studies have shown that testing commonsense, i.e., behavioral expectations that users naturally take for granted, can provide useful oracle knowledge. However, such knowledge is still largely constructed through manual analysis, limiting its scale and behavioral coverage. In this work, we present AutoTestSense, an automated approach for mining reusable testing commonsense from mobile app bug reports. AutoTestSense first extracts structured instance-level commonsense rules that capture the behavioral expectation violated by a reported failure together with its applicable context. It then groups semantically related rules and uses LLM-based generalization and consolidation to derive reusable generalized rules while preserving meaningful context-specific conditions. During testing, relevant rules are retrieved according to the observed execution context and supplied as external behavioral knowledge to existing LLM-based GUI bug-detection techniques. Applying AutoTestSense to 4,634 real-world bug reports from 868 Android applications yields 1,399 generalized commonsense rules.Human evaluation shows that these rules faithfully capture the behavioral expectations underlying their source bugs and are generally judged to represent valid, reusable testing commonsense. Comparison with prior manual analysis further supports the quality of the automatically extracted rules and shows that AutoTestSense can complement manual analysis by identifying additional reusable commonsense.We additionally augment three LLM-based GUI bug-detection techniques under two MLLM backbones with the mined knowledge.Across all evaluated configurations, commonsense augmentation increases true positives while reducing false positives, with F1 improvements of 8--28 percentage points.",
-      "authors": [
-        "Zheng Ding",
-        "Bo Liu",
-        "Yanjie Jiang",
-        "Yuxia Zhang",
-        "Hui Liu"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.25981v1",
-      "pubmed_id": ""
     }
   ],
   "source_statuses": [
     {
       "source": "arXiv",
       "success": true,
-      "count": 32,
+      "count": 16,
       "error": ""
     }
   ]
