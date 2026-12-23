@@ -1,15 +1,15 @@
 # 论文知识库
 
-最近更新：2026-12-22 07:30:28
+最近更新：2026-12-23 07:07:36
 
-累计论文数：5763
-最近一次新增：39
+累计论文数：5806
+最近一次新增：62
 
 ## 概览
 
-- 来源分布：PubMed=483, arXiv=4115, bioRxiv=768, medRxiv=397
-- 类别分布：clinical_application=432, dataset=649, foundation_model=2744, general=190, methods=1748
-- 热门主题：foundation_model_agent=3843, pathogenomics=202, sequencing_bioinformatics=167, application_monitoring=66, data_fair_training=2
+- 来源分布：PubMed=485, arXiv=4153, bioRxiv=768, medRxiv=400
+- 类别分布：clinical_application=432, dataset=658, foundation_model=2765, general=193, methods=1758
+- 热门主题：foundation_model_agent=3868, pathogenomics=203, sequencing_bioinformatics=167, application_monitoring=66, data_fair_training=2
 
 ## 按类别索引
 
@@ -911,11 +911,6 @@
   相关度：3.05 | 新颖度：5.5 | 综合：3.907
   说明：这篇工作更接近临床/监测落地，适合评估其对快速识别、预警或治疗辅助的实际价值。
 
-- [CASCADE is an agentic AI framework for trustworthy biomarker discovery in precision oncology.](https://pubmed.ncbi.nlm.nih.gov/43065768/)
-  来源：PubMed | 日期：2026-12-22 | 主题：未命中主题
-  相关度：1.7 | 新颖度：8.0 | 综合：3.905
-  说明：这篇工作更接近临床/监测落地，适合评估其对快速识别、预警或治疗辅助的实际价值。
-
 - [AI-microbial hybrid biosensors: the next generation of intelligent detection systems.](https://pubmed.ncbi.nlm.nih.gov/42212947/)
   来源：PubMed | 日期：2026-05-29 | 主题：pathogenomics, sequencing_bioinformatics
   相关度：5.6 | 新颖度：0.75 | 综合：3.902
@@ -1087,11 +1082,6 @@
 - [Lactoferrin blocks orthopoxvirus entry via heparan sulphate and regulates host antiviral pathways.](https://pubmed.ncbi.nlm.nih.gov/41790953/)
   来源：PubMed | 日期：2026-12-01 | 主题：pathogenomics
   相关度：1.0 | 新颖度：9.0 | 综合：3.8
-  说明：这篇工作更接近临床/监测落地，适合评估其对快速识别、预警或治疗辅助的实际价值。
-
-- [Beyond laboratory accuracy: dataset shift and validation evidence for AI-based foodborne pathogen detection.](https://pubmed.ncbi.nlm.nih.gov/43223361/)
-  来源：PubMed | 日期：2026-12-21 | 主题：sequencing_bioinformatics
-  相关度：2.65 | 新颖度：5.75 | 综合：3.735
   说明：这篇工作更接近临床/监测落地，适合评估其对快速识别、预警或治疗辅助的实际价值。
 
 - [Molecular characterization and genotypic diversity of human astroviruses among patients with gastroenteritis in Saudi Arabia, 2022-2023.](https://pubmed.ncbi.nlm.nih.gov/41792395/)
@@ -1698,6 +1688,11 @@
   相关度：2.65 | 新颖度：0.75 | 综合：1.985
   说明：这篇工作更接近临床/监测落地，适合评估其对快速识别、预警或治疗辅助的实际价值。
 
+- [Beyond laboratory accuracy: dataset shift and validation evidence for AI-based foodborne pathogen detection.](https://pubmed.ncbi.nlm.nih.gov/43223361/)
+  来源：PubMed | 日期：2026-12-21 | 主题：sequencing_bioinformatics
+  相关度：2.65 | 新颖度：0.75 | 综合：1.985
+  说明：这篇工作更接近临床/监测落地，适合评估其对快速识别、预警或治疗辅助的实际价值。
+
 - [MedAI: Evaluating TxAgent's Therapeutic Agentic Reasoning in the NeurIPS CURE-Bench Competition](http://arxiv.org/abs/2512.11682v2)
   来源：arXiv | 日期：2025-12-12 | 主题：未命中主题
   相关度：2.4 | 新颖度：1.0 | 综合：1.91
@@ -2212,6 +2207,11 @@
   相关度：1.7 | 新颖度：0.25 | 综合：1.192
   说明：这篇工作更接近临床/监测落地，适合评估其对快速识别、预警或治疗辅助的实际价值。
 
+- [CASCADE is an agentic AI framework for trustworthy biomarker discovery in precision oncology.](https://pubmed.ncbi.nlm.nih.gov/43065768/)
+  来源：PubMed | 日期：2026-12-22 | 主题：未命中主题
+  相关度：1.7 | 新颖度：0.25 | 综合：1.192
+  说明：这篇工作更接近临床/监测落地，适合评估其对快速识别、预警或治疗辅助的实际价值。
+
 - [Generative AI Spotlights the Human Core of Data Science: Implications for Education](http://arxiv.org/abs/2604.02238v1)
   来源：arXiv | 日期：2026-04-02 | 主题：未命中主题
   相关度：1.4 | 新颖度：0.5 | 综合：1.085
@@ -2264,6 +2264,11 @@
 - [PRIME: An evaluation framework for protein representation inference and generalization in viral mutation space.](https://pubmed.ncbi.nlm.nih.gov/42215857/)
   来源：PubMed | 日期：2026-05-30 | 主题：pathogenomics, sequencing_bioinformatics, foundation_model_agent
   相关度：10.0 | 新颖度：1.75 | 综合：7.112
+  说明：这篇工作偏数据集或基准构建，适合判断是否能作为病原组学训练或评测资源。
+
+- [Integrating protein sequence embeddings with structure via graph-based deep learning for single-residue property prediction](http://arxiv.org/abs/2502.17294v3)
+  来源：arXiv | 日期：2025-02-24 | 主题：foundation_model_agent
+  相关度：7.15 | 新颖度：6.75 | 综合：7.01
   说明：这篇工作偏数据集或基准构建，适合判断是否能作为病原组学训练或评测资源。
 
 - [MethylCurate: Tool For Dataset Curation and Epigenetic Aging Clock Evaluation](https://www.biorxiv.org/content/10.64898/2026.05.11.723515v1)
@@ -2404,11 +2409,6 @@
 
 - [RACE: Rule-evolving Agentic Context Engineering](http://arxiv.org/abs/2612.03366v1)
   来源：arXiv | 日期：2026-12-02 | 主题：foundation_model_agent
-  相关度：6.45 | 新颖度：6.0 | 综合：6.292
-  说明：这篇工作偏数据集或基准构建，适合判断是否能作为病原组学训练或评测资源。
-
-- [Annotation overlap and publication-level dependence in rare-disease gene-prioritisation benchmarks: an evaluation framework applied to a retrieval-augmented language-model system](http://arxiv.org/abs/2612.33757v1)
-  来源：arXiv | 日期：2026-12-20 | 主题：foundation_model_agent
   相关度：6.45 | 新颖度：6.0 | 综合：6.292
   说明：这篇工作偏数据集或基准构建，适合判断是否能作为病原组学训练或评测资源。
 
@@ -2617,6 +2617,11 @@
   相关度：4.75 | 新颖度：7.36 | 综合：5.663
   说明：这篇工作偏数据集或基准构建，适合判断是否能作为病原组学训练或评测资源。
 
+- [Bye-bye, Bluebook? Automating Legal Drudgery With AI-Augmented Rule Following](http://arxiv.org/abs/2505.02763v3)
+  来源：arXiv | 日期：2025-05-05 | 主题：foundation_model_agent
+  相关度：5.45 | 新颖度：6.0 | 综合：5.643
+  说明：这篇工作偏数据集或基准构建，适合判断是否能作为病原组学训练或评测资源。
+
 - [Learning from Natural Language Feedback for Personalized Question Answering](http://arxiv.org/abs/2508.10695v2)
   来源：arXiv | 日期：2025-08-14 | 主题：foundation_model_agent
   相关度：5.45 | 新颖度：6.0 | 综合：5.643
@@ -2715,6 +2720,11 @@
 
 - [Retrieval-Augmented Modular Prompt Tuning for Low-Resource Data-to-Text Generation](http://arxiv.org/abs/2612.30538v1)
   来源：arXiv | 日期：2026-12-18 | 主题：foundation_model_agent
+  相关度：5.45 | 新颖度：6.0 | 综合：5.643
+  说明：这篇工作偏数据集或基准构建，适合判断是否能作为病原组学训练或评测资源。
+
+- [STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models](http://arxiv.org/abs/2612.35226v1)
+  来源：arXiv | 日期：2026-12-21 | 主题：foundation_model_agent
   相关度：5.45 | 新颖度：6.0 | 综合：5.643
   说明：这篇工作偏数据集或基准构建，适合判断是否能作为病原组学训练或评测资源。
 
@@ -2899,6 +2909,11 @@
   相关度：4.75 | 新颖度：6.25 | 综合：5.275
   说明：这篇工作偏数据集或基准构建，适合判断是否能作为病原组学训练或评测资源。
 
+- [GubRAG: Graph-Unified Bridge for Retrieval-Augmented Generation in Process Industry Settings](http://arxiv.org/abs/2612.36676v1)
+  来源：arXiv | 日期：2026-12-22 | 主题：foundation_model_agent
+  相关度：4.75 | 新颖度：6.22 | 综合：5.264
+  说明：这篇工作偏数据集或基准构建，适合判断是否能作为病原组学训练或评测资源。
+
 - [Advancements in Multilingual Biomedical Natural Language Processing: exploring Large Language Models for Named Entity Recognition and Linking](https://www.medrxiv.org/content/10.64898/2026.01.22.26344605v2)
   来源：medRxiv | 日期：2026-07-16 | 主题：foundation_model_agent
   相关度：7.15 | 新颖度：1.75 | 综合：5.26
@@ -2912,6 +2927,11 @@
 - [When RAG Meets Query Planning: Logical Query Trees for Resolving Exploratory Reasoning Problems](http://arxiv.org/abs/2607.00508v1)
   来源：arXiv | 日期：2026-07-01 | 主题：foundation_model_agent
   相关度：4.75 | 新颖度：6.02 | 综合：5.194
+  说明：这篇工作偏数据集或基准构建，适合判断是否能作为病原组学训练或评测资源。
+
+- [VERA: Verified Evidence Retrieval and Alignment for RAG-based Vulnerability Detection](http://arxiv.org/abs/2612.36500v1)
+  来源：arXiv | 日期：2026-12-22 | 主题：foundation_model_agent
+  相关度：4.75 | 新颖度：5.9 | 综合：5.152
   说明：这篇工作偏数据集或基准构建，适合判断是否能作为病原组学训练或评测资源。
 
 - [Towards Robust Automated Mouse Scratching Behavior Detection for Itch Research](https://www.biorxiv.org/content/10.64898/2026.10.12.758682v2)
@@ -3026,6 +3046,11 @@
 
 - [RAGuard: A Layered Defense Framework for Retrieval-Augmented Generation Systems Against Data Poisoning](http://arxiv.org/abs/2607.26339v1)
   来源：arXiv | 日期：2026-07-28 | 主题：foundation_model_agent
+  相关度：4.75 | 新颖度：5.75 | 综合：5.1
+  说明：这篇工作偏数据集或基准构建，适合判断是否能作为病原组学训练或评测资源。
+
+- [VESTIGE: A Knowledge-Guided Masking Strategy for Corruption-Aware Fine-Tuning of Genomic Transformers, Validated on Ancient DNA Reconstruction](http://arxiv.org/abs/2607.27712v2)
+  来源：arXiv | 日期：2026-07-30 | 主题：foundation_model_agent
   相关度：4.75 | 新颖度：5.75 | 综合：5.1
   说明：这篇工作偏数据集或基准构建，适合判断是否能作为病原组学训练或评测资源。
 
@@ -3275,6 +3300,11 @@
   相关度：6.45 | 新颖度：1.0 | 综合：4.542
   说明：这篇工作偏数据集或基准构建，适合判断是否能作为病原组学训练或评测资源。
   中文摘要：冻结的 DNA 编码器常被用作特征提取器，但微调过程往往掩盖了其固定嵌入向量中已包含的线性可访问信息。本研究引入了 MINA（核苷酸架构模型询问），这是一个轻量级基准测试，旨在评估冻结的 DNA 嵌入是否能恢复：(i) 五类蛋白质家族标签，以及 (ii) 每个基因的 1,536 维 GenePT 自然语言嵌入。实验对比了编码序列（CDS）和转录起始位点（TS...
+
+- [Annotation overlap and publication-level dependence in rare-disease gene-prioritisation benchmarks: an evaluation framework applied to a retrieval-augmented language-model system](http://arxiv.org/abs/2612.33757v1)
+  来源：arXiv | 日期：2026-12-20 | 主题：foundation_model_agent
+  相关度：6.45 | 新颖度：1.0 | 综合：4.542
+  说明：这篇工作偏数据集或基准构建，适合判断是否能作为病原组学训练或评测资源。
 
 - [Genomic foundation model embeddings encode higher-order viral genome architecture beyond sequence composition: a benchmark of Evo 2](https://www.biorxiv.org/content/10.64898/2026.07.14.738542v1)
   来源：bioRxiv | 日期：2026-07-16 | 主题：pathogenomics
@@ -4335,6 +4365,11 @@
   相关度：1.4 | 新颖度：6.0 | 综合：3.01
   说明：这篇工作偏数据集或基准构建，适合判断是否能作为病原组学训练或评测资源。
 
+- [Large-scale biomedical RAG: Corpus scaling, document representation, and efficiency trade-offs](http://arxiv.org/abs/2610.26339v2)
+  来源：arXiv | 日期：2026-10-19 | 主题：未命中主题
+  相关度：1.4 | 新颖度：6.0 | 综合：3.01
+  说明：这篇工作偏数据集或基准构建，适合判断是否能作为病原组学训练或评测资源。
+
 - [Search for Coverage: Learning Coverage-Aware Retrieval with Augmented Sub-Question Answerability](http://arxiv.org/abs/2605.28522v1)
   来源：arXiv | 日期：2026-05-27 | 主题：未命中主题
   相关度：0.7 | 新颖度：7.26 | 综合：2.996
@@ -4365,6 +4400,11 @@
 
 - [RoTRAG: Rule of Thumb Reasoning for Conversation Harm Detection with Retrieval-Augmented Generation](http://arxiv.org/abs/2604.17301v2)
   来源：arXiv | 日期：2026-04-19 | 主题：未命中主题
+  相关度：0.7 | 新颖度：6.25 | 综合：2.643
+  说明：这篇工作偏数据集或基准构建，适合判断是否能作为病原组学训练或评测资源。
+
+- [AutoResearchBench: Benchmarking AI Agents on Complex Scientific Literature Discovery](http://arxiv.org/abs/2604.25256v2)
+  来源：arXiv | 日期：2026-04-28 | 主题：未命中主题
   相关度：0.7 | 新颖度：6.25 | 综合：2.643
   说明：这篇工作偏数据集或基准构建，适合判断是否能作为病原组学训练或评测资源。
 
@@ -4630,6 +4670,11 @@
 
 - [Large-scale Unified Integration and Structural Archive of Solid-State Electrolyte Databases Enabled by Retrieval-Augmented Generation (RAG)](http://arxiv.org/abs/2612.33421v1)
   来源：arXiv | 日期：2026-12-20 | 主题：未命中主题
+  相关度：0.7 | 新颖度：5.75 | 综合：2.467
+  说明：这篇工作偏数据集或基准构建，适合判断是否能作为病原组学训练或评测资源。
+
+- [Measuring progress in embodied AI for autonomous scientific experimentation](http://arxiv.org/abs/2612.35038v1)
+  来源：arXiv | 日期：2026-12-21 | 主题：未命中主题
   相关度：0.7 | 新颖度：5.75 | 综合：2.467
   说明：这篇工作偏数据集或基准构建，适合判断是否能作为病原组学训练或评测资源。
 
@@ -5581,11 +5626,6 @@
 
 ### foundation_model
 
-- [Sequora: Decoding biological sequences through agentic reasoning](https://www.biorxiv.org/content/10.64898/2026.12.18.774608v1)
-  来源：bioRxiv | 日期：2026-12-21 | 主题：sequencing_bioinformatics, foundation_model_agent
-  相关度：10.0 | 新颖度：6.25 | 综合：8.688
-  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
-
 - [Vision and Language Models for Classifying Maxillary Sinus Disease on Cone-Beam Computed Tomography: A Transparent Multimodal Benchmark](https://www.medrxiv.org/content/10.64898/2026.08.11.26360189v1)
   来源：medRxiv | 日期：2026-08-12 | 主题：foundation_model_agent
   相关度：8.9 | 新颖度：7.2 | 综合：8.305
@@ -6029,6 +6069,11 @@
   相关度：7.5 | 新颖度：6.25 | 综合：7.062
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
+- [Retrieval-Augmented Multimodal Model for Fake News Detection](http://arxiv.org/abs/2604.18112v3)
+  来源：arXiv | 日期：2026-04-20 | 主题：foundation_model_agent
+  相关度：7.5 | 新颖度：6.25 | 综合：7.062
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
 - [The Cost of Context: Mitigating Textual Bias in Multimodal Retrieval-Augmented Generation](http://arxiv.org/abs/2605.05594v1)
   来源：arXiv | 日期：2026-05-07 | 主题：foundation_model_agent
   相关度：7.5 | 新颖度：6.25 | 综合：7.062
@@ -6135,6 +6180,11 @@
   相关度：10.0 | 新颖度：1.25 | 综合：6.938
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
+- [Sequora: Decoding biological sequences through agentic reasoning](https://www.biorxiv.org/content/10.64898/2026.12.18.774608v1)
+  来源：bioRxiv | 日期：2026-12-21 | 主题：sequencing_bioinformatics, foundation_model_agent
+  相关度：10.0 | 新颖度：1.25 | 综合：6.938
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
 - [From Hindsight to Foresight: Self-Encouraged Hindsight Distillation for Knowledge-based Visual Question Answering](http://arxiv.org/abs/2511.11132v3)
   来源：arXiv | 日期：2025-11-14 | 主题：foundation_model_agent
   相关度：7.5 | 新颖度：5.75 | 综合：6.887
@@ -6225,11 +6275,6 @@
   相关度：7.15 | 新颖度：6.25 | 综合：6.835
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
-- [Synthetic clinical text generated by large language models: A scoping review.](https://pubmed.ncbi.nlm.nih.gov/43223294/)
-  来源：PubMed | 日期：2026-12-21 | 主题：foundation_model_agent
-  相关度：7.15 | 新颖度：6.25 | 综合：6.835
-  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
-
 - [A Large-Language-Model Supported Personalized Driving Framework for Lane Change in Highway Scenarios](http://arxiv.org/abs/2606.31483v1)
   来源：arXiv | 日期：2026-06-30 | 主题：foundation_model_agent
   相关度：6.55 | 新颖度：7.36 | 综合：6.834
@@ -6237,6 +6282,11 @@
 
 - [KUPAS MASTER: Distilling the Tacit Expertise of Master Practitioners into Agent-Ready Experience Corpora](http://arxiv.org/abs/2609.37673v1)
   来源：arXiv | 日期：2026-09-29 | 主题：foundation_model_agent
+  相关度：6.55 | 新颖度：7.3 | 综合：6.812
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
+- [Mutation Testing for Assessing RAG Pipeline Reliability: The System Prompt as the Primary Grounding Mechanism](http://arxiv.org/abs/2612.37218v1)
+  来源：arXiv | 日期：2026-12-22 | 主题：foundation_model_agent
   相关度：6.55 | 新颖度：7.3 | 综合：6.812
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
@@ -6457,6 +6507,11 @@
 
 - [Trustworthy RAG: An Evaluation Agent for Detecting Misinformation and Knowledge Poisoning in Generative AI Systems](http://arxiv.org/abs/2608.21095v1)
   来源：arXiv | 日期：2026-08-21 | 主题：foundation_model_agent
+  相关度：6.55 | 新颖度：6.7 | 综合：6.603
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
+- [The Art of Multi-Modal RAG Search in Vector-Relational Databases: a Systematic Evaluation](http://arxiv.org/abs/2612.35915v1)
+  来源：arXiv | 日期：2026-12-21 | 主题：foundation_model_agent
   相关度：6.55 | 新颖度：6.7 | 综合：6.603
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
@@ -6782,6 +6837,11 @@
   相关度：6.55 | 新颖度：6.2 | 综合：6.428
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
+- [Agentic vs Conventional Retrieval-Augmented Generation for Recommending Support Resources in Cancer Navigation](https://www.medrxiv.org/content/10.64898/2026.12.21.26371203v1)
+  来源：medRxiv | 日期：2026-12-22 | 主题：foundation_model_agent
+  相关度：6.55 | 新颖度：6.2 | 综合：6.428
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
 - [MASS-RAG: Multi-Agent Synthesis Retrieval-Augmented Generation](http://arxiv.org/abs/2604.18509v1)
   来源：arXiv | 日期：2026-04-20 | 主题：foundation_model_agent
   相关度：5.45 | 新颖度：8.12 | 综合：6.385
@@ -6870,6 +6930,11 @@
 
 - [DE-Rigor-Agent: An Agentic Workflow for Assumption-Aware Differential Expression Analysis of Bulk RNA-seq Data](https://www.biorxiv.org/content/10.64898/2026.11.09.765522v1)
   来源：bioRxiv | 日期：2026-11-11 | 主题：foundation_model_agent
+  相关度：6.15 | 新颖度：6.75 | 综合：6.36
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
+- [Geometric Deep Learning for Molecular Modelling and Design](http://arxiv.org/abs/2612.35952v1)
+  来源：arXiv | 日期：2026-12-21 | 主题：foundation_model_agent
   相关度：6.15 | 新颖度：6.75 | 综合：6.36
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
@@ -7171,11 +7236,6 @@
   相关度：6.45 | 新颖度：6.0 | 综合：6.292
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
-- [Interpretable classifiers teach a small language model to predict context-dependent perturbation response](http://arxiv.org/abs/2612.33432v1)
-  来源：arXiv | 日期：2026-12-20 | 主题：foundation_model_agent
-  相关度：6.45 | 新颖度：6.0 | 综合：6.292
-  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
-
 - [Graph2Idea:Retrieval-Augmented Scientific Idea Generation with Graph-Structured Contexts](http://arxiv.org/abs/2606.09105v1)
   来源：arXiv | 日期：2026-06-08 | 主题：foundation_model_agent
   相关度：6.15 | 新颖度：6.53 | 综合：6.283
@@ -7403,6 +7463,11 @@
 
 - [ReGenSQL: A Hybrid Query Rewrite Framework with Genetic Improvement and Large Language Models](http://arxiv.org/abs/2612.04539v1)
   来源：arXiv | 日期：2026-12-02 | 主题：foundation_model_agent
+  相关度：6.15 | 新颖度：6.25 | 综合：6.185
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
+- [OrcheQ: A Multi-Agent Orchestrated System for Quantum Circuit Code Generation, Optimization, and Verification](http://arxiv.org/abs/2612.35827v1)
+  来源：arXiv | 日期：2026-12-21 | 主题：foundation_model_agent
   相关度：6.15 | 新颖度：6.25 | 综合：6.185
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
@@ -7795,8 +7860,8 @@
   相关度：6.15 | 新颖度：5.75 | 综合：6.01
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
-- [Use of Evidence-Based Learning Strategies in General and Large Language Model-Assisted Study Among Medical Students: A Cross-Sectional Survey Study](https://www.medrxiv.org/content/10.64898/2026.12.20.26371056v1)
-  来源：medRxiv | 日期：2026-12-21 | 主题：foundation_model_agent
+- [Averaging, Not Adding: A Second Relevant Passage Can Lower an LLM Reader's Odds](http://arxiv.org/abs/2612.36181v1)
+  来源：arXiv | 日期：2026-12-22 | 主题：foundation_model_agent
   相关度：6.15 | 新颖度：5.75 | 综合：6.01
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
@@ -7921,6 +7986,11 @@
   相关度：5.95 | 新颖度：5.75 | 综合：5.88
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
+- [Code Review Comment Smells: Bridging Context-Aware LLM Classification and Practitioner Perspectives](http://arxiv.org/abs/2612.37066v1)
+  来源：arXiv | 日期：2026-12-22 | 主题：foundation_model_agent
+  相关度：5.45 | 新颖度：6.61 | 综合：5.856
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
 - [Multimodal Structural and Regulatory Architecture of Coding and Non-Coding Variants Across the Orofacial Clefting TP63-IRF6-GRHL3 Network](https://www.biorxiv.org/content/10.64898/2026.11.17.767356v1)
   来源：bioRxiv | 日期：2026-11-18 | 主题：sequencing_bioinformatics, foundation_model_agent
   相关度：5.9 | 新颖度：5.75 | 综合：5.848
@@ -7949,6 +8019,11 @@
 - [MicroCLIP: Connecting Text and Microscopy Images via Contrastive Language--Image Pretraining](http://arxiv.org/abs/2610.17866v1)
   来源：arXiv | 日期：2026-10-13 | 主题：foundation_model_agent
   相关度：7.9 | 新颖度：2.0 | 综合：5.835
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
+- [ExecDroid: A State-Aware Compilation and Execution Framework for Efficient Mobile Automation](http://arxiv.org/abs/2612.36465v1)
+  来源：arXiv | 日期：2026-12-22 | 主题：foundation_model_agent
+  相关度：6.1 | 新颖度：5.34 | 综合：5.834
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
 - [AuthorityBench: Benchmarking LLM Authority Perception for Reliable Retrieval-Augmented Generation](http://arxiv.org/abs/2603.25092v1)
@@ -8498,8 +8573,8 @@
   相关度：5.45 | 新颖度：6.0 | 综合：5.643
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
-- [Beyond final answer accuracy: how supervised fine-tuning and reinforcement learning shape biological reasoning in LLMs](https://www.biorxiv.org/content/10.64898/2026.12.19.775421v1)
-  来源：bioRxiv | 日期：2026-12-21 | 主题：foundation_model_agent
+- [A customizable LLM-based method for generating synthetic longitudinal Dutch general practice records](https://www.medrxiv.org/content/10.64898/2026.12.22.26370742v1)
+  来源：medRxiv | 日期：2026-12-22 | 主题：foundation_model_agent
   相关度：5.45 | 新颖度：6.0 | 综合：5.643
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
@@ -8736,6 +8811,11 @@
 - [Integrating Large Language Models with Decentralized Robotic Control for Complex Manipulation in Healthcare Environments](http://arxiv.org/abs/2612.26796v1)
   来源：arXiv | 日期：2026-12-16 | 主题：foundation_model_agent
   相关度：7.9 | 新颖度：1.0 | 综合：5.485
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
+- [ReDeEP: Detecting Hallucination in Retrieval-Augmented Generation via Mechanistic Interpretability](http://arxiv.org/abs/2410.11414v3)
+  来源：arXiv | 日期：2024-10-15 | 主题：foundation_model_agent
+  相关度：5.45 | 新颖度：5.5 | 综合：5.468
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
 - [TeleRAG: Efficient Retrieval-Augmented Generation Inference with Lookahead Retrieval](http://arxiv.org/abs/2502.20969v4)
@@ -9859,11 +9939,6 @@
   相关度：4.75 | 新颖度：5.75 | 综合：5.1
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
-- [Pipette: A Self-Checking Query Language for LLM Agents -- Learned from One Page, Trained into a 4B Model](http://arxiv.org/abs/2612.33805v1)
-  来源：arXiv | 日期：2026-12-21 | 主题：foundation_model_agent
-  相关度：4.75 | 新颖度：5.75 | 综合：5.1
-  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
-
 - [Improving Factuality of 3D Brain MRI Report Generation with Paired Image-domain Retrieval and Text-domain Augmentation](http://arxiv.org/abs/2411.15490v2)
   来源：arXiv | 日期：2024-11-23 | 主题：foundation_model_agent
   相关度：7.15 | 新颖度：1.25 | 综合：5.085
@@ -9997,6 +10072,11 @@
 
 - [Boltzmann Is All You Need](http://arxiv.org/abs/2612.22072v1)
   来源：arXiv | 日期：2026-12-14 | 主题：foundation_model_agent
+  相关度：7.15 | 新颖度：1.25 | 综合：5.085
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
+- [Synthetic clinical text generated by large language models: A scoping review.](https://pubmed.ncbi.nlm.nih.gov/43223294/)
+  来源：PubMed | 日期：2026-12-21 | 主题：foundation_model_agent
   相关度：7.15 | 新颖度：1.25 | 综合：5.085
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
@@ -11672,6 +11752,11 @@
   相关度：6.45 | 新颖度：1.0 | 综合：4.542
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
+- [Interpretable classifiers teach a small language model to predict context-dependent perturbation response](http://arxiv.org/abs/2612.33432v1)
+  来源：arXiv | 日期：2026-12-20 | 主题：foundation_model_agent
+  相关度：6.45 | 新颖度：1.0 | 综合：4.542
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
 - [SciForge: An AI-Native, Multimodal Workbench for Scientific Discovery](http://arxiv.org/abs/2607.16038v1)
   来源：arXiv | 日期：2026-07-17 | 主题：foundation_model_agent
   相关度：3.75 | 新颖度：6.0 | 综合：4.537
@@ -12605,6 +12690,11 @@
   相关度：6.15 | 新颖度：0.75 | 综合：4.26
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
+- [Use of Evidence-Based Learning Strategies in General and Large Language Model-Assisted Study Among Medical Students: A Cross-Sectional Survey Study](https://www.medrxiv.org/content/10.64898/2026.12.20.26371056v1)
+  来源：medRxiv | 日期：2026-12-21 | 主题：foundation_model_agent
+  相关度：6.15 | 新颖度：0.75 | 综合：4.26
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
 - [Latent-Y: A Lab-Validated Autonomous Agent for De Novo Drug Design](http://arxiv.org/abs/2603.29727v1)
   来源：arXiv | 日期：2026-03-31 | 主题：未命中主题
   相关度：2.5 | 新颖度：7.52 | 综合：4.257
@@ -13060,11 +13150,6 @@
 - [GRAC: Graph-Based Retrieval-Augmented Captioning for Surgical Scene Description](http://arxiv.org/abs/2611.09866v1)
   来源：arXiv | 日期：2026-11-06 | 主题：foundation_model_agent
   相关度：3.05 | 新颖度：5.75 | 综合：3.995
-  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
-
-- [LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation](http://arxiv.org/abs/2612.34691v1)
-  来源：arXiv | 日期：2026-12-21 | 主题：未命中主题
-  相关度：2.4 | 新颖度：6.88 | 综合：3.968
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
 - [IndexRAG: Index-Time Reasoning for Multi-Hop Retrieval-Augmented Generation](http://arxiv.org/abs/2603.16415v2)
@@ -13549,6 +13634,11 @@
 
 - [Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation](http://arxiv.org/abs/2612.27440v1)
   来源：arXiv | 日期：2026-12-16 | 主题：foundation_model_agent
+  相关度：5.45 | 新颖度：1.0 | 综合：3.893
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
+- [Beyond final answer accuracy: how supervised fine-tuning and reinforcement learning shape biological reasoning in LLMs](https://www.biorxiv.org/content/10.64898/2026.12.19.775421v1)
+  来源：bioRxiv | 日期：2026-12-21 | 主题：foundation_model_agent
   相关度：5.45 | 新颖度：1.0 | 综合：3.893
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
@@ -14935,6 +15025,11 @@
   相关度：4.75 | 新颖度：0.75 | 综合：3.35
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
+- [Pipette: A Self-Checking Query Language for LLM Agents -- Learned from One Page, Trained into a 4B Model](http://arxiv.org/abs/2612.33805v1)
+  来源：arXiv | 日期：2026-12-21 | 主题：foundation_model_agent
+  相关度：4.75 | 新颖度：0.75 | 综合：3.35
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
 - [Agentic Graph Retrieval-Augmented Generation for Auditable Commercial Registry Analysis](http://arxiv.org/abs/2605.18770v3)
   来源：arXiv | 日期：2026-04-15 | 主题：foundation_model_agent
   相关度：2.05 | 新颖度：5.75 | 综合：3.345
@@ -14998,6 +15093,11 @@
   相关度：4.4 | 新颖度：1.25 | 综合：3.298
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
+- [Temporal stability limits of AI-based pathology: A longitudinal stress test of Gleason grading models](http://arxiv.org/abs/2612.36881v1)
+  来源：arXiv | 日期：2026-12-22 | 主题：未命中主题
+  相关度：1.4 | 新颖度：6.82 | 综合：3.297
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
 - [ClaroAI-Bench: Evaluating Agentic Scientific Reproducibility on Real Biomedical Papers](https://www.biorxiv.org/content/10.64898/2026.05.08.723611v1)
   来源：bioRxiv | 日期：2026-05-12 | 主题：未命中主题
   相关度：1.7 | 新颖度：6.25 | 综合：3.292
@@ -15017,6 +15117,11 @@
 - [RIBOSPAN: A Long-Context RNA Foundation Model for Versatile RNA Modeling](http://arxiv.org/abs/2608.22849v2)
   来源：arXiv | 日期：2026-08-24 | 主题：未命中主题
   相关度：1.7 | 新颖度：6.25 | 综合：3.292
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
+- [EmoWeave: Unified Affective Image Manipulation via Emotion-Aware Understanding and Generation](http://arxiv.org/abs/2612.36588v1)
+  来源：arXiv | 日期：2026-12-22 | 主题：foundation_model_agent
+  相关度：2.05 | 新颖度：5.57 | 综合：3.282
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
 - [Analyzing Quality-Latency-Resource Trade-offs in a Technical Documentation RAG Assistant Using LoRA Adaptation](http://arxiv.org/abs/2605.28222v1)
@@ -15411,6 +15516,11 @@
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
   中文摘要：Agentic RAG（检索增强生成）系统在测试证据推理能力之前，往往会先出现程序性失效：Agent可能检索到了候选片段，但在未对其进行检查的情况下就直接给出最终答案。本研究将此类失效视为Agent执行轨迹的程序属性，通过分析工具调用轨迹、检索证据、阅读段落和最终答案，将错误归因为“证据前规约失效”和“金标准阅读后失效”。在HotpotQA、2WikiMul...
 
+- [CoverKG: Coverage and Compactness Dual Rewards for Knowledge Graph Extraction](http://arxiv.org/abs/2612.36662v1)
+  来源：arXiv | 日期：2026-12-22 | 主题：未命中主题
+  相关度：1.4 | 新颖度：6.45 | 综合：3.167
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
 - [RA-LWLM: Retrieval-Augmented In-Context Localization with Wireless Foundation Models](http://arxiv.org/abs/2606.01899v1)
   来源：arXiv | 日期：2026-06-01 | 主题：未命中主题
   相关度：1.4 | 新颖度：6.44 | 综合：3.164
@@ -15466,6 +15576,11 @@
 - [Mining the Self-Rewriting System: A Vision for Data Mining on AI-Native Infrastructure](http://arxiv.org/abs/2610.25374v1)
   来源：arXiv | 日期：2026-10-18 | 主题：未命中主题
   相关度：1.7 | 新颖度：5.75 | 综合：3.117
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
+- [AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation](http://arxiv.org/abs/2612.37602v1)
+  来源：arXiv | 日期：2026-12-22 | 主题：未命中主题
+  相关度：0.7 | 新颖度：7.56 | 综合：3.101
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
 - [LongMINT: Evaluating Memory under Multi-Target Interference in Long-Horizon Agent Systems](http://arxiv.org/abs/2605.18565v1)
@@ -15704,6 +15819,11 @@
   相关度：1.4 | 新颖度：6.0 | 综合：3.01
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
+- [SPAR: Spatial Perception-Augmented Generative POI Recommendation at Industrial Scale](http://arxiv.org/abs/2609.02062v4)
+  来源：arXiv | 日期：2026-09-02 | 主题：未命中主题
+  相关度：1.4 | 新颖度：6.0 | 综合：3.01
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
 - [Graph Memory for LLM Agents: At What Cost? A Comparative Evaluation of Query, Ingest, and Update Performance Across Graph Database Engines](http://arxiv.org/abs/2609.23315v1)
   来源：arXiv | 日期：2026-09-20 | 主题：未命中主题
   相关度：1.4 | 新颖度：6.0 | 综合：3.01
@@ -15825,6 +15945,11 @@
 - [Retrieval as Reasoning: Self-Evolving Agent-Native Retrieval via LLM-Wiki](http://arxiv.org/abs/2605.25480v1)
   来源：arXiv | 日期：2026-05-25 | 主题：未命中主题
   相关度：1.4 | 新颖度：5.74 | 综合：2.919
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
+- [CatPaw: an agentic system for computational catalysis through graph engineering](http://arxiv.org/abs/2612.37106v1)
+  来源：arXiv | 日期：2026-12-22 | 主题：未命中主题
+  相关度：0.7 | 新颖度：6.9 | 综合：2.87
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
 - [When Does Structured Knowledge Help Neural Theorem Proving?](http://arxiv.org/abs/2609.34460v1)
@@ -16188,6 +16313,11 @@
   相关度：4.05 | 新颖度：0.25 | 综合：2.72
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
+- [MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters](http://arxiv.org/abs/2612.37124v1)
+  来源：arXiv | 日期：2026-12-22 | 主题：未命中主题
+  相关度：0.7 | 新颖度：6.42 | 综合：2.702
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
 - [Beyond Relevance: On the Relationship Between Retrieval and RAG Information Coverage](http://arxiv.org/abs/2603.08819v3)
   来源：arXiv | 日期：2026-03-09 | 主题：foundation_model_agent
   相关度：3.45 | 新颖度：1.25 | 综合：2.68
@@ -16503,6 +16633,11 @@
   相关度：0.7 | 新颖度：5.75 | 综合：2.467
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
+- [Navigating Sparse Evidence: Agentic Visual RAG via Explicit Context Selection and Consolidation](http://arxiv.org/abs/2609.15800v2)
+  来源：arXiv | 日期：2026-09-14 | 主题：未命中主题
+  相关度：0.7 | 新颖度：5.75 | 综合：2.467
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
 - [PrefixBench-H100: Characterizing Prefix Reuse and Time-to-First-Token in H100 LLM Serving](http://arxiv.org/abs/2609.19657v1)
   来源：arXiv | 日期：2026-09-17 | 主题：未命中主题
   相关度：0.7 | 新颖度：5.75 | 综合：2.467
@@ -16548,6 +16683,11 @@
   相关度：0.7 | 新颖度：5.75 | 综合：2.467
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
+- [FEAL: The First Exam for Agentic Laboratories](http://arxiv.org/abs/2612.25628v2)
+  来源：arXiv | 日期：2026-12-15 | 主题：未命中主题
+  相关度：0.7 | 新颖度：5.75 | 综合：2.467
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
 - [A Drug-Target Specificity Foundation Model for Off-target Prediction, Repurposing, and Generative Design](https://www.biorxiv.org/content/10.64898/2026.06.08.730844v1)
   来源：bioRxiv | 日期：2026-06-08 | 主题：未命中主题
   相关度：3.1 | 新颖度：1.25 | 综合：2.453
@@ -16577,6 +16717,11 @@
 - [Potato foliar infection with Phytophthora infestans drives strong, cultivar-specific shifts in rhizosphere communities](https://www.bioRxiv.org/content/10.64898/2026.03.06.709792v1)
   来源：bioRxiv | 日期：2026-03-06 | 主题：pathogenomics
   相关度：1.0 | 新颖度：5.0 | 综合：2.4
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
+- [TempoPlan: Programmatic Task Planning with Online Scene Adaptation for Laboratory Robotics](http://arxiv.org/abs/2612.36513v1)
+  来源：arXiv | 日期：2026-12-22 | 主题：未命中主题
+  相关度：0.7 | 新颖度：5.43 | 综合：2.355
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
 - [Deep learning integrated plasmonic electrochemical sensing for fast and accurate pathogen detection.](https://pubmed.ncbi.nlm.nih.gov/42342751/)
@@ -16788,11 +16933,6 @@
 
 - [Sustained human-AI collaboration on complex biomedical research projects with BioGPT](https://www.biorxiv.org/content/10.64898/2026.12.05.771581v1)
   来源：bioRxiv | 日期：2026-12-11 | 主题：未命中主题
-  相关度：0.7 | 新颖度：5.25 | 综合：2.292
-  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
-
-- [Parallax: Addressing Grounding Asymmetry in Human-Agent Collaboration Across Conversation and Applications](http://arxiv.org/abs/2612.33706v1)
-  来源：arXiv | 日期：2026-12-20 | 主题：未命中主题
   相关度：0.7 | 新颖度：5.25 | 综合：2.292
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
@@ -17219,6 +17359,11 @@
 
 - [PromptBio: An Agentic Platform for End-to-End Computational Biomedical Research](https://www.biorxiv.org/content/10.64898/2026.09.02.748774v1)
   来源：bioRxiv | 日期：2026-09-06 | 主题：未命中主题
+  相关度：2.4 | 新颖度：1.0 | 综合：1.91
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
+- [LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation](http://arxiv.org/abs/2612.34691v1)
+  来源：arXiv | 日期：2026-12-21 | 主题：未命中主题
   相关度：2.4 | 新颖度：1.0 | 综合：1.91
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
@@ -19618,6 +19763,11 @@
   相关度：0.7 | 新颖度：0.25 | 综合：0.542
   说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
 
+- [Parallax: Addressing Grounding Asymmetry in Human-Agent Collaboration Across Conversation and Applications](http://arxiv.org/abs/2612.33706v1)
+  来源：arXiv | 日期：2026-12-20 | 主题：未命中主题
+  相关度：0.7 | 新颖度：0.25 | 综合：0.542
+  说明：这篇工作偏基础模型/Agent方向，可能影响病原检测任务的建模上限，值得关注其任务定义与评测设计。
+
 ### general
 
 - [Shadow Queries for Private Retrieval in Vector Databases](http://arxiv.org/abs/2609.04767v1)
@@ -19736,6 +19886,11 @@
   相关度：4.75 | 新颖度：5.75 | 综合：5.1
   说明：arXiv 上的新论文与 foundation_model_agent 相关，可用于补充你当前的病原检测与模型监控视角。
 
+- [From Data to Physics to Emergence: A Three-Tier Taxonomy of Artificial Intelligence](http://arxiv.org/abs/2612.34982v1)
+  来源：arXiv | 日期：2026-12-21 | 主题：foundation_model_agent
+  相关度：4.75 | 新颖度：5.75 | 综合：5.1
+  说明：arXiv 上的新论文与 foundation_model_agent 相关，可用于补充你当前的病原检测与模型监控视角。
+
 - [Linguistic Nepotism: Trading-off Quality for Language Preference in Multilingual RAG](http://arxiv.org/abs/2509.13930v3)
   来源：arXiv | 日期：2025-09-17 | 主题：foundation_model_agent
   相关度：4.75 | 新颖度：5.25 | 综合：4.925
@@ -19824,6 +19979,11 @@
 
 - [Reranker Helps, but Not Enough: Towards Strong Poisoning Attacks Against Retrieval-Augmented Generation](http://arxiv.org/abs/2611.41116v1)
   来源：arXiv | 日期：2026-11-30 | 主题：foundation_model_agent
+  相关度：4.75 | 新颖度：5.25 | 综合：4.925
+  说明：arXiv 上的新论文与 foundation_model_agent 相关，可用于补充你当前的病原检测与模型监控视角。
+
+- [When Retrieval Becomes Authority: Measuring and Mitigating Epistemic Drift in Retrieval-Augmented Generation](http://arxiv.org/abs/2612.34833v1)
+  来源：arXiv | 日期：2026-12-21 | 主题：foundation_model_agent
   相关度：4.75 | 新颖度：5.25 | 综合：4.925
   说明：arXiv 上的新论文与 foundation_model_agent 相关，可用于补充你当前的病原检测与模型监控视角。
 
@@ -20156,11 +20316,6 @@
   相关度：1.4 | 新颖度：5.5 | 综合：2.835
   说明：Uninterrupted Retrievals: Depleting Reso 与你的主题有弱匹配，暂时保留作低优先级跟踪。
 
-- [ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education](http://arxiv.org/abs/2612.34804v1)
-  来源：arXiv | 日期：2026-12-21 | 主题：未命中主题
-  相关度：0.7 | 新颖度：6.3 | 综合：2.66
-  说明：ORACLE: Offline Reinforcement Learning f 与你的主题有弱匹配，暂时保留作低优先级跟踪。
-
 - [The Neuromorphic Supremacy](http://arxiv.org/abs/2606.01841v1)
   来源：arXiv | 日期：2026-06-01 | 主题：未命中主题
   相关度：0.7 | 新颖度：6.06 | 综合：2.576
@@ -20323,6 +20478,11 @@
   来源：arXiv | 日期：2026-12-13 | 主题：未命中主题
   相关度：0.7 | 新颖度：5.25 | 综合：2.292
   说明：Policy-Gated Verifiable Inference for Gr 与你的主题有弱匹配，暂时保留作低优先级跟踪。
+
+- [Inductive Biases in Natural Systems](http://arxiv.org/abs/2612.36167v1)
+  来源：arXiv | 日期：2026-12-22 | 主题：未命中主题
+  相关度：0.7 | 新颖度：5.25 | 综合：2.292
+  说明：Inductive Biases in Natural Systems 与你的主题有弱匹配，暂时保留作低优先级跟踪。
 
 - [NEVEN: An Open-Source Polyglot Infrastructure Bridging Statistical Computing and Spreadsheet Workflows for Reproducible Research](http://arxiv.org/abs/2611.15676v1)
   来源：arXiv | 日期：2026-11-11 | 主题：foundation_model_agent
@@ -20602,6 +20762,11 @@
   相关度：0.7 | 新颖度：0.25 | 综合：0.542
   说明：Exact Request Reuse for Regression Testi 与你的主题有弱匹配，暂时保留作低优先级跟踪。
 
+- [ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education](http://arxiv.org/abs/2612.34804v1)
+  来源：arXiv | 日期：2026-12-21 | 主题：未命中主题
+  相关度：0.7 | 新颖度：0.25 | 综合：0.542
+  说明：ORACLE: Offline Reinforcement Learning f 与你的主题有弱匹配，暂时保留作低优先级跟踪。
+
 ### methods
 
 - [ELITE: E3 Ligase Inference for Tissue specific Elimination: A LLM Based E3 Ligase Prediction System for Precise Targeted Protein Degradation](https://www.biorxiv.org/content/10.1101/2025.11.05.686884v10)
@@ -20769,11 +20934,6 @@
   相关度：7.15 | 新颖度：6.25 | 综合：6.835
   说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
 
-- [Teaching Large Language Models Spatial Intercellular Regulatory Relationships](http://arxiv.org/abs/2612.33516v1)
-  来源：arXiv | 日期：2026-12-20 | 主题：foundation_model_agent
-  相关度：7.15 | 新颖度：6.25 | 综合：6.835
-  说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
-
 - [LLMsFold: Integrating Large Language Models and Biophysical Simulations for De Novo Drug Design](https://www.biorxiv.org/content/10.64898/2026.03.02.709055v2)
   来源：bioRxiv | 日期：2026-09-18 | 主题：sequencing_bioinformatics, foundation_model_agent
   相关度：7.65 | 新颖度：5.25 | 综合：6.81
@@ -20787,6 +20947,11 @@
 - [Machine learning prediction of antimicrobial resistance in respiratory metagenomes](https://www.biorxiv.org/content/10.64898/2026.11.20.768127v1)
   来源：bioRxiv | 日期：2026-11-23 | 主题：pathogenomics, sequencing_bioinformatics
   相关度：9.5 | 新颖度：1.75 | 综合：6.787
+  说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
+
+- [HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering](http://arxiv.org/abs/2612.37492v1)
+  来源：arXiv | 日期：2026-12-22 | 主题：foundation_model_agent
+  相关度：6.15 | 新颖度：7.92 | 综合：6.77
   说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
 
 - [From Norms to Indicators (N2I-RAG): An Agentic Retrieval-Augmented Generation Framework for Legal Indicator Computation](http://arxiv.org/abs/2605.26926v1)
@@ -20850,11 +21015,6 @@
   相关度：7.15 | 新颖度：5.75 | 综合：6.66
   说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
 
-- [Generative AI models imprint signatures on protein sequences](https://www.biorxiv.org/content/10.64898/2026.12.18.774794v1)
-  来源：bioRxiv | 日期：2026-12-21 | 主题：foundation_model_agent
-  相关度：7.15 | 新颖度：5.75 | 综合：6.66
-  说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
-
 - [Decoding Prokaryotic Whole Genomes with a Product-Contextualized Large Language Model](https://www.biorxiv.org/content/10.64898/2025.12.03.692003v2)
   来源：bioRxiv | 日期：2026-08-09 | 主题：foundation_model_agent
   相关度：6.45 | 新颖度：7.0 | 综合：6.643
@@ -20877,6 +21037,11 @@
 
 - [Language as the Interface: Foundation-Model Contrastive Learning Links Transcriptomes and Electrophysiology](http://arxiv.org/abs/2609.37024v2)
   来源：arXiv | 日期：2026-09-29 | 主题：foundation_model_agent
+  相关度：7.1 | 新颖度：5.75 | 综合：6.627
+  说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
+
+- [Probabilistic Output-Space Multimodal Alignment for Biological Foundation Models](http://arxiv.org/abs/2611.40569v2)
+  来源：arXiv | 日期：2026-11-30 | 主题：foundation_model_agent
   相关度：7.1 | 新颖度：5.75 | 综合：6.627
   说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
 
@@ -21489,11 +21654,6 @@
 
 - [State-Space, Attention or Hybrid? PRIMA: A Family of Foundation Models for Protein-Protein Interactions](http://arxiv.org/abs/2612.31051v1)
   来源：arXiv | 日期：2026-12-18 | 主题：foundation_model_agent
-  相关度：5.75 | 新颖度：6.25 | 综合：5.925
-  说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
-
-- [Critical evaluation of foundation models for protein discovery](https://www.biorxiv.org/content/10.64898/2026.04.26.720921v2)
-  来源：bioRxiv | 日期：2026-12-20 | 主题：foundation_model_agent
   相关度：5.75 | 新颖度：6.25 | 综合：5.925
   说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
 
@@ -22185,8 +22345,8 @@
   相关度：5.75 | 新颖度：5.25 | 综合：5.575
   说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
 
-- [Closed-end gene prediction generates antisense shadow candidates in the human gut microbiome protein catalog](https://www.biorxiv.org/content/10.64898/2026.12.18.775322v1)
-  来源：bioRxiv | 日期：2026-12-21 | 主题：foundation_model_agent
+- [Generating Antigen-specific and Functional T-cell Receptors Conditioned on Single-cell Transcriptome.](https://pubmed.ncbi.nlm.nih.gov/43224612/)
+  来源：PubMed | 日期：2026-12-21 | 主题：foundation_model_agent
   相关度：5.75 | 新颖度：5.25 | 综合：5.575
   说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
 
@@ -22365,6 +22525,11 @@
 - [From Node2Vec to GPT-based GraphRAG: scientific impact prediction across graph and language models](http://arxiv.org/abs/2605.18410v1)
   来源：arXiv | 日期：2026-05-18 | 主题：foundation_model_agent
   相关度：4.75 | 新颖度：6.69 | 综合：5.429
+  说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
+
+- [Recursive Label-Driven Retrieval for Multi-Hop Question Answering](http://arxiv.org/abs/2612.37322v1)
+  来源：arXiv | 日期：2026-12-22 | 主题：foundation_model_agent
+  相关度：4.75 | 新颖度：6.67 | 综合：5.422
   说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
 
 - [Multimodal survival analysis of glioblastoma using whole-slide histopathology, gene expression, clinical variables and language-model-derived mutation features.](https://pubmed.ncbi.nlm.nih.gov/42014603/)
@@ -22784,6 +22949,11 @@
   相关度：4.75 | 新颖度：5.75 | 综合：5.1
   说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
 
+- [SPAR: Selective and Proactive RAG for Low-Latency Streaming SpeechLLMs](http://arxiv.org/abs/2612.35317v1)
+  来源：arXiv | 日期：2026-12-21 | 主题：foundation_model_agent
+  相关度：4.75 | 新颖度：5.75 | 综合：5.1
+  说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
+
 - [Comparative analysis of mitochondrial proteomes across the tree of life.](https://pubmed.ncbi.nlm.nih.gov/42822426/)
   来源：PubMed | 日期：2026-10-01 | 主题：pathogenomics, sequencing_bioinformatics, foundation_model_agent
   相关度：7.7 | 新颖度：0.25 | 综合：5.093
@@ -22852,6 +23022,11 @@
 
 - [Family-Specific Protein Language Model Fine-Tuning Enables the Generation of Functional PET-Degrading Enzymes](https://www.biorxiv.org/content/10.64898/2026.12.01.769756v2)
   来源：bioRxiv | 日期：2026-12-17 | 主题：foundation_model_agent
+  相关度：7.15 | 新颖度：1.25 | 综合：5.085
+  说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
+
+- [Teaching Large Language Models Spatial Intercellular Regulatory Relationships](http://arxiv.org/abs/2612.33516v1)
+  来源：arXiv | 日期：2026-12-20 | 主题：foundation_model_agent
   相关度：7.15 | 新颖度：1.25 | 综合：5.085
   说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
 
@@ -23230,6 +23405,11 @@
 
 - [Multi-Agent Generative Artificial Intelligence for Transfusion Reaction Feature Extraction](https://www.medrxiv.org/content/10.64898/2026.11.06.26367389v1)
   来源：medRxiv | 日期：2026-11-09 | 主题：foundation_model_agent
+  相关度：7.15 | 新颖度：0.75 | 综合：4.91
+  说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
+
+- [Generative AI models imprint signatures on protein sequences](https://www.biorxiv.org/content/10.64898/2026.12.18.774794v1)
+  来源：bioRxiv | 日期：2026-12-21 | 主题：foundation_model_agent
   相关度：7.15 | 新颖度：0.75 | 综合：4.91
   说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
 
@@ -23993,6 +24173,11 @@
   相关度：3.45 | 新颖度：5.75 | 综合：4.255
   说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
 
+- [Drivers of Disease Emergence and Global Risk Mitigation in Shrimp Aquaculture: From Environmental to Governance Challenges.](https://pubmed.ncbi.nlm.nih.gov/43225405/)
+  来源：PubMed | 日期：2026-01-01 | 主题：pathogenomics
+  相关度：3.7 | 新颖度：5.25 | 综合：4.242
+  说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
+
 - [ES-Merging: Biological MLLM Merging via Embedding Space Signals](http://arxiv.org/abs/2603.14405v3)
   来源：arXiv | 日期：2026-03-15 | 主题：foundation_model_agent
   相关度：6.1 | 新颖度：0.75 | 综合：4.228
@@ -24109,6 +24294,11 @@
   相关度：5.75 | 新颖度：1.25 | 综合：4.175
   说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
 
+- [Critical evaluation of foundation models for protein discovery](https://www.biorxiv.org/content/10.64898/2026.04.26.720921v2)
+  来源：bioRxiv | 日期：2026-12-20 | 主题：foundation_model_agent
+  相关度：5.75 | 新颖度：1.25 | 综合：4.175
+  说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
+
 - [Evaluating Genomic Surveillance Methods for Shigella sonnei in a High-Income Setting](https://www.medrxiv.org/content/10.64898/2026.05.08.26352707v1)
   来源：medRxiv | 日期：2026-05-12 | 主题：pathogenomics, sequencing_bioinformatics, foundation_model_agent
   相关度：6.0 | 新颖度：0.75 | 综合：4.163
@@ -24173,11 +24363,6 @@
 - [HerHealthGPT: An Evidence-Grounded Conversational AI System for Women's Reproductive Health Copy title](http://arxiv.org/abs/2610.33931v1)
   来源：arXiv | 日期：2026-10-24 | 主题：未命中主题
   相关度：3.1 | 新颖度：5.75 | 综合：4.027
-  说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
-
-- [SPORE: Semantic-Aware Global Post-Training for Reusable Single-Cell Representations](http://arxiv.org/abs/2612.34783v1)
-  来源：arXiv | 日期：2026-12-21 | 主题：未命中主题
-  相关度：2.4 | 新颖度：7.02 | 综合：4.017
   说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
 
 - [Beyond prediction: Toward explainable protein function annotation with ESM-2 and gradient-based saliency mapping.](https://pubmed.ncbi.nlm.nih.gov/43204566/)
@@ -25284,6 +25469,11 @@
   相关度：5.75 | 新颖度：0.25 | 综合：3.825
   说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
 
+- [Closed-end gene prediction generates antisense shadow candidates in the human gut microbiome protein catalog](https://www.biorxiv.org/content/10.64898/2026.12.18.775322v1)
+  来源：bioRxiv | 日期：2026-12-21 | 主题：foundation_model_agent
+  相关度：5.75 | 新颖度：0.25 | 综合：3.825
+  说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
+
 - [The RAT: A Unified Bayesian Model for RAG Evaluation](http://arxiv.org/abs/2608.24753v1)
   来源：arXiv | 日期：2026-08-25 | 主题：未命中主题
   相关度：1.4 | 新颖度：8.21 | 综合：3.784
@@ -25713,6 +25903,11 @@
 - [Bioactive environments to combat antimicrobial resistance: artificial intelligence and model-driven microbial biocontrol for living materials.](https://pubmed.ncbi.nlm.nih.gov/42411838/)
   来源：PubMed | 日期：2026-07-07 | 主题：pathogenomics, sequencing_bioinformatics
   相关度：4.6 | 新颖度：1.25 | 综合：3.427
+  说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
+
+- [Scaling Hessian Interatomic Potentials via Self-Distillation](http://arxiv.org/abs/2612.36853v1)
+  来源：arXiv | 日期：2026-12-22 | 主题：未命中主题
+  相关度：1.7 | 新颖度：6.52 | 综合：3.387
   说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
 
 - [Seeing Through the MiRAGE: Evaluating Multimodal Retrieval Augmented Generation](http://arxiv.org/abs/2510.24870v2)
@@ -26184,11 +26379,6 @@
 
 - [Scaling agentic discovery reveals anomalous biological phenomena](https://www.biorxiv.org/content/10.64898/2026.12.17.774882v1)
   来源：bioRxiv | 日期：2026-12-18 | 主题：未命中主题
-  相关度：1.7 | 新颖度：6.25 | 综合：3.292
-  说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
-
-- [Predictive performance is not enough to identify cancer biomarkers](https://www.medrxiv.org/content/10.64898/2026.12.18.26370845v1)
-  来源：medRxiv | 日期：2026-12-21 | 主题：未命中主题
   相关度：1.7 | 新颖度：6.25 | 综合：3.292
   说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
 
@@ -26872,6 +27062,11 @@
   相关度：1.7 | 新颖度：5.25 | 综合：2.942
   说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
 
+- [Proteogenomics of physical function and rehabilitation response in heart failure with preserved ejection fraction](https://www.medrxiv.org/content/10.64898/2026.02.12.26346203v2)
+  来源：medRxiv | 日期：2026-12-22 | 主题：未命中主题
+  相关度：1.7 | 新颖度：5.25 | 综合：2.942
+  说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
+
 - [Retrieve What's Missing: Coverage-Maximizing Retrieval for Consistent Long Video Generation](http://arxiv.org/abs/2606.02479v1)
   来源：arXiv | 日期：2026-06-01 | 主题：未命中主题
   相关度：0.7 | 新颖度：7.06 | 综合：2.926
@@ -26886,6 +27081,11 @@
 - [GraphSteal: Structural Knowledge Stealing from Graph RAG via Traversal Reconstruction](http://arxiv.org/abs/2605.28645v1)
   来源：arXiv | 日期：2026-05-27 | 主题：未命中主题
   相关度：0.7 | 新颖度：7.01 | 综合：2.908
+  说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
+
+- [POT-RAG: Patch-Level Optimal Transport for Retrieval-Augmented Long Video Generation](http://arxiv.org/abs/2612.37429v1)
+  来源：arXiv | 日期：2026-12-22 | 主题：未命中主题
+  相关度：0.7 | 新颖度：6.82 | 综合：2.842
   说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
 
 - [X-Talk: On the Underestimated Potential of Modular Speech-to-Speech Dialogue System](http://arxiv.org/abs/2512.18706v2)
@@ -27266,6 +27466,11 @@
 
 - [Do Alice and Bob Dream of the Oracle? Wishful Cryptanalysis](http://arxiv.org/abs/2611.27729v1)
   来源：arXiv | 日期：2026-11-20 | 主题：未命中主题
+  相关度：0.7 | 新颖度：5.75 | 综合：2.467
+  说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
+
+- [ReCon: Toward Balanced Learning under Inter-Context and Context-Memory Conflicts](http://arxiv.org/abs/2611.35803v2)
+  来源：arXiv | 日期：2026-11-26 | 主题：未命中主题
   相关度：0.7 | 新颖度：5.75 | 综合：2.467
   说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
 
@@ -27832,6 +28037,11 @@
   说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
   中文摘要：生物功能具有高度的背景依赖性，但在特定细胞类型、疾病或扰动下合成基因功能的证据仍是一项劳动密集型工作。本文提出了 GeneKnow，这是一个用于源头导向型生物证据合成的可审计人工智能（AI）框架。GeneKnow 将关键的证据操作（包括文献检索、段落选择、出处追踪和参考文献构建）与仅限于语义分析和文献合成的生成步骤分离。该框架支持多论文发现和单论文检查，同时...
 
+- [SPORE: Semantic-Aware Global Post-Training for Reusable Single-Cell Representations](http://arxiv.org/abs/2612.34783v1)
+  来源：arXiv | 日期：2026-12-21 | 主题：未命中主题
+  相关度：2.4 | 新颖度：1.0 | 综合：1.91
+  说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
+
 - [Harnessing bacterial power and omics technologies for sustainable plastic waste biodegradation.](https://pubmed.ncbi.nlm.nih.gov/41793537/)
   来源：PubMed | 日期：2026-03-07 | 主题：pathogenomics
   相关度：2.7 | 新颖度：0.25 | 综合：1.843
@@ -28165,6 +28375,11 @@
 
 - [Bioactivity foundation model for hit identification and hit-to-lead optimization from sequence data](https://www.biorxiv.org/content/10.64898/2026.10.26.762100v2)
   来源：bioRxiv | 日期：2026-12-02 | 主题：未命中主题
+  相关度：1.7 | 新颖度：1.25 | 综合：1.542
+  说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
+
+- [Predictive performance is not enough to identify cancer biomarkers](https://www.medrxiv.org/content/10.64898/2026.12.18.26370845v1)
+  来源：medRxiv | 日期：2026-12-21 | 主题：未命中主题
   相关度：1.7 | 新颖度：1.25 | 综合：1.542
   说明：这篇工作更像方法创新，可能直接关联 metagenomics、long-read 或 pathogen identification 流程优化。
 
@@ -29703,7 +29918,6 @@
 - [ELITE: E3 Ligase Inference for Tissue specific Elimination: A LLM Based E3 Ligase Prediction System for Precise Targeted Protein Degradation](https://www.biorxiv.org/content/10.1101/2025.11.05.686884v10) | bioRxiv | 2026-09-29 | score=8.863
 - [MicrobeRT: A Framework and Suite of Fine-tuned Language Models for Genomic Sequences](https://www.biorxiv.org/content/10.64898/2026.11.03.763945v1) | bioRxiv | 2026-11-04 | score=8.863
 - [GeoEPred: A Multimodal Structure-Aware Geometric Deep Learning Framework for Gram-Negative Bacterial Secreted Effector Prediction with Sequence Semantics](https://www.biorxiv.org/content/10.64898/2026.05.18.725929v1) | bioRxiv | 2026-05-20 | score=8.775
-- [Sequora: Decoding biological sequences through agentic reasoning](https://www.biorxiv.org/content/10.64898/2026.12.18.774608v1) | bioRxiv | 2026-12-21 | score=8.688
 - [Identification and characterisation of bacterial pathogens through Large Language Model-assisted text mining](https://www.biorxiv.org/content/10.1101/2025.07.29.667369v2) | bioRxiv | 2026-09-09 | score=8.6
 - [Deep learning-guided identification of bacteriophage receptor-binding protein candidates for foodborne pathogen detection](https://www.biorxiv.org/content/10.64898/2026.08.03.742407v1) | bioRxiv | 2026-08-06 | score=8.512
 - [A protein language model for domain, functional site, and variant effect prediction](https://www.biorxiv.org/content/10.64898/2026.11.03.764008v1) | bioRxiv | 2026-11-05 | score=8.395
@@ -29819,6 +30033,7 @@
 - [Advancing AI Research Assistants with Expert-Involved Learning](http://arxiv.org/abs/2505.04638v5) | arXiv | 2025-05-03 | score=7.062
 - [AI-driven ionic liquid discovery with unified chemical intelligence](http://arxiv.org/abs/2511.11257v2) | arXiv | 2025-11-14 | score=7.062
 - [M$^3$KG-RAG: Multi-hop Multimodal Knowledge Graph-enhanced Retrieval-Augmented Generation](http://arxiv.org/abs/2512.20136v3) | arXiv | 2025-12-23 | score=7.062
+- [Retrieval-Augmented Multimodal Model for Fake News Detection](http://arxiv.org/abs/2604.18112v3) | arXiv | 2026-04-20 | score=7.062
 - [The Cost of Context: Mitigating Textual Bias in Multimodal Retrieval-Augmented Generation](http://arxiv.org/abs/2605.05594v1) | arXiv | 2026-05-07 | score=7.062
 - [TRACER: Verifiable Generative Provenance for Multimodal Tool-Using Agents](http://arxiv.org/abs/2605.09934v1) | arXiv | 2026-05-11 | score=7.062
 - [M2Note: Continual Evolution of Vision Language Models via Mistake Notebook Learning](http://arxiv.org/abs/2607.00685v2) | arXiv | 2026-07-01 | score=7.062
@@ -29827,6 +30042,7 @@
 - [Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges](http://arxiv.org/abs/2612.31362v1) | arXiv | 2026-12-18 | score=7.062
 - [S3C-LLM: Skill-Code Guided Agentic Language Models for Spectrum-to-Structure Elucidation](http://arxiv.org/abs/2608.30910v1) | arXiv | 2026-08-31 | score=7.04
 - [Hypergraph-Enhanced Evidence Selection for Long-Context Multimodal Document QA](http://arxiv.org/abs/2610.35542v1) | arXiv | 2026-10-26 | score=7.027
+- [Integrating protein sequence embeddings with structure via graph-based deep learning for single-residue property prediction](http://arxiv.org/abs/2502.17294v3) | arXiv | 2025-02-24 | score=7.01
 - [NeuroNarrator: A Generalist EEG-to-Text Foundation Model for Clinical Interpretation via Spectro-Spatial Grounding and Temporal State-Space Reasoning](https://www.biorxiv.org/content/10.64898/2026.03.07.707799v1) | bioRxiv | 2026-03-10 | score=7.01
 - [Efficient and Effective Internal Memory Retrieval for LLM-Based Healthcare Prediction](http://arxiv.org/abs/2604.07659v1) | arXiv | 2026-04-08 | score=7.01
 - [MethylCurate: Tool For Dataset Curation and Epigenetic Aging Clock Evaluation](https://www.biorxiv.org/content/10.64898/2026.05.11.723515v1) | bioRxiv | 2026-05-14 | score=7.01
@@ -29844,6 +30060,7 @@
 - [Multi-Scale Machine Learning for Antibody-Antigen Binding Affinity Prediction Using Deep Mutational Scanning and Structural Features](https://www.biorxiv.org/content/10.64898/2026.06.09.730151v1) | bioRxiv | 2026-06-23 | score=6.985
 - [GeoPep: A Geometry-Aware Masked Language Model for Protein-Peptide Binding Site Prediction.](https://pubmed.ncbi.nlm.nih.gov/42367058/) | PubMed | 2026-07-13 | score=6.938
 - [Modality-chain reasoning enables multimodal protein modelling and design](https://www.biorxiv.org/content/10.1101/2025.07.21.665832v3) | bioRxiv | 2026-08-18 | score=6.938
+- [Sequora: Decoding biological sequences through agentic reasoning](https://www.biorxiv.org/content/10.64898/2026.12.18.774608v1) | bioRxiv | 2026-12-21 | score=6.938
 - [From Hindsight to Foresight: Self-Encouraged Hindsight Distillation for Knowledge-based Visual Question Answering](http://arxiv.org/abs/2511.11132v3) | arXiv | 2025-11-14 | score=6.887
 - [MegaRAG: Multimodal Knowledge Graph-Based Retrieval Augmented Generation](http://arxiv.org/abs/2512.20626v2) | arXiv | 2025-11-26 | score=6.887
 - [AutoSAM: an Agentic Framework for Automating Input File Generation for the SAM Code with Multi-Modal Retrieval-Augmented Generation](http://arxiv.org/abs/2603.24736v1) | arXiv | 2026-03-25 | score=6.887
@@ -29876,16 +30093,16 @@
 - [VINTER: a generative vision-language model for annotating and interrogating spatial tissues](https://www.biorxiv.org/content/10.64898/2026.10.01.752251v1) | bioRxiv | 2026-10-08 | score=6.835
 - [Out-of-distribution audit and post-hoc calibration of the CellGemma single-cell foundation model](https://www.biorxiv.org/content/10.64898/2026.12.06.771668v1) | bioRxiv | 2026-12-08 | score=6.835
 - [RadXAI: Evidence-Grounded and Verifiable Reasoning for Medical VLMs Using Radiology Data](http://arxiv.org/abs/2612.14150v1) | arXiv | 2026-12-09 | score=6.835
-- [Teaching Large Language Models Spatial Intercellular Regulatory Relationships](http://arxiv.org/abs/2612.33516v1) | arXiv | 2026-12-20 | score=6.835
-- [Synthetic clinical text generated by large language models: A scoping review.](https://pubmed.ncbi.nlm.nih.gov/43223294/) | PubMed | 2026-12-21 | score=6.835
 - [A Large-Language-Model Supported Personalized Driving Framework for Lane Change in Highway Scenarios](http://arxiv.org/abs/2606.31483v1) | arXiv | 2026-06-30 | score=6.834
 - [KUPAS MASTER: Distilling the Tacit Expertise of Master Practitioners into Agent-Ready Experience Corpora](http://arxiv.org/abs/2609.37673v1) | arXiv | 2026-09-29 | score=6.812
+- [Mutation Testing for Assessing RAG Pipeline Reliability: The System Prompt as the Primary Grounding Mechanism](http://arxiv.org/abs/2612.37218v1) | arXiv | 2026-12-22 | score=6.812
 - [LLMsFold: Integrating Large Language Models and Biophysical Simulations for De Novo Drug Design](https://www.biorxiv.org/content/10.64898/2026.03.02.709055v2) | bioRxiv | 2026-09-18 | score=6.81
 - [AMix-2: Establishing Protein as a Native Modality in Large Language Models](http://arxiv.org/abs/2605.30963v1) | arXiv | 2026-05-29 | score=6.803
 - [Constraint-Aware Optimization for Robust Protein Stability Prediction](http://arxiv.org/abs/2606.08100v1) | arXiv | 2026-06-06 | score=6.803
 - [Poisoning the corpora of protein design systems during pre-training and retrieval](http://arxiv.org/abs/2610.21200v1) | arXiv | 2026-10-15 | score=6.803
 - [RadMultiBench: A Reproducible Dual-Task Benchmark Exposing the Limits of Pre-Trained Vision-Language Models Across Thoracic and Breast Imaging](https://www.biorxiv.org/content/10.64898/2026.11.04.764428v1) | bioRxiv | 2026-11-06 | score=6.803
 - [MisEdu-RAG: A Misconception-Aware Dual-Hypergraph RAG for Novice Math Teachers](http://arxiv.org/abs/2604.04036v1) | arXiv | 2026-04-05 | score=6.777
+- [HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering](http://arxiv.org/abs/2612.37492v1) | arXiv | 2026-12-22 | score=6.77
 - [From Norms to Indicators (N2I-RAG): An Agentic Retrieval-Augmented Generation Framework for Legal Indicator Computation](http://arxiv.org/abs/2605.26926v1) | arXiv | 2026-05-26 | score=6.764
 - [Causal Prediction of TP53 Variant Pathogenicity Using a Perturbation-Informed Protein Language Model.](https://pubmed.ncbi.nlm.nih.gov/41955512/) | PubMed | 2026-04-09 | score=6.763
 - [A comprehensive study on Salmonella enterica serovar Richmond in farmed fish Pangasianodon hypophthalmus: insights into zoonotic potential, virulence and antimicrobial resistance.](https://pubmed.ncbi.nlm.nih.gov/42165977/) | PubMed | 2026-05-21 | score=6.763
@@ -29932,7 +30149,6 @@
 - [In Other Words: Learning When to Trust Generated Protein Function Descriptions](https://www.biorxiv.org/content/10.64898/2026.10.15.757758v1) | bioRxiv | 2026-10-20 | score=6.66
 - [Asking the Data: Conversational Interrogation of LC-MS/MS Proteomics Data Sets with an LLM Agent](https://www.biorxiv.org/content/10.64898/2026.10.22.760949v1) | bioRxiv | 2026-10-27 | score=6.66
 - [AR-RRG: Anatomy-Guided Retrieval-Driven Radiology Report Generation](http://arxiv.org/abs/2611.01529v1) | arXiv | 2026-11-01 | score=6.66
-- [Generative AI models imprint signatures on protein sequences](https://www.biorxiv.org/content/10.64898/2026.12.18.774794v1) | bioRxiv | 2026-12-21 | score=6.66
 - [SemVac: A Semantic Vaccinology Paradigm Powered by LLMs for Antigen Discovery](https://www.biorxiv.org/content/10.64898/2026.07.13.737696v2) | bioRxiv | 2026-09-15 | score=6.645
 - [Toward a universal foundation model for graph-structured data](http://arxiv.org/abs/2604.06391v1) | arXiv | 2026-04-07 | score=6.643
 - [Decoding Prokaryotic Whole Genomes with a Product-Contextualized Large Language Model](https://www.biorxiv.org/content/10.64898/2025.12.03.692003v2) | bioRxiv | 2026-08-09 | score=6.643
@@ -29941,6 +30157,7 @@
 - [SeekRBP: Leveraging Sequence-Structure Integration with Reinforcement Learning for Receptor-Binding Protein Identification](http://arxiv.org/abs/2603.04748v4) | arXiv | 2026-03-05 | score=6.627
 - [BioMed-Agent-RL: A Meta Learning, All You Need for Biomedical Applications](http://arxiv.org/abs/2608.21864v1) | arXiv | 2026-08-22 | score=6.627
 - [Language as the Interface: Foundation-Model Contrastive Learning Links Transcriptomes and Electrophysiology](http://arxiv.org/abs/2609.37024v2) | arXiv | 2026-09-29 | score=6.627
+- [Probabilistic Output-Space Multimodal Alignment for Biological Foundation Models](http://arxiv.org/abs/2611.40569v2) | arXiv | 2026-11-30 | score=6.627
 - [Analyzing performance of Retrieval Augmented Generation models for Question Answering Tasks](http://arxiv.org/abs/2610.20419v1) | arXiv | 2026-10-14 | score=6.616
 - [TabAgent: Distilling LLM Agent Components into Cheap Classifiers](http://arxiv.org/abs/2602.16429v2) | arXiv | 2026-02-18 | score=6.603
 - [LLM4Log: A Systematic Review of Large Language Model-based Log Analysis](http://arxiv.org/abs/2604.16359v2) | arXiv | 2026-03-18 | score=6.603
@@ -29954,6 +30171,7 @@
 - [EduGuard: A Safe RAG-Based LLM Tutor for Programming Education](http://arxiv.org/abs/2607.15738v1) | arXiv | 2026-07-17 | score=6.603
 - [PICopilot: An LLM-based Agentic Framework for Assisting Photonic Integrated Circuit Design via Script Generation](http://arxiv.org/abs/2608.01791v2) | arXiv | 2026-08-03 | score=6.603
 - [Trustworthy RAG: An Evaluation Agent for Detecting Misinformation and Knowledge Poisoning in Generative AI Systems](http://arxiv.org/abs/2608.21095v1) | arXiv | 2026-08-21 | score=6.603
+- [The Art of Multi-Modal RAG Search in Vector-Relational Databases: a Systematic Evaluation](http://arxiv.org/abs/2612.35915v1) | arXiv | 2026-12-21 | score=6.603
 - [Computational Characterization of Pathogenic LMNA Missense Variants: Structural Instability, Altered Binding, and Conformational Dynamics.](https://pubmed.ncbi.nlm.nih.gov/42657169/) | PubMed | 2026-01-01 | score=6.588
 - [Predicting Influenza Virus Host Tropism and Zoonotic Spillover Risk from Protein Sequences](https://www.biorxiv.org/content/10.64898/2026.05.21.726772v1) | bioRxiv | 2026-05-24 | score=6.588
 - [Beyond Blood Cultures and Echocardiography: Emerging Diagnostics for Infective Endocarditis.](https://pubmed.ncbi.nlm.nih.gov/42951945/) | PubMed | 2026-10-29 | score=6.588
@@ -30050,6 +30268,7 @@
 - [Large Language Models: A Plain-Language Overview for Engineers](http://arxiv.org/abs/2610.34585v1) | arXiv | 2026-10-25 | score=6.428
 - [An AI Connector for Skyline Using the Model Context Protocol](https://www.biorxiv.org/content/10.64898/2026.11.26.769389v1) | bioRxiv | 2026-12-01 | score=6.428
 - [EduRAG: A Retrieval-Augmented Chatbot for Open Educational Resource Discovery](http://arxiv.org/abs/2612.09422v1) | arXiv | 2026-12-06 | score=6.428
+- [Agentic vs Conventional Retrieval-Augmented Generation for Recommending Support Resources in Cancer Navigation](https://www.medrxiv.org/content/10.64898/2026.12.21.26371203v1) | medRxiv | 2026-12-22 | score=6.428
 - [OmicSync: Reliability-Aware Spatial Multi-Omics Clustering with Evidence-Constrained LLM Reasoning](http://arxiv.org/abs/2608.22785v1) | arXiv | 2026-08-24 | score=6.404
 - [Uncoded Clinical Features from Multilingual Electronic Health Records in Catalonia: Development and Validation Study](https://www.medrxiv.org/content/10.64898/2026.09.16.26363030v1) | medRxiv | 2026-09-22 | score=6.4
 - [MASS-RAG: Multi-Agent Synthesis Retrieval-Augmented Generation](http://arxiv.org/abs/2604.18509v1) | arXiv | 2026-04-20 | score=6.385
@@ -30075,6 +30294,7 @@
 - [Digital Twin-Assisted Mapping of ICS Telemetry to ATT&CK for ICS with Evidence-Driven Dependency Reasoning](http://arxiv.org/abs/2610.02955v1) | arXiv | 2026-10-02 | score=6.36
 - [MAP4CS: A Multi-dimensional Data Pruning Framework for Efficient Code Retriever Fine-tuning](http://arxiv.org/abs/2610.11727v2) | arXiv | 2026-10-08 | score=6.36
 - [DE-Rigor-Agent: An Agentic Workflow for Assumption-Aware Differential Expression Analysis of Bulk RNA-seq Data](https://www.biorxiv.org/content/10.64898/2026.11.09.765522v1) | bioRxiv | 2026-11-11 | score=6.36
+- [Geometric Deep Learning for Molecular Modelling and Design](http://arxiv.org/abs/2612.35952v1) | arXiv | 2026-12-21 | score=6.36
 - [Understanding and Optimizing Multi-Stage AI Inference Pipelines](http://arxiv.org/abs/2504.09775v5) | arXiv | 2025-04-14 | score=6.357
 - [Do LLMs Understand Collaborative Signals? Diagnosis and Repair](http://arxiv.org/abs/2505.20730v4) | arXiv | 2025-05-27 | score=6.357
 - [Advanced Applications of Generative AI in Actuarial Science: Case Studies Beyond ChatGPT](http://arxiv.org/abs/2506.18942v2) | arXiv | 2025-06-22 | score=6.357
@@ -30170,8 +30390,6 @@
 - [Guiding AAV capsid library design without new viability data](https://www.biorxiv.org/content/10.64898/2026.06.11.731521v2) | bioRxiv | 2026-12-13 | score=6.292
 - [PathwaySeeker: Evidence-Grounded AI Reasoning over Organism-Specific Metabolic Networks](https://www.biorxiv.org/content/10.64898/2026.04.14.718256v2) | bioRxiv | 2026-12-15 | score=6.292
 - [Protein language model enables metagenomic-scale reconstruction of viral structural evolution](https://www.biorxiv.org/content/10.64898/2026.12.16.774483v1) | bioRxiv | 2026-12-17 | score=6.292
-- [Interpretable classifiers teach a small language model to predict context-dependent perturbation response](http://arxiv.org/abs/2612.33432v1) | arXiv | 2026-12-20 | score=6.292
-- [Annotation overlap and publication-level dependence in rare-disease gene-prioritisation benchmarks: an evaluation framework applied to a retrieval-augmented language-model system](http://arxiv.org/abs/2612.33757v1) | arXiv | 2026-12-20 | score=6.292
 - [Graph2Idea:Retrieval-Augmented Scientific Idea Generation with Graph-Structured Contexts](http://arxiv.org/abs/2606.09105v1) | arXiv | 2026-06-08 | score=6.283
 - [Is manual software optimization a thing of the past?](http://arxiv.org/abs/2609.37849v1) | arXiv | 2026-09-29 | score=6.279
 - [Automated Clinical Summary Generation from interRAI Assessments Using Large Language Models: A Multi-Method Evaluation of Quality, Safety, and Equity](http://arxiv.org/abs/2612.34436v1) | arXiv | 2026-12-21 | score=6.264
@@ -30234,6 +30452,7 @@
 - [GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution](http://arxiv.org/abs/2612.00323v1) | arXiv | 2026-11-30 | score=6.185
 - [Hypergraph Reasoning and Clustering-based Aspect Enhancement for Explainable Recommendation](http://arxiv.org/abs/2612.03416v1) | arXiv | 2026-12-02 | score=6.185
 - [ReGenSQL: A Hybrid Query Rewrite Framework with Genetic Improvement and Large Language Models](http://arxiv.org/abs/2612.04539v1) | arXiv | 2026-12-02 | score=6.185
+- [OrcheQ: A Multi-Agent Orchestrated System for Quantum Circuit Code Generation, Optimization, and Verification](http://arxiv.org/abs/2612.35827v1) | arXiv | 2026-12-21 | score=6.185
 - [RNA-binding proteins in aging and age-related diseases: roles, mechanisms, and a large language model analysis.](https://pubmed.ncbi.nlm.nih.gov/42322462/) | PubMed | 2026-06-20 | score=6.178
 - [Precision Grounding: augmenting large language models with evidence-based databases for trustworthy genetic variant summarization.](https://pubmed.ncbi.nlm.nih.gov/41950627/) | PubMed | 2026-07-01 | score=6.178
 - [Ruling Out to Rule In: Contrastive Hypothesis Retrieval for Medical Question Answering](http://arxiv.org/abs/2604.04593v1) | arXiv | 2026-04-06 | score=6.177
@@ -30364,7 +30583,7 @@
 - [AI agents can edit a simulated biological brain connectome](https://www.biorxiv.org/content/10.64898/2026.12.08.772413v1) | bioRxiv | 2026-12-14 | score=6.01
 - [ROOTS: Reasoning Over Ontological Triples for Summarization of Entity-based Curation Activity for the Comparative Toxicogenomics Database](https://www.biorxiv.org/content/10.64898/2026.12.11.772282v1) | bioRxiv | 2026-12-18 | score=6.01
 - [SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits](http://arxiv.org/abs/2612.30548v1) | arXiv | 2026-12-18 | score=6.01
-- [Use of Evidence-Based Learning Strategies in General and Large Language Model-Assisted Study Among Medical Students: A Cross-Sectional Survey Study](https://www.medrxiv.org/content/10.64898/2026.12.20.26371056v1) | medRxiv | 2026-12-21 | score=6.01
+- [Averaging, Not Adding: A Second Relevant Passage Can Lower an LLM Reader's Odds](http://arxiv.org/abs/2612.36181v1) | arXiv | 2026-12-22 | score=6.01
 - [PassiveQA: A Three-Action Framework for Epistemically Calibrated Question Answering via Supervised Finetuning](http://arxiv.org/abs/2604.04565v1) | arXiv | 2026-04-06 | score=5.992
 - [CoMPASS: Collaborative Molecular Property Prediction via Adaptive Small-Large Model Synergy](http://arxiv.org/abs/2608.30674v1) | arXiv | 2026-08-31 | score=5.992
 - [Learning the Language of the Microbiome with Transformers](https://www.biorxiv.org/content/10.64898/2026.05.02.722381v4) | bioRxiv | 2026-09-10 | score=5.992
@@ -30413,7 +30632,6 @@
 - [SARA: Spatially-Aware Relation Alignment with Dynamic Scope Control for Retrieval-Augmented Medical Vision-Language Models](http://arxiv.org/abs/2612.09014v1) | arXiv | 2026-12-05 | score=5.925
 - [Translating Virtual Cells into Drug Discovery: A Regulatory-Program-Based Cell State Language for Target Identification and Intervention Planning](https://www.biorxiv.org/content/10.64898/2026.12.02.770721v3) | bioRxiv | 2026-12-17 | score=5.925
 - [State-Space, Attention or Hybrid? PRIMA: A Family of Foundation Models for Protein-Protein Interactions](http://arxiv.org/abs/2612.31051v1) | arXiv | 2026-12-18 | score=5.925
-- [Critical evaluation of foundation models for protein discovery](https://www.biorxiv.org/content/10.64898/2026.04.26.720921v2) | bioRxiv | 2026-12-20 | score=5.925
 - [Exploring Knowledge Conflicts for Faithful LLM Reasoning: Benchmark and Method](http://arxiv.org/abs/2604.11209v1) | arXiv | 2026-04-13 | score=5.923
 - [scRNA-seq and genomics analyses reveal key mechanisms of inverted papilloma-associated sinonasal squamous cell carcinoma malignant transformation](https://www.biorxiv.org/content/10.64898/2026.06.01.729345v1) | bioRxiv | 2026-06-04 | score=5.912
 - [Evaluating genomic surveillance methods for Shigella sonnei in a high-income setting.](https://pubmed.ncbi.nlm.nih.gov/43123630/) | PubMed | 2026-12-01 | score=5.912
@@ -30422,6 +30640,7 @@
 - [Reproducibility of AI-generated antibiotic recommendations in standardised clinical scenarios: A proof-of-concept experimental study.](https://pubmed.ncbi.nlm.nih.gov/42285312/) | PubMed | 2026-10-01 | score=5.885
 - [OmniK: Prediction of Lysine Post-Translational Modification States and Analysis of Cross-Talk Candidates Based on Multimodal Deep Learning](https://www.biorxiv.org/content/10.64898/2026.12.02.770747v1) | bioRxiv | 2026-12-02 | score=5.88
 - [Optimizing LLM Prompt Engineering with DSPy Based Declarative Learning](http://arxiv.org/abs/2604.04869v1) | arXiv | 2026-04-06 | score=5.88
+- [Code Review Comment Smells: Bridging Context-Aware LLM Classification and Practitioner Perspectives](http://arxiv.org/abs/2612.37066v1) | arXiv | 2026-12-22 | score=5.856
 - [Multimodal Structural and Regulatory Architecture of Coding and Non-Coding Variants Across the Orofacial Clefting TP63-IRF6-GRHL3 Network](https://www.biorxiv.org/content/10.64898/2026.11.17.767356v1) | bioRxiv | 2026-11-18 | score=5.848
 - [Bridging Semantic Gaps in RAG through Generated Context Knowledge Fusion](http://arxiv.org/abs/2609.37171v1) | arXiv | 2026-09-29 | score=5.838
 - [Think Before You Drive: World Model-Inspired Multimodal Grounding for Autonomous Vehicles](http://arxiv.org/abs/2512.03454v3) | arXiv | 2025-12-03 | score=5.835
@@ -30429,6 +30648,7 @@
 - [NEURA: A proof-carrying framework for hallucination-resistant neuroimaging automation](https://www.biorxiv.org/content/10.64898/2026.04.27.721217v2) | bioRxiv | 2026-05-21 | score=5.835
 - [Stellar: Scalable Multimodal Document Retrieval for Natural Language Queries](http://arxiv.org/abs/2606.19960v1) | arXiv | 2026-06-18 | score=5.835
 - [MicroCLIP: Connecting Text and Microscopy Images via Contrastive Language--Image Pretraining](http://arxiv.org/abs/2610.17866v1) | arXiv | 2026-10-13 | score=5.835
+- [ExecDroid: A State-Aware Compilation and Execution Framework for Efficient Mobile Automation](http://arxiv.org/abs/2612.36465v1) | arXiv | 2026-12-22 | score=5.834
 - [ViSAR: Training-Free Adaptive-$k$ Retrieval for Visual Document Question Answering](http://arxiv.org/abs/2609.02486v1) | arXiv | 2026-09-02 | score=5.828
 - [Lighting the Way for BRIGHT: Reproducible Baselines with Anserini, Pyserini, and RankLLM](http://arxiv.org/abs/2509.02558v2) | arXiv | 2025-09-02 | score=5.818
 - [Benchmarking Bengali Dialectal Bias: A Multi-Stage Framework Integrating RAG-Based Translation and Human-Augmented RLAIF](http://arxiv.org/abs/2603.21359v1) | arXiv | 2026-03-22 | score=5.818
@@ -30566,6 +30786,7 @@
 - [Fine-Tuning Large Language Models for Relation Extraction within a Retrieval-Augmented Generation Framework](http://arxiv.org/abs/2406.14745v3) | arXiv | 2024-06-20 | score=5.643
 - [Knowledge Graph-based Retrieval-Augmented Generation for Schema Matching](http://arxiv.org/abs/2501.08686v2) | arXiv | 2025-01-15 | score=5.643
 - [Unleashing the Power of LLMs in Dense Retrieval with Query Likelihood Modeling](http://arxiv.org/abs/2504.05216v4) | arXiv | 2025-04-07 | score=5.643
+- [Bye-bye, Bluebook? Automating Legal Drudgery With AI-Augmented Rule Following](http://arxiv.org/abs/2505.02763v3) | arXiv | 2025-05-05 | score=5.643
 - [Advancing Multi-Agent RAG Systems with Minimalist Reinforcement Learning](http://arxiv.org/abs/2505.17086v4) | arXiv | 2025-05-20 | score=5.643
 - [Faithfulness-Aware Uncertainty Quantification for Fact-Checking the Output of Retrieval Augmented Generation](http://arxiv.org/abs/2505.21072v4) | arXiv | 2025-05-27 | score=5.643
 - [ProRank: Prompt Warmup via Reinforcement Learning for Small Language Models Reranking](http://arxiv.org/abs/2506.03487v2) | arXiv | 2025-06-04 | score=5.643
@@ -30671,7 +30892,8 @@
 - [Localizing Hallucinations:Weakly Supervised Spatio-Temporal Uncertainty Quantification in LLM Activations](http://arxiv.org/abs/2612.09359v1) | arXiv | 2026-12-06 | score=5.643
 - [HeveaDB V2: An Integrated Multi-omics Database for Rubber Tree with HeveaMind-Powered Intelligence](https://www.biorxiv.org/content/10.64898/2026.12.05.771561v1) | bioRxiv | 2026-12-08 | score=5.643
 - [Retrieval-Augmented Modular Prompt Tuning for Low-Resource Data-to-Text Generation](http://arxiv.org/abs/2612.30538v1) | arXiv | 2026-12-18 | score=5.643
-- [Beyond final answer accuracy: how supervised fine-tuning and reinforcement learning shape biological reasoning in LLMs](https://www.biorxiv.org/content/10.64898/2026.12.19.775421v1) | bioRxiv | 2026-12-21 | score=5.643
+- [STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models](http://arxiv.org/abs/2612.35226v1) | arXiv | 2026-12-21 | score=5.643
+- [A customizable LLM-based method for generating synthetic longitudinal Dutch general practice records](https://www.medrxiv.org/content/10.64898/2026.12.22.26370742v1) | medRxiv | 2026-12-22 | score=5.643
 - [Training-Free Test-Time Contrastive Learning for Large Language Models](http://arxiv.org/abs/2604.13552v1) | arXiv | 2026-04-15 | score=5.618
 - [MyeGPT: an AI agent for Multiple Myeloma](https://www.medrxiv.org/content/10.64898/2026.05.14.26353252v5) | medRxiv | 2026-06-14 | score=5.607
 - [MolSafeEval: A Benchmark for Uncovering Safety Risks in AI-Generated Molecules](http://arxiv.org/abs/2607.00464v1) | arXiv | 2026-07-01 | score=5.607
@@ -30745,7 +30967,7 @@
 - [Designing de-novo proteins with low host-cell toxicity through protein language model screening](https://www.biorxiv.org/content/10.64898/2026.12.04.771467v1) | bioRxiv | 2026-12-08 | score=5.575
 - [Composition Without Grammar: Next-Token Models Miss Regulatory Structure in Bacterial DNA](https://www.biorxiv.org/content/10.64898/2026.12.07.771825v1) | bioRxiv | 2026-12-10 | score=5.575
 - [Protein language models and early sampling reveal lineage-specific gene families in mayfly gill regeneration](https://www.biorxiv.org/content/10.64898/2026.12.09.772648v1) | bioRxiv | 2026-12-11 | score=5.575
-- [Closed-end gene prediction generates antisense shadow candidates in the human gut microbiome protein catalog](https://www.biorxiv.org/content/10.64898/2026.12.18.775322v1) | bioRxiv | 2026-12-21 | score=5.575
+- [Generating Antigen-specific and Functional T-cell Receptors Conditioned on Single-cell Transcriptome.](https://pubmed.ncbi.nlm.nih.gov/43224612/) | PubMed | 2026-12-21 | score=5.575
 - [Knowledge Capsules: Structured Nonparametric Memory Units for LLMs](http://arxiv.org/abs/2604.20487v1) | arXiv | 2026-04-22 | score=5.569
 - [DeepSeMS: revealing the hidden biosynthetic potential of the global ocean microbiome with a large language model.](https://pubmed.ncbi.nlm.nih.gov/42062603/) | PubMed | 2026-04-30 | score=5.56
 - [Multi-Modal LLM based Image Captioning in ICT: Bridging the Gap Between General and Industry Domain](http://arxiv.org/abs/2601.09298v2) | arXiv | 2026-01-14 | score=5.555
@@ -30790,6 +31012,7 @@
 - [Potential for Enhanced Learning in Machine Learning Classes by Using Wiki LLM Indexing](http://arxiv.org/abs/2609.25303v1) | arXiv | 2026-09-21 | score=5.485
 - [Integrating Large Language Models with Decentralized Robotic Control for Complex Manipulation in Healthcare Environments](http://arxiv.org/abs/2612.26796v1) | arXiv | 2026-12-16 | score=5.485
 - [BadRAG: Identifying Vulnerabilities in Retrieval Augmented Generation of Large Language Models](http://arxiv.org/abs/2406.00083v3) | arXiv | 2024-06-03 | score=5.468
+- [ReDeEP: Detecting Hallucination in Retrieval-Augmented Generation via Mechanistic Interpretability](http://arxiv.org/abs/2410.11414v3) | arXiv | 2024-10-15 | score=5.468
 - [ArchRAG: Attributed Community-based Hierarchical Retrieval-Augmented Generation](http://arxiv.org/abs/2502.09891v4) | arXiv | 2025-02-14 | score=5.468
 - [TeleRAG: Efficient Retrieval-Augmented Generation Inference with Lookahead Retrieval](http://arxiv.org/abs/2502.20969v4) | arXiv | 2025-02-28 | score=5.468
 - [One Shot Dominance: Knowledge Poisoning Attack on Retrieval-Augmented Generation Systems](http://arxiv.org/abs/2505.11548v4) | arXiv | 2025-05-15 | score=5.468
@@ -30914,6 +31137,7 @@
 - [Predicting Immune Biomarkers with MultiModal Mixture-of-Expert Pathology Foundation Models Empowers Precision Oncology](http://arxiv.org/abs/2606.18123v2) | arXiv | 2026-06-16 | score=5.43
 - [From Node2Vec to GPT-based GraphRAG: scientific impact prediction across graph and language models](http://arxiv.org/abs/2605.18410v1) | arXiv | 2026-05-18 | score=5.429
 - [Detecting Contextual Hallucinations by Pooling and Probing Attention-Head Outputs](http://arxiv.org/abs/2612.34434v1) | arXiv | 2026-12-21 | score=5.422
+- [Recursive Label-Driven Retrieval for Multi-Hop Question Answering](http://arxiv.org/abs/2612.37322v1) | arXiv | 2026-12-22 | score=5.422
 - [MedSAM3: Delving into Segment Anything with Medical Concepts](http://arxiv.org/abs/2511.19046v2) | arXiv | 2025-11-24 | score=5.42
 - [Multimodal survival analysis of glioblastoma using whole-slide histopathology, gene expression, clinical variables and language-model-derived mutation features.](https://pubmed.ncbi.nlm.nih.gov/42014603/) | PubMed | 2026-04-21 | score=5.42
 - [Language-dependent diagnostic safety of medical AI systems: a cross-lingual benchmarking and prospective clinical study](https://www.medrxiv.org/content/10.64898/2026.05.19.26353490v1) | medRxiv | 2026-05-21 | score=5.42
@@ -31008,6 +31232,7 @@
 - [Deciphering the Biological Function of Tandem Mass Spectra Using a Dual-Modal Metabolite Language Model](https://www.biorxiv.org/content/10.64898/2026.11.16.766993v1) | bioRxiv | 2026-11-17 | score=5.275
 - [Agentic AI for Historical Data Extraction: A Paradigm Shift in Herbarium Specimen Digitization](https://www.biorxiv.org/content/10.64898/2026.12.08.772182v1) | bioRxiv | 2026-12-10 | score=5.275
 - [Agentic Proofreading for Live-Cell Microscopy Tracking](http://arxiv.org/abs/2612.30657v1) | arXiv | 2026-12-18 | score=5.275
+- [GubRAG: Graph-Unified Bridge for Retrieval-Augmented Generation in Process Industry Settings](http://arxiv.org/abs/2612.36676v1) | arXiv | 2026-12-22 | score=5.264
 - [ANCHOR: Abductive Network Construction with Hierarchical Orchestration for Reliable Probability Inference in Large Language Models](http://arxiv.org/abs/2605.10328v1) | arXiv | 2026-05-11 | score=5.261
 - [A Foundation Model for Intensive Care: Unlocking Generalization across Tasks and Domains at Scale](https://www.medrxiv.org/content/10.1101/2025.07.25.25331635v2) | medRxiv | 2026-04-02 | score=5.26
 - [Retrieve, Then Classify: Corpus-Grounded Automation of Clinical Value Set Authoring](http://arxiv.org/abs/2604.14616v1) | arXiv | 2026-04-16 | score=5.26
@@ -31087,6 +31312,7 @@
 - [When RAG Meets Query Planning: Logical Query Trees for Resolving Exploratory Reasoning Problems](http://arxiv.org/abs/2607.00508v1) | arXiv | 2026-07-01 | score=5.194
 - [HGP-Mamba: Integrating Histology and Generated Protein Features for Mamba-based Multimodal Survival Risk Prediction](http://arxiv.org/abs/2603.16421v1) | arXiv | 2026-03-17 | score=5.188
 - [Route Before Retrieve: Activating Latent Routing Abilities of LLMs for RAG vs. Long-Context Selection](http://arxiv.org/abs/2605.10235v1) | arXiv | 2026-05-11 | score=5.181
+- [VERA: Verified Evidence Retrieval and Alignment for RAG-based Vulnerability Detection](http://arxiv.org/abs/2612.36500v1) | arXiv | 2026-12-22 | score=5.152
 - [When Machine Unlearning Meets Retrieval-Augmented Generation (RAG): Keep Secret or Forget Knowledge?](http://arxiv.org/abs/2410.15267v3) | arXiv | 2024-10-20 | score=5.138
 - [Discrete Tokenization for Multimodal LLMs: A Comprehensive Survey](http://arxiv.org/abs/2507.22920v2) | arXiv | 2025-07-21 | score=5.138
 - [SMA: Who Said That? Auditing Membership Leakage in Semi-Black-box RAG Controlling](http://arxiv.org/abs/2508.09105v3) | arXiv | 2025-08-12 | score=5.138
@@ -31189,6 +31415,7 @@
 - [GRASP: GRanularity-Aware Search Policy for Agentic RAG](http://arxiv.org/abs/2607.10463v1) | arXiv | 2026-07-11 | score=5.1
 - [Using large language models for enhancing accessibility for Monte Carlo photon transport simulations and beyond](https://www.biorxiv.org/content/10.64898/2026.07.20.738933v1) | bioRxiv | 2026-07-21 | score=5.1
 - [RAGuard: A Layered Defense Framework for Retrieval-Augmented Generation Systems Against Data Poisoning](http://arxiv.org/abs/2607.26339v1) | arXiv | 2026-07-28 | score=5.1
+- [VESTIGE: A Knowledge-Guided Masking Strategy for Corruption-Aware Fine-Tuning of Genomic Transformers, Validated on Ancient DNA Reconstruction](http://arxiv.org/abs/2607.27712v2) | arXiv | 2026-07-30 | score=5.1
 - [GoldenRetriever: Non-Interactive Homomorphic Encrypted Retrieval for Privacy-Preserving RAG](http://arxiv.org/abs/2607.29019v1) | arXiv | 2026-07-31 | score=5.1
 - [FLARE: Few-shot Learning-based Adaptive Reflective Engine](http://arxiv.org/abs/2608.02919v1) | arXiv | 2026-08-03 | score=5.1
 - [When Context Bites: Detecting RAG Poisoning via Document-Level Attention Collapse](http://arxiv.org/abs/2608.06947v1) | arXiv | 2026-08-07 | score=5.1
@@ -31232,7 +31459,8 @@
 - [Benchmarking Small Language Models for Legal Retrieval-Augmented Generation: Structural Validity, Citation Compliance, and Inference Efficiency](http://arxiv.org/abs/2612.01130v1) | arXiv | 2026-12-01 | score=5.1
 - [A Neuro-Symbolic Framework for Knowledge Graph Construction from Text](http://arxiv.org/abs/2612.04731v1) | arXiv | 2026-12-02 | score=5.1
 - [BioScout: Agentic Evidence Navigation for Biomedical Knowledge Graph Link Prediction](http://arxiv.org/abs/2612.20542v1) | arXiv | 2026-12-13 | score=5.1
-- [Pipette: A Self-Checking Query Language for LLM Agents -- Learned from One Page, Trained into a 4B Model](http://arxiv.org/abs/2612.33805v1) | arXiv | 2026-12-21 | score=5.1
+- [From Data to Physics to Emergence: A Three-Tier Taxonomy of Artificial Intelligence](http://arxiv.org/abs/2612.34982v1) | arXiv | 2026-12-21 | score=5.1
+- [SPAR: Selective and Proactive RAG for Low-Latency Streaming SpeechLLMs](http://arxiv.org/abs/2612.35317v1) | arXiv | 2026-12-21 | score=5.1
 - [Comparative analysis of mitochondrial proteomes across the tree of life.](https://pubmed.ncbi.nlm.nih.gov/42822426/) | PubMed | 2026-10-01 | score=5.093
 - [The United States CADASIL Consortium: Baseline Findings from a Natural History Study](https://www.medrxiv.org/content/10.64898/2026.09.20.26363512v1) | medRxiv | 2026-09-22 | score=5.088
 - [Improving Factuality of 3D Brain MRI Report Generation with Paired Image-domain Retrieval and Text-domain Augmentation](http://arxiv.org/abs/2411.15490v2) | arXiv | 2024-11-23 | score=5.085
@@ -31286,6 +31514,8 @@
 - [RadXAI: Evidence-Grounded and Verifiable Reasoning for Medical VLMs Using Radiology Data](http://arxiv.org/abs/2612.14150v2) | arXiv | 2026-12-09 | score=5.085
 - [Boltzmann Is All You Need](http://arxiv.org/abs/2612.22072v1) | arXiv | 2026-12-14 | score=5.085
 - [Family-Specific Protein Language Model Fine-Tuning Enables the Generation of Functional PET-Degrading Enzymes](https://www.biorxiv.org/content/10.64898/2026.12.01.769756v2) | bioRxiv | 2026-12-17 | score=5.085
+- [Teaching Large Language Models Spatial Intercellular Regulatory Relationships](http://arxiv.org/abs/2612.33516v1) | arXiv | 2026-12-20 | score=5.085
+- [Synthetic clinical text generated by large language models: A scoping review.](https://pubmed.ncbi.nlm.nih.gov/43223294/) | PubMed | 2026-12-21 | score=5.085
 - [scAnyOmics: Foundation-Model Distillation for Any-to-Any Completion of Multi-omics Virtual Cells](http://arxiv.org/abs/2610.41399v1) | arXiv | 2026-10-30 | score=5.08
 - [A multimodal foundation model for tissue proteomics and morphology in cancer](http://arxiv.org/abs/2611.31451v2) | arXiv | 2026-11-23 | score=5.08
 - [SARS-CoV-2 Nsp1 suppresses the canonical NF-κB pathway by promoting ubiquitin-dependent degradation of TAK1 kinase.](https://pubmed.ncbi.nlm.nih.gov/42081588/) | PubMed | 2026-05-04 | score=5.06
@@ -31433,6 +31663,7 @@
 - [Reranker Helps, but Not Enough: Towards Strong Poisoning Attacks Against Retrieval-Augmented Generation](http://arxiv.org/abs/2611.41116v1) | arXiv | 2026-11-30 | score=4.925
 - [Using GPT-5.1 to Automate the Generation of Lay Summaries for Cancer Publications: Human-centric Quantitative and Qualitative Evaluation](https://www.biorxiv.org/content/10.64898/2025.12.11.693290v2) | bioRxiv | 2026-12-09 | score=4.925
 - [Learning the Optimized Transformer Structure from Generalized Residual Constrained Training](http://arxiv.org/abs/2612.30579v1) | arXiv | 2026-12-18 | score=4.925
+- [When Retrieval Becomes Authority: Measuring and Mitigating Epistemic Drift in Retrieval-Augmented Generation](http://arxiv.org/abs/2612.34833v1) | arXiv | 2026-12-21 | score=4.925
 - [Resolving Complex Structural Variants in Undiagnosed Rare Movement Disorders via Multimodal Genomics and Multi-omics.](https://pubmed.ncbi.nlm.nih.gov/42421598/) | PubMed | 2026-07-09 | score=4.923
 - [Incorporating LLM Embeddings for Variation Across the Human Genome](http://arxiv.org/abs/2509.20702v3) | arXiv | 2025-09-25 | score=4.91
 - [Incorporating LLM Embeddings for Variation Across the Human Genome](http://arxiv.org/abs/2509.20702v2) | arXiv | 2025-09-25 | score=4.91
@@ -31498,6 +31729,7 @@
 - [Agentic Pipeline for Large-Scale Clinical Data Queries in Enterprise Electronic Health Records](https://www.medrxiv.org/content/10.64898/2026.11.05.26367378v2) | medRxiv | 2026-11-10 | score=4.91
 - [Applications of Fairness Training in Artificial Intelligence to Ophthalmic Disease Diagnosis using External Eye Photographs](https://www.medrxiv.org/content/10.64898/2026.11.08.26363489v1) | medRxiv | 2026-11-10 | score=4.91
 - [Thermodynamically Guided CRISPR Spacer Optimization: Strategy-Dependent Off-Target Trade-Offs.](https://pubmed.ncbi.nlm.nih.gov/43070968/) | PubMed | 2026-11-23 | score=4.91
+- [Generative AI models imprint signatures on protein sequences](https://www.biorxiv.org/content/10.64898/2026.12.18.774794v1) | bioRxiv | 2026-12-21 | score=4.91
 - [Advancing generative large language models toward discriminative performance in protein function prediction.](https://pubmed.ncbi.nlm.nih.gov/42169056/) | PubMed | 2026-05-21 | score=4.893
 - [TCellAlign: Cross-study T-cell Populations Alignment with Nomenclature-Guided Multi-Agent Workflow](http://arxiv.org/abs/2607.24093v2) | arXiv | 2026-07-27 | score=4.893
 - [TCellAlign: Cross-study T-cell Populations Alignment with Nomenclature-Guided Multi-Agent Workflow](http://arxiv.org/abs/2607.24093v1) | arXiv | 2026-07-27 | score=4.893
@@ -31865,6 +32097,8 @@
 - [RiboLoop: A parameter-efficient and interpretable RNA foundation Model](http://arxiv.org/abs/2612.12434v1) | arXiv | 2026-12-08 | score=4.542
 - [Iterative Value-Guided Tilting for Fine-Tuning Discrete Diffusion Models](http://arxiv.org/abs/2612.17203v1) | arXiv | 2026-12-10 | score=4.542
 - [Executable annotations of SAE features](http://arxiv.org/abs/2612.29416v1) | arXiv | 2026-12-17 | score=4.542
+- [Interpretable classifiers teach a small language model to predict context-dependent perturbation response](http://arxiv.org/abs/2612.33432v1) | arXiv | 2026-12-20 | score=4.542
+- [Annotation overlap and publication-level dependence in rare-disease gene-prioritisation benchmarks: an evaluation framework applied to a retrieval-augmented language-model system](http://arxiv.org/abs/2612.33757v1) | arXiv | 2026-12-20 | score=4.542
 - [A Multimodal Foundation Model of Spatial Transcriptomics and Histology for Biological Discovery and Clinical Prediction](http://arxiv.org/abs/2604.03630v1) | arXiv | 2026-04-04 | score=4.537
 - [SciForge: An AI-Native, Multimodal Workbench for Scientific Discovery](http://arxiv.org/abs/2607.16038v1) | arXiv | 2026-07-17 | score=4.537
 - [Population-scale drug target and variant prioritization with Varformer](https://www.biorxiv.org/content/10.64898/2026.10.16.759653v1) | bioRxiv | 2026-10-22 | score=4.537
@@ -32149,6 +32383,7 @@
 - [Agentic MLIR-to-QIR Translation with Dual-Backend Testing: A Hybrid Deterministic and LLM Approach](http://arxiv.org/abs/2611.25106v1) | arXiv | 2026-11-18 | score=4.26
 - [PERA: Polarity-Aware Example Retrieval-Augmented Framework for Peer Review Rebuttal Generation](http://arxiv.org/abs/2612.10478v1) | arXiv | 2026-12-07 | score=4.26
 - [Setting, Topic, Target, and Goal: Modeling Contextual Applicability for Preference Memory Retrieval in LLM Agents](http://arxiv.org/abs/2612.10557v1) | arXiv | 2026-12-07 | score=4.26
+- [Use of Evidence-Based Learning Strategies in General and Large Language Model-Assisted Study Among Medical Students: A Cross-Sectional Survey Study](https://www.medrxiv.org/content/10.64898/2026.12.20.26371056v1) | medRxiv | 2026-12-21 | score=4.26
 - [YAC: Bridging Natural Language and Interactive Visual Exploration with Generative AI for Biomedical Data Discovery](http://arxiv.org/abs/2509.19182v2) | arXiv | 2025-09-23 | score=4.255
 - [MetaPlate: Counterfactual-Guided RAG-LLM Tool for Personalized Food Recommendation and Hyperglycemia Prevention](http://arxiv.org/abs/2606.10120v1) | arXiv | 2026-06-08 | score=4.255
 - [MetaPlate: Counterfactual-Guided RAG-LLM Tool for Personalized Food Recommendation and Hyperglycemia Prevention](http://arxiv.org/abs/2606.10120v2) | arXiv | 2026-06-08 | score=4.255
@@ -32206,6 +32441,7 @@
 - [Evaluation of System One Models on Biomedical Texts](https://www.medrxiv.org/content/10.64898/2026.11.15.26368126v1) | medRxiv | 2026-11-17 | score=4.175
 - [Augmented Clinical Reasoning with a Graph-Based Systems Model of Health](https://www.medrxiv.org/content/10.64898/2026.12.03.26369578v1) | medRxiv | 2026-12-05 | score=4.175
 - [High-throughput mapping of kinase-substrate interactions with protein language models and phospho-PCA](https://www.biorxiv.org/content/10.64898/2026.10.26.762004v2) | bioRxiv | 2026-12-13 | score=4.175
+- [Critical evaluation of foundation models for protein discovery](https://www.biorxiv.org/content/10.64898/2026.04.26.720921v2) | bioRxiv | 2026-12-20 | score=4.175
 - [Evaluating Genomic Surveillance Methods for Shigella sonnei in a High-Income Setting](https://www.medrxiv.org/content/10.64898/2026.05.08.26352707v1) | medRxiv | 2026-05-12 | score=4.163
 - [Query Symbolically or Retrieve Semantically? A Dataset and Method for Semi-Structured Question Answering](http://arxiv.org/abs/2605.27164v1) | arXiv | 2026-05-26 | score=4.101
 - [XRAG: eXamining the Core -- Benchmarking Foundational Components in Advanced Retrieval-Augmented Generation](http://arxiv.org/abs/2412.15529v4) | arXiv | 2024-12-20 | score=4.068
@@ -32571,6 +32807,7 @@
 - [NeuroLens: An Evidence-Grounded, Self-Updating Retrieval-Augmented Generation Workbench for Parkinson's Disease Literature](http://arxiv.org/abs/2612.12791v1) | arXiv | 2026-12-08 | score=3.893
 - [Optimizing RAG Performance through Regime-Dependent Causal Modeling](http://arxiv.org/abs/2612.26285v1) | arXiv | 2026-12-16 | score=3.893
 - [Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation](http://arxiv.org/abs/2612.27440v1) | arXiv | 2026-12-16 | score=3.893
+- [Beyond final answer accuracy: how supervised fine-tuning and reinforcement learning shape biological reasoning in LLMs](https://www.biorxiv.org/content/10.64898/2026.12.19.775421v1) | bioRxiv | 2026-12-21 | score=3.893
 - [The Blueprints of Intelligence: A Functional-Topological Foundation for Perception and Representation](http://arxiv.org/abs/2512.05089v6) | arXiv | 2025-12-04 | score=3.887
 - [OMG-Agent: Toward Robust Missing Modality Generation with Decoupled Coarse-to-Fine Agentic Workflows](http://arxiv.org/abs/2602.04144v2) | arXiv | 2026-02-04 | score=3.887
 - [VimRAG: Navigating Massive Visual Context in Retrieval-Augmented Generation via Multimodal Memory Graph](http://arxiv.org/abs/2602.12735v2) | arXiv | 2026-02-13 | score=3.887
@@ -32734,6 +32971,7 @@
 - [PROPEL: Global Evolutionary Latents for Autoregressive Protein Language Models](http://arxiv.org/abs/2612.28043v1) | arXiv | 2026-12-17 | score=3.825
 - [Training Thermodynamic Language Models for Code by Semantic Mutational Learning](http://arxiv.org/abs/2612.29391v1) | arXiv | 2026-12-17 | score=3.825
 - [Evaluating large language models for clinical decision support in resource-constrained settings: protocol for a multicountry prospective observational platform study with a primary healthcare use case (silentMOOVE)](https://www.medrxiv.org/content/10.64898/2026.12.16.26370656v1) | medRxiv | 2026-12-18 | score=3.825
+- [Closed-end gene prediction generates antisense shadow candidates in the human gut microbiome protein catalog](https://www.biorxiv.org/content/10.64898/2026.12.18.775322v1) | bioRxiv | 2026-12-21 | score=3.825
 - [Good Rankings, Wrong Probabilities: A Calibration Audit of Multimodal Cancer Survival Models](http://arxiv.org/abs/2604.04239v1) | arXiv | 2026-04-05 | score=3.82
 - [Label-Space Mismatch Distorts Cross-Cohort Evaluation in Breast Cancer Molecular Subtyping](http://arxiv.org/abs/2610.24962v1) | arXiv | 2026-10-18 | score=3.82
 - [Dominance and natural suppression of bacterial plant pathogens across global soils.](https://pubmed.ncbi.nlm.nih.gov/41786734/) | PubMed | 2026-03-06 | score=3.765
@@ -33140,6 +33378,7 @@
 - [BadRoute: Content-Agnostic Backdoor Attacks on Vision-Language Retrieval-Augmented Generation](http://arxiv.org/abs/2612.16247v1) | arXiv | 2026-12-10 | score=3.35
 - [Large Language Models for Statistical Analysis in Electronic Health Record-Based Real-World Evidence Generation](https://www.medrxiv.org/content/10.64898/2026.12.11.26370269v1) | medRxiv | 2026-12-15 | score=3.35
 - [QMMR: Quantum-Inspired Redundancy Control for Retrieval-Augmented Generation](http://arxiv.org/abs/2612.28510v1) | arXiv | 2026-12-17 | score=3.35
+- [Pipette: A Self-Checking Query Language for LLM Agents -- Learned from One Page, Trained into a 4B Model](http://arxiv.org/abs/2612.33805v1) | arXiv | 2026-12-21 | score=3.35
 - [Empirical Evaluation of PDF Parsing and Chunking for Financial Question Answering with RAG](http://arxiv.org/abs/2604.12047v1) | arXiv | 2026-04-13 | score=3.345
 - [Agentic Graph Retrieval-Augmented Generation for Auditable Commercial Registry Analysis](http://arxiv.org/abs/2605.18770v3) | arXiv | 2026-04-15 | score=3.345
 - [Specification-Based Code-Text-Code Reengineering for LLM-Mediated Software Evolution](http://arxiv.org/abs/2605.25232v1) | arXiv | 2026-05-24 | score=3.345
@@ -33164,6 +33403,7 @@
 - [PM1: A Multimodal Foundation Model for Genomes, Phenotypes, and Images at Biobank Scale](http://arxiv.org/abs/2612.12226v1) | arXiv | 2026-12-08 | score=3.33
 - [Multimodal Oncology Agent for IDH1 Mutation Prediction in Diffuse Glioma.](https://pubmed.ncbi.nlm.nih.gov/43192024/) | PubMed | 2026-12-15 | score=3.33
 - [Systematic Profiling of Encoder Architectures and Multimodal Embeddings in Protein Foundation Models Reveals Data Set-Driven Separability Regimes in Prediction of Allosteric and Orthosteric Binding Sites.](https://pubmed.ncbi.nlm.nih.gov/43001926/) | PubMed | 2026-11-09 | score=3.298
+- [EmoWeave: Unified Affective Image Manipulation via Emotion-Aware Understanding and Generation](http://arxiv.org/abs/2612.36588v1) | arXiv | 2026-12-22 | score=3.282
 - [Artificial Intelligence in Food-Nutrition-Health Research: From Multimodal Data Integration to Precision Intervention.](https://pubmed.ncbi.nlm.nih.gov/42535509/) | PubMed | 2026-08-01 | score=3.275
 - [OPERA: Offline Policy-guided Expert Routing and Adaptation for Universal Biomedical Image Analysis](http://arxiv.org/abs/2607.25108v1) | arXiv | 2026-07-27 | score=3.202
 - [Intern-S2-Preview: Scientific Agentic Foundation Model](http://arxiv.org/abs/2608.13505v1) | arXiv | 2026-08-13 | score=3.202
@@ -33636,6 +33876,7 @@
 - [Unraveling Atherosclerosis through Multi-omics: Systematic Insights into the Unique Applications and Clinical Perspectives.](https://pubmed.ncbi.nlm.nih.gov/42149276/) | PubMed | 2026-05-18 | score=4.378
 - [Decoding viral evolution through integrative bioinformatics: From genomes to global health.](https://pubmed.ncbi.nlm.nih.gov/42035616/) | PubMed | 2026-07-01 | score=4.345
 - [Artificial intelligence in combating challenges in antimicrobial resistance: a narrative review.](https://pubmed.ncbi.nlm.nih.gov/41859321/) | PubMed | 2026-06-01 | score=4.26
+- [Drivers of Disease Emergence and Global Risk Mitigation in Shrimp Aquaculture: From Environmental to Governance Challenges.](https://pubmed.ncbi.nlm.nih.gov/43225405/) | PubMed | 2026-01-01 | score=4.242
 - [MAGI: Mechanistic Consequences of Genetic Variants via Genomic Foundation Models](https://www.biorxiv.org/content/10.64898/2026.05.31.729117v1) | bioRxiv | 2026-06-03 | score=4.22
 - [Genomint-GKG Fungus Edition: an integrative omics system built on a GFA Knowledge Graph to explore the diversity of whole annotated pangenomes](https://www.biorxiv.org/content/10.64898/2026.12.15.774339v1) | bioRxiv | 2026-12-17 | score=4.21
 - [Evaluating Genomic Surveillance Methods for Shigella sonnei in a High-Income Setting](https://www.medrxiv.org/content/10.64898/2026.05.08.26352707v1) | medRxiv | 2026-05-12 | score=4.163
@@ -33753,7 +33994,6 @@
 - [ELITE: E3 Ligase Inference for Tissue specific Elimination: A LLM Based E3 Ligase Prediction System for Precise Targeted Protein Degradation](https://www.biorxiv.org/content/10.1101/2025.11.05.686884v10) | bioRxiv | 2026-09-29 | score=8.863
 - [MicrobeRT: A Framework and Suite of Fine-tuned Language Models for Genomic Sequences](https://www.biorxiv.org/content/10.64898/2026.11.03.763945v1) | bioRxiv | 2026-11-04 | score=8.863
 - [GeoEPred: A Multimodal Structure-Aware Geometric Deep Learning Framework for Gram-Negative Bacterial Secreted Effector Prediction with Sequence Semantics](https://www.biorxiv.org/content/10.64898/2026.05.18.725929v1) | bioRxiv | 2026-05-20 | score=8.775
-- [Sequora: Decoding biological sequences through agentic reasoning](https://www.biorxiv.org/content/10.64898/2026.12.18.774608v1) | bioRxiv | 2026-12-21 | score=8.688
 - [Identification and characterisation of bacterial pathogens through Large Language Model-assisted text mining](https://www.biorxiv.org/content/10.1101/2025.07.29.667369v2) | bioRxiv | 2026-09-09 | score=8.6
 - [Deep learning-guided identification of bacteriophage receptor-binding protein candidates for foodborne pathogen detection](https://www.biorxiv.org/content/10.64898/2026.08.03.742407v1) | bioRxiv | 2026-08-06 | score=8.512
 - [A protein language model for domain, functional site, and variant effect prediction](https://www.biorxiv.org/content/10.64898/2026.11.03.764008v1) | bioRxiv | 2026-11-05 | score=8.395
@@ -33776,6 +34016,7 @@
 - [Towards automated development of computational biology methods](https://www.biorxiv.org/content/10.64898/2026.12.01.770660v1) | bioRxiv | 2026-12-02 | score=7.112
 - [Knowledge-Data-Driven Multimodal Fusion Framework for Pathogen-Category Classification in Pediatric Community-Acquired Pneumonia: Development and Validation Study.](https://pubmed.ncbi.nlm.nih.gov/43170401/) | PubMed | 2026-12-10 | score=7.095
 - [Multi-Scale Machine Learning for Antibody-Antigen Binding Affinity Prediction Using Deep Mutational Scanning and Structural Features](https://www.biorxiv.org/content/10.64898/2026.06.09.730151v1) | bioRxiv | 2026-06-23 | score=6.985
+- [Sequora: Decoding biological sequences through agentic reasoning](https://www.biorxiv.org/content/10.64898/2026.12.18.774608v1) | bioRxiv | 2026-12-21 | score=6.938
 - [VarDCL: A Multimodal PLM-Enhanced Framework for Missense Variant Effect Prediction via Self-distilled Contrastive Learning](https://www.biorxiv.org/content/10.64898/2026.03.13.711612v1) | bioRxiv | 2026-03-17 | score=6.85
 - [A moving target: non-stationary selection governs unsupervised prediction of viral fitness](https://www.biorxiv.org/content/10.64898/2026.09.17.752359v2) | bioRxiv | 2026-10-22 | score=6.85
 - [Language-guided domain adaptation improves protein sequence representations for antimicrobial resistance analysis](https://www.biorxiv.org/content/10.64898/2026.11.04.764426v3) | bioRxiv | 2026-11-16 | score=6.85
@@ -33864,7 +34105,6 @@
 - [AI-microbial hybrid biosensors: the next generation of intelligent detection systems.](https://pubmed.ncbi.nlm.nih.gov/42212947/) | PubMed | 2026-05-29 | score=3.902
 - [Global strategies to fight carbapenem-resistant Acinetobacter baumannii (CRAB) infections.](https://pubmed.ncbi.nlm.nih.gov/41771383/) | PubMed | 2026-05-01 | score=3.825
 - [Surface-enhanced Raman scattering for the diagnosis of respiratory viruses.](https://pubmed.ncbi.nlm.nih.gov/42565721/) | PubMed | 2026-08-25 | score=3.825
-- [Beyond laboratory accuracy: dataset shift and validation evidence for AI-based foodborne pathogen detection.](https://pubmed.ncbi.nlm.nih.gov/43223361/) | PubMed | 2026-12-21 | score=3.735
 - [Molecular characterization and genotypic diversity of human astroviruses among patients with gastroenteritis in Saudi Arabia, 2022-2023.](https://pubmed.ncbi.nlm.nih.gov/41792395/) | PubMed | 2026-03-06 | score=3.732
 - [Anniemap: Vector Search for Viral Short Read Alignment](https://www.biorxiv.org/content/10.64898/2026.08.26.747390v1) | bioRxiv | 2026-08-28 | score=3.727
 - [The structural context of mutations in proteins predicts their effect on antibiotic resistance.](https://pubmed.ncbi.nlm.nih.gov/42852653/) | PubMed | 2026-10-09 | score=3.695
@@ -33911,6 +34151,7 @@
 - [CodonBench: separating gene context, exon position, and variant-specific component in synonymous-variant classification](https://www.biorxiv.org/content/10.64898/2026.08.12.744371v2) | bioRxiv | 2026-10-11 | score=1.985
 - [Simultaneous detection of influenza and SARS-CoV-2 on an AI-nanopore multiplex platform.](https://pubmed.ncbi.nlm.nih.gov/42831434/) | PubMed | 2026-10-27 | score=1.985
 - [Kymograph classifiers predict CMT2A disease-relevant mitochondrial motility phenotypes in iPSC motor neurons](https://www.biorxiv.org/content/10.64898/2026.03.16.712192v2) | bioRxiv | 2026-11-14 | score=1.985
+- [Beyond laboratory accuracy: dataset shift and validation evidence for AI-based foodborne pathogen detection.](https://pubmed.ncbi.nlm.nih.gov/43223361/) | PubMed | 2026-12-21 | score=1.985
 - [Sepsis Diagnostics via Biosensors: Engineering Platforms, Artificial Intelligence Integration, and Clinical Translation.](https://pubmed.ncbi.nlm.nih.gov/41698024/) | PubMed | 2026-03-27 | score=1.81
 - [Engineering phage endolysins and receptor-binding proteins for foodborne pathogen control and detection: A review and AI-driven framework.](https://pubmed.ncbi.nlm.nih.gov/42001688/) | PubMed | 2026-07-02 | score=1.81
 - [Deep learning-enabled ratiometric signal transduction for portable and intelligent colorimetric LAMP biosensing of Vibrio vulnificus.](https://pubmed.ncbi.nlm.nih.gov/42031193/) | PubMed | 2026-08-01 | score=1.81
