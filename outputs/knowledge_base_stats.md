@@ -1,9 +1,9 @@
 # 知识库统计
 
-更新时间：2026-12-27 07:03:38
+更新时间：2026-12-28 07:59:17
 
-- 累计论文：5879
-- 最近一次新增：27
+- 累计论文：5880
+- 最近一次新增：12
 - 来源数：4
 - 主题数：5
 
@@ -12,12 +12,12 @@
 - arXiv: 4207
 - bioRxiv: 777
 - PubMed: 491
-- medRxiv: 404
+- medRxiv: 405
 
 ## 类别统计
 
 - foundation_model: 2805
-- methods: 1777
+- methods: 1778
 - dataset: 665
 - clinical_application: 437
 - general: 195

@@ -1,8 +1,68 @@
 {
-  "fetched_at": "2026-12-27T07:03:35.320641+00:00",
+  "fetched_at": "2026-12-28T07:59:12.473516+00:00",
   "query": "(\"pathogenomics\"[Title/Abstract]) OR (\"infectious disease genomics\"[Title/Abstract] OR (infectious[Title/Abstract] AND disease[Title/Abstract] AND genomics[Title/Abstract])) OR (\"pathogen genomics\"[Title/Abstract] OR (pathogen[Title/Abstract] AND genomics[Title/Abstract])) OR (\"microbial genomics\"[Title/Abstract] OR (microbial[Title/Abstract] AND genomics[Title/Abstract])) OR (\"microbial genetics infectious disease\"[Title/Abstract] OR (microbial[Title/Abstract] AND genetics[Title/Abstract] AND infectious[Title/Abstract] AND disease[Title/Abstract])) OR (\"pathogen gene regulation\"[Title/Abstract] OR (pathogen[Title/Abstract] AND gene[Title/Abstract] AND regulation[Title/Abstract])) OR (\"pathogen virulence gene\"[Title/Abstract] OR (pathogen[Title/Abstract] AND virulence[Title/Abstract] AND gene[Title/Abstract])) OR (\"resistance gene pathogen\"[Title/Abstract] OR (resistance[Title/Abstract] AND gene[Title/Abstract] AND pathogen[Title/Abstract])) OR (\"host gene expression infection\"[Title/Abstract] OR (host[Title/Abstract] AND gene[Title/Abstract] AND expression[Title/Abstract] AND infection[Title/Abstract])) OR (\"host response transcriptomics infection\"[Title/Abstract] OR (host[Title/Abstract] AND response[Title/Abstract] AND transcriptomics[Title/Abstract] AND infection[Title/Abstract])) OR (\"pathogen evolution\"[Title/Abstract] OR (pathogen[Title/Abstract] AND evolution[Title/Abstract])) OR (\"pathogen surveillance\"[Title/Abstract] OR (pathogen[Title/Abstract] AND surveillance[Title/Abstract])) OR (\"unknown pathogen discovery\"[Title/Abstract] OR (unknown[Title/Abstract] AND pathogen[Title/Abstract] AND discovery[Title/Abstract])) OR (\"clinical metagenomics\"[Title/Abstract] OR (clinical[Title/Abstract] AND metagenomics[Title/Abstract])) OR (\"metagenomics pathogen detection\"[Title/Abstract] OR (metagenomics[Title/Abstract] AND pathogen[Title/Abstract] AND detection[Title/Abstract])) OR (\"host-pathogen interaction\"[Title/Abstract] OR (host[Title/Abstract] AND pathogen[Title/Abstract] AND interaction[Title/Abstract])) OR (\"infectious disease surveillance\"[Title/Abstract] OR (infectious[Title/Abstract] AND disease[Title/Abstract] AND surveillance[Title/Abstract])) OR (\"pathogen variant tracking\"[Title/Abstract] OR (pathogen[Title/Abstract] AND variant[Title/Abstract] AND tracking[Title/Abstract]))",
-  "count": 30,
+  "count": 31,
   "papers": [
+    {
+      "title": "Risk assessment of Tick Borne Diseases, including Spotted Fever Group Rickettsioses and Severe Fever with Thrombocytopenia Syndrome, based on Tick Species in Aichi, Japan.",
+      "source": "PubMed",
+      "date": "2026-12-28T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243908/",
+      "abstract": "In this study, we investigated the species composition and pathogen prevalence of host-questing ticks to assess the risk of tick-borne diseases, including spotted fever group (SFG) rickettsioses and severe fever with thrombocytopenia syndrome (SFTS), in Aichi Prefecture, Japan. Ticks were collected at 12 sites using the flannel method and morphologically identified. Eleven tick species belonging to four genera were identified; Haemaphysalis longicornis and H. flava accounted for 85% of all collections. Among the 1,088 pooled tick samples prepared from 3,418 ticks, 279 tested positive for SFG rickettsial groups, as indicated by polymerase chain reaction amplification of the citrate synthase gene (gltA) and 17-kDa antigen gene. Sequencing analysis of gltA revealed 15 different haplotypes. We characterized Rickettsia japonica in one pool of H. hystricis for further phylogenetic analyses of four additional genes. In addition, R. monacensis and R. tamurae were detected in two and four tick species, respectively. Contrastingly, no SFTS virus gene were detected in the samples. Nevertheless, the detection of medically important SFG rickettsiae and their associated vector ticks suggests that Aichi Prefecture remains at risk of tick-borne diseases, particularly SFG rickettsioses.",
+      "authors": [
+        "Yuki Hijikata",
+        "Akiko Hasegawa",
+        "Tetsuya Kobayashi",
+        "Kuniko Ishida",
+        "Yoshihiro Yasui"
+      ],
+      "doi": "10.7883/yoken.JJID.2026.153",
+      "arxiv_id": "",
+      "pubmed_id": "43243908"
+    },
+    {
+      "title": "Combination of canagliflozin and adagrasib as a novel targeted therapy for LKB1-KRAS G12C co-mutated NSCLC.",
+      "source": "PubMed",
+      "date": "2026-12-28T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42967565/",
+      "abstract": "In recent years, significant progress has been made in developing targeted therapy for non-small cell lung cancer (NSCLC). However, these therapies are only applicable to specific NSCLC groups with corresponding gene mutations. Therefore, developing novel targeted therapies to benefit more patients remains an important task. Our prior work demonstrated that LKB1-mutant NSCLC cells are highly susceptible to cell death induced by glucose starvation. In this study, we investigated a novel combinational therapeutic strategy utilizing a sodium-glucose co-transporter-2 (SGLT2) inhibitor canagliflozin and a covalent KRAS G12C inhibitor adagrasib, two clinically approved therapeutics, to selectively target LKB1-KRAS G12C co-mutated NSCLC. First, we verified the co-occurrence of LKB1 and KRAS mutations in clinical NSCLC cohorts. Second, compared to other SGLT2 inhibitors, canagliflozin induced higher cytotoxicity in LKB1-mutant cells, and SGLT2 knockdown partially attenuated this effect. Mechanistically, the high susceptibility to canagliflozin was associated with impaired activation of AMP-activated protein kinase (AMPK). Furthermore, canagliflozin suppressed mammalian target of rapamycin (mTOR) activity and robustly inhibited cell growth in LKB1-mutant models in vitro. Third, adagrasib exhibited selective cytotoxicity in KRAS G12C -mutated NSCLC. Finally, the combination of canagliflozin and adagrasib synergistically reduced cell viability in LKB1-KRAS G12C co-mutated H23 and H2122 cells in vitro. Importantly, canagliflozin attenuated the adaptive MAPK signaling rebound induced by adagrasib in vitro. The therapeutic potential of this combination was confirmed in an H2122 nude mouse xenograft model in vivo. Collectively, our findings demonstrate that a combination of canagliflozin and adagrasib suppresses LKB1-KRAS G12C co-mutated NSCLC, laying a solid preclinical foundation for developing a new therapeutic strategy for this group of NSCLC.",
+      "authors": [
+        "Xiang-Zheng Gao",
+        "Yiguan Chen",
+        "Liangliang Gao",
+        "Dade Rong",
+        "Mingzhu Tang",
+        "Haimei Tang",
+        "Yichi Zhang",
+        "Liming Xie",
+        "Yuheng Qin",
+        "Shuai You",
+        "Jingyao Wang",
+        "Guang Lu",
+        "Zhi-Qiang Ling",
+        "Han-Ming Shen"
+      ],
+      "doi": "10.1016/j.canlet.2026.218934",
+      "arxiv_id": "",
+      "pubmed_id": "42967565"
+    },
+    {
+      "title": "Use of neutralizing agents to improve the practicality of Salmonella detection in allspice.",
+      "source": "PubMed",
+      "date": "2026-12-27T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243839/",
+      "abstract": "The detection of Salmonella spp. in spices can be challenging because naturally occurring phenolic compounds can inhibit bacterial growth during pre-enrichment, potentially leading to false negative detections. To address this challenge, nine pre-enrichment conditions were evaluated for their ability to support the recovery of viable cells from four Salmonella strains inoculated onto whole and ground allspice berries.The pre-enrichment conditions were designed to limit the exposure of bacteria to phenolic compounds through the use of media additives (potassium sulfate, tween-80, lecithin, histidine, corn oil, beta-zeolite, casein), or specific handling procedures (dilution, decanting). Recovery of Salmonella from artificially inoculated allspice was variable among strains and pre-enrichment conditions, ranging from 0.6 log CFU/g to 9.4 log CFU/g. Buffered peptone water (BPW) supplemented with the neutralizing agents 3% Tween-80, 0.3% lecithin, and 0.1% histidine (TLH) was the most effective alternative pre-enrichment condition compared to the reference method. BPW +TLH yielded comparable levels of Salmonella as the reference method while requiring only one-tenth of the pre-enrichment volume (7.4 log CFU/g vs 7.6 log CFU/g respectively). These results were confirmed by performing a full method comparison of the reference method with BPW+TLH. Both methods demonstrated equivalent performance, with BPW + TLH showing a higher probability of detection. These findings indicate that the use of neutralizing agents in pre-enrichment media can provide a practical alternative for detecting Salmonella in foods containing phenolic compounds. This approach may improve the operational efficiency of pathogen detection workflows which can lead to more reliable food safety testing and, ultimately, a safer food supply.",
+      "authors": [
+        "Daniel Plante",
+        "Mary Rao",
+        "Nathalie Poulin",
+        "Irene Iugovaz",
+        "Sandeep Tamber"
+      ],
+      "doi": "10.1016/j.jfp.2026.101012",
+      "arxiv_id": "",
+      "pubmed_id": "43243839"
+    },
     {
       "title": "Variantscape: retrospective study of large language model-based extraction of variant-treatment-cancer associations from published oncology abstracts.",
       "source": "PubMed",
@@ -248,133 +308,6 @@
       "pubmed_id": "43081974"
     },
     {
-      "title": "Circulating nucleic acids in Sepsis: From molecular origins to integrated host-pathogen profiling.",
-      "source": "PubMed",
-      "date": "2026-12-24T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43240842/",
-      "abstract": "Sepsis arises from infection and a dysregulated host response. Circulating nucleic acids capture aspects of both processes through microbial cell-free DNA, host nuclear and mitochondrial DNA, and extracellular RNA. This Review examines the biological origins, measurement and clinical evidence for these analytes. Plasma microbial cell-free DNA sequencing can broaden pathogen detection in selected patients, and targeted droplet digital PCR can provide earlier results for organisms covered by the panel. Randomized studies have reported gains in detection or antimicrobial coverage, while effects on patient-centred outcomes remain uncertain. Host-derived markers, including nuclear DNA, nucleosomes and whole-blood transcript signatures, have shown associations with severity and prognosis. Evidence for using these markers to select therapy is limited. We compare the most developed candidates for diagnosis, prognosis and therapeutic decisions, and examine the effects of specimen processing, contamination, discordant results and reporting time. Integrated host and pathogen profiling remains an investigational adjunct to conventional microbiology and clinical assessment. Its clinical utility should be tested in prospective studies that specify the decision to be changed and measure patient outcomes and antimicrobial exposure.",
-      "authors": [
-        "Chu Chu",
-        "Mingxing Wu",
-        "Wenhui Xu",
-        "Lei Li",
-        "Yan Li",
-        "Zhendong Cao",
-        "Cheng Gu"
-      ],
-      "doi": "10.1016/j.cca.2026.123046",
-      "arxiv_id": "",
-      "pubmed_id": "43240842"
-    },
-    {
-      "title": "Propionic acid induces autism-like behaviour in zebrafish larvae via the GABAergic signaling pathway.",
-      "source": "PubMed",
-      "date": "2026-12-24T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43240774/",
-      "abstract": "Autism spectrum disorder (ASD) is characterized by social deficits, language impairments, and repetitive behaviours. Emerging evidence implicates gut-brain axis dysregulation, particularly through altered gut microbiota and microbial metabolites, in ASD pathophysiology. Propionic acid (PPA), a short-chain fatty acid produced by gut microbes and commonly used as a food preservative, is elevated in some individuals with ASD, potentially linking gut dysbiosis to neurodevelopmental abnormalities. This study employed an integrated approach combining network pharmacology, molecular docking, and in vivo zebrafish validation to elucidate PPA-mediated mechanisms in ASD. Database mining identified 15,036 ASD-related genes and 34 molecular targets of PPA, with 23 overlapping targets analysed through protein-protein interaction and topological analyses. Gene Ontology and KEGG pathway enrichment analyses identified the modulation of excitatory/inhibitory (GABAergic/glutamatergic) pathway as the most significantly enriched pathway. Topological analyses protein-protein interaction network identified nine hub genes. Among these, seven genes with experimentally resolved three-dimensional structures in the Protein Data Bank (PDB) were selected for molecular docking. To validate these predictions in vivo, zebrafish larvae exposed to sub-lethal concentrations of sodium propionate (SP, used as a PPA surrogate; 10 and 30µM) were assessed across a comprehensive behavioural battery. Larvae exhibited ASD-like phenotypes including increased thigmotaxis, repetitive circling, inattentiveness, and heightened bottom-dwelling behaviour validating the zebrafish as a robust model of PPA-induced ASD-like behaviour. At the molecular level, PPA exposure significantly downregulated key GABAergic and synaptic genes (GABRA1, GABRA2, GABBR1, GABRA3, GABRG2, GABRB2, SLC6A1, NLGN3 and SHANK3a) alongside reduced GABA levels, confirming disruption of inhibitory neurotransmission. These findings establish zebrafish as a tractable in vivo platform for mechanistic investigation and therapeutic screening in ASD.",
-      "authors": [
-        "Anamika Chambiyal",
-        "Gantavya Ajmani",
-        "Mahesh Rachamalla",
-        "A K M Munzurul Hasan",
-        "Douglas P Chivers",
-        "Som Niyogi",
-        "Shubham Dwivedi"
-      ],
-      "doi": "10.1016/j.etap.2026.105271",
-      "arxiv_id": "",
-      "pubmed_id": "43240774"
-    },
-    {
-      "title": "Advances in Computational Approaches for Pandemic Surveillance, Disease Characterization, and Prevention: Lessons from COVID-19.",
-      "source": "PubMed",
-      "date": "2026-12-24T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43239878/",
-      "abstract": "The COVID-19 pandemic accelerated the integration of computational science, data analytics, and biology to enable rapid surveillance, disease characterization, and therapeutic development. This Review synthesizes advances in computational frameworks that shaped the pandemic response across real-time genomic epidemiology, AI-driven transmission modeling, and digital surveillance systems for early detection of viral spread. We highlight the importance of combining genomics, mathematical modeling, structural biology, and immunoinformatics approaches for elucidating SARS-CoV-2 evolution, host-pathogen interactions, and immune heterogeneity. Deep mutational scanning enabled high-resolution mapping of functional viral landscapes, which facilitates the progress in variant-resilient and pan-coronavirus therapeutics, the discovery of neutralizing antibodies and antiviral drugs, and the escape-resistant therapeutic design. Further, we discuss key challenges in data quality, model generalizability, and clinical translation and outline future directions toward predictive, personalized pandemic intelligence through multiscale data integration.",
-      "authors": [
-        "Puneet Rawat",
-        "Divya Sharma",
-        "Amrinder Singh",
-        "R Prabakaran",
-        "Sowmya Ramaswamy Krishnan",
-        "Dhanusha Yesudhas",
-        "Victor Greiff",
-        "M Michael Gromiha"
-      ],
-      "doi": "10.1021/acsinfecdis.6c00754",
-      "arxiv_id": "",
-      "pubmed_id": "43239878"
-    },
-    {
-      "title": "Multiplex PCR detection of 13 genital microorganisms in infertile men: Implications for male sexual function.",
-      "source": "PubMed",
-      "date": "2026-12-24T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43237102/",
-      "abstract": "Sexually transmitted infections (STIs) and other genital microorganisms may impair male reproductive health and have been implicated in sexual dysfunction through inflammatory, neurovascular, and psychosocial mechanisms. However, evidence regarding the relationship between molecularly detected genital microorganisms and sexual function in infertile men remains limited. This study aimed to find out how common 13 genital pathogens are, as detected by multiplex polymerase chain reaction (PCR), and to see how they relate to sexual function in men from infertile couples. In this cross-sectional study, 142 men undergoing infertility evaluation provided first-void urine samples for multiplex polymerase chain reaction (PCR) testing targeting 13 genital microorganisms, including established sexually transmitted pathogens and organisms that may represent genital colonization. Sexual function was assessed using the validated International Index of Erectile Function (IIEF-15), which evaluates erectile function, orgasmic function, sexual desire, intercourse satisfaction, and overall satisfaction. Participants were stratified according to the detection of at least one target microorganism. Differences in sexual function scores between PCR-positive and PCR-negative men were analyzed using independent t -tests and chi-square tests. Associations between infection status and sexual function domains were further examined using Spearman correlation analysis. At least one pathogen was detected in 23.9% of participants. Ureaplasma parvum was the most prevalent organism (16.9%), followed by Gardnerella vaginalis (6.3%) and Ureaplasma urealyticum (4.9%). The majority of infected men (97%) were asymptomatic. No significant differences were observed between PCR-positive and PCR-negative participants in total IIEF scores or individual domain scores (all p > 0.05). Similarly, pathogen-specific analyses and co-infection status were not associated with sexual function outcomes. Strong positive correlations were observed among IIEF domains ( p < 0.001). Asymptomatic genital microorganisms were relatively common among infertile men but were not associated with impaired sexual function. These findings suggest that molecularly detected genital infections alone may not independently contribute to sexual dysfunction in this population.",
-      "authors": [
-        "Nhu Quynh Thi Tran",
-        "Chinh Van Vo",
-        "Nhu Anh Dang Thi Nguyen",
-        "Vy Hieu Thi Phan",
-        "Quoc Huy Vu Nguyen",
-        "Minh Tam Le"
-      ],
-      "doi": "10.1177/03915603261513873",
-      "arxiv_id": "",
-      "pubmed_id": "43237102"
-    },
-    {
-      "title": "The impact of structural genomics on chemical probes.",
-      "source": "PubMed",
-      "date": "2026-12-24T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43194713/",
-      "abstract": "The structural genomics movement of the past two decades has produced more than 19,000 protein structures across over 30 named initiatives, generated the open expression, purification, and crystallisation pipelines on which probe chemistry now relies, and seeded the community ethos that distinguishes academic chemical-probe development from its industrial counterpart. The present review traces how these contributions enabled the open chemical-probe enterprise. We describe the Structural Genomics Consortium's family-wide bromodomain programme, which produced (+)-JQ1 and reshaped attention to the bromodomain and extra-terminal family. We then analyse the provenance of high-quality chemical probes: 94% rest on a pre-existing public structure, typically released a decade before the probe. Yet the fastest programmes still need five to 7 years to turn a structure into a probe, no better than two decades ago. Structure, and the reagents built around it, have therefore ceased to gate probe discovery; hit-finding and the multi-parameter optimisation that follows are now the bottlenecks. Open chemical-probe programmes have placed 248 high-quality probes in the hands of laboratories in more than 50 countries, driving over 13,000 publications and more than 100 clinical trials. For families where paralogue similarity precludes single-target selectivity, open chemogenomic sets (KCGS for kinases; EUbOPEN across ∼1000 druggable-proteome targets) enable phenotype attribution by triangulation. Finally, we describe how this open commons is being extended into the AI era through Target 2035, AIRCHECK, and the Protein Contribution Network. The structural genomics legacy is the foundation on which the next generation of chemical probes will be built.",
-      "authors": [
-        "Rafael M Couñago",
-        "Sneha G Bairy",
-        "Nidhi Dhama",
-        "Neelagandan Kamariah"
-      ],
-      "doi": "10.1042/EBC20260015",
-      "arxiv_id": "",
-      "pubmed_id": "43194713"
-    },
-    {
-      "title": "Diagnosis and management of chronic lymphocytic leukemia with TP53 loss of function in the novel-agent era.",
-      "source": "PubMed",
-      "date": "2026-12-24T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42832420/",
-      "abstract": "TP53 loss-of-function (TP53-LoF) remains the single most important prognostic factor in chronic lymphocytic leukemia (CLL). Comprehensive assessment for TP53-LoF requires testing for both gene deletion and mutation. Historically, patients with TP53-LoF CLL have had poor outcomes and short survival when treated with chemoimmunotherapy. In the novel-agent era, multiple studies have demonstrated the effectiveness of continuous covalent Bruton tyrosine kinase inhibitor (cBTKi) therapy, especially in the frontline setting, with a median progression-free survival (PFS) of ∼7 years. Therefore, continuous cBTKi is the defacto standard for the current management of TP53-LoF CLL. In contrast, fixed-duration regimens combining venetoclax with either obinutuzumab or cBTKi have shown slower response kinetics, a longer time to undetectable minimal residual disease (uMRD) status, and reduced PFS in patients with TP53-LoF CLL. Although early data from fixed-duration regimen studies indicate that most patients respond to retreatment, specific data for the TP53-LoF subset have not been reported. Therefore, the application of fixed-duration regimens for treatment of TP53-LoF CLL requires careful deliberation of the risks vs benefits of long-term cBTKi therapy and acceptance of uncertainty around the lack of granular retreatment outcomes. Multiple fixed-duration studies have shown that uMRD is a key end point in patients with TP53-LoF CLL. In this respect, clinical trials examining consolidation strategies in patients with detectable MRD or high-risk genomics may be especially impactful in patients with TP53-LoF CLL.",
-      "authors": [
-        "Constantine S Tam",
-        "John F Seymour",
-        "Piers Blombery"
-      ],
-      "doi": "10.1182/blood.2026033293",
-      "arxiv_id": "",
-      "pubmed_id": "42832420"
-    },
-    {
-      "title": "Species-specific transformer models of bacterial gene order and content for genomic surveillance tasks",
-      "source": "bioRxiv",
-      "date": "2026-12-24T00:00:00+00:00",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.04.28.721069v3",
-      "abstract": "Transformer models enable functionally meaningful representation of complex biological data, such as nucleotide or protein sequences. Existing foundation transformer models are trained on large multi-domain corpuses of unlabelled DNA or protein data, showing unmatched task generalisation. However, these foundation models are often outperformed on domain-specific tasks by models trained on taxonomically constrained data, such as prokaryote gene annotation. By extension, species-specific transformer models hold promise for targeted analyses, given sufficient training data are available. Epidemiological analysis of bacterial pathogens exemplifies the use case of species-specific transformers, due to the wealth of genome data available, coupled with pathogen-specific analyses carried out during routine and outbreak surveillance. Here, we trained a transformer model, PanBART, on the gene content and gene order of two important and biologically distinct bacterial pathogens, Escherichia coli and Streptococcus pneumoniae, benchmarking against state-of-the-art approaches for genomic epidemiology. We show PanBART learns representations of population structure in an unsupervised manner, and can be used to accurately assign genomes to biologically meaningful sequence clusters. PanBART is also able to identify emergent lineages, differentiating them from pre-existing lineages, and can accurately predict genomes likely to uptake genes involved in antibiotic resistance before a transfer event has occurred. Finally, PanBART can be used to conduct co-selection analysis to identify pairs of genes likely to be evolving together. Our work demonstrates that species-specific transformer models can be employed in many critical public health scenarios. We lay the groundwork for wider application of such models in epidemiological analysis, and provide scenarios where such models excel.",
-      "authors": [
-        "Horsfield, S. T.",
-        "Masoni, A.",
-        "Wiatrak, M.",
-        "McInerney, J. O.",
-        "Galardini, M.",
-        "Bentley, S. D.",
-        "Colijn, C.",
-        "Lees, J. A."
-      ],
-      "doi": "10.64898/2026.04.28.721069",
-      "arxiv_id": "",
-      "pubmed_id": ""
-    },
-    {
       "title": "CryoForge: a high-fidelity cryo-EM modeling agent that knows when to act and stop",
       "source": "bioRxiv",
       "date": "2026-12-25T00:00:00+00:00",
@@ -482,18 +415,50 @@
       "pubmed_id": ""
     },
     {
-      "title": "Systematic artifacts from Illumina two-color chemistry confound variant identification and actionability in clinical panels",
-      "source": "medRxiv",
-      "date": "2026-12-24T00:00:00+00:00",
-      "url": "https://www.medrxiv.org/content/10.1101/2025.10.17.25338254v2",
-      "abstract": "Background: Illumina short-read sequencing underpins clinical cancer genomics, with targeted panels widely used to interrogate cancer-associated genes at high depth and enable sensitive detection of clinically actionable variants. Newer Illumina platforms employ a two-color chemistry to accelerate sequencing and reduce costs, but its impact on variant identification has not been systematically assessed. Methods: We analyzed somatic single-nucleotide variants (SNVs) from approximately 52,000 tumor samples spanning 74 targeted panel assays across 13 clinical cancer centers in the AACR GENIE dataset. We compared mutational profiles from samples sequenced using the older four-color chemistry (HiSeq/MiSeq) with those sequenced using two-color chemistry (NovaSeq/NextSeq). Mutational signature analysis was employed to characterize the sequence context of substitutions specifically enriched in two-color platforms. Results: Targeted panels sequenced on two-color Illumina platforms exhibited recurrent T>G artifacts at low variant allele fractions (VAF), predominantly occurring in NTG and NTT trinucleotide contexts. These artifacts produced spurious pathogenic variants in key cancer genes such as TP53 and KIT. Depending on the specific panel assay and sequencing platform, up to 10% of samples contained at least one artifact mutation annotated as clinically actionable. These artifacts also inflated tumor mutational burden (TMB), a metric considered when assessing patient eligibility for immunotherapy, resulting in a false discovery rate of TMB-high patients over 10% in some tumor types. Conclusions: Our findings reveal a previously overlooked source of sequencing error in targeted clinical panels. Accounting for such artifacts is therefore essential for accurate variant interpretation and reliable downstream clinical decision-making, particularly as two-color Illumina machines become the predominant platform in cancer clinics.",
+      "title": "Beyond Visual Diagnosis: A Knowledge-Grounded Multimodal Framework for Multi-Crop Disease Diagnosis and Advisory",
+      "source": "bioRxiv",
+      "date": "2026-12-27T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.775039v1",
+      "abstract": "Crop diseases cause major yield losses, and smallholder farmers in South Asia rarely get a timely diagnosis. Most existing AI tools only recognize a disease from an image. They cover a few crops and give limited guidance on what the farmer should do next. This paper presents a knowledge-grounded multimodal framework for multi-crop plant disease diagnosis. A single-class YOLO26s detector finds the diseased region, an imbalance-aware ViT-Base model classifies it, and a knowledge base supplies matching agronomic guidance. A language model then turns this evidence into an answer in English or Urdu. The classifier was trained on 123,588 images covering 91 disease classes across 14 crops, using capped inverse-frequency class weights and focal loss. It reached 95.10% test accuracy and 92.64% macro-F1. The detector was trained on 14 merged crop datasets and obtained a mAP@50 score of 69.12% on the held-out images. The knowledge base contains a collection of 291 entries on crop diseases. The hybrid retrieval method using dense E5 embeddings with BM25 and cross-encoder reranking obtained a Hit@10 of 0.985 and a Hit@1 of 0.824. The results indicate that the detection, classification, retrieval, and English and Urdu response generation processes can be unified into a single system. The framework provides a practical ground for disease advisory in South Asian agriculture.",
       "authors": [
-        "Jin, H.",
-        "Andreopoulos, M.",
-        "Viswanadham, V. V.",
-        "Park, P. J."
+        "Draz, H. U.",
+        "Pervaiz, T.",
+        "Aljohani, A."
       ],
-      "doi": "10.1101/2025.10.17.25338254",
+      "doi": "10.64898/2026.12.17.775039",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "GeneArbiter enables selective and traceable updating of plant genome annotations",
+      "source": "bioRxiv",
+      "date": "2026-12-27T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769510v2",
+      "abstract": "Updating genome annotations requires incorporating improved gene models while preserving reliable structures and established gene identifiers. Using the existing annotation as a backbone, GeneArbiter employs a large language model to select among predefined local gene configurations based on splice junction and protein evidence. Fixed rules then determine which revisions to accept and which gene identifiers to retain. In rice (Minghui 63), GeneArbiter increases the gene-level exact match rate from 70.76% to 78.34% while retaining 94.59% of existing exact matches. In Arabidopsis, it outperforms rice trained supervised models in cross-species candidate selection (83.27% versus 71.73 to 71.92% hit rate). Across 16 plant genomes, it improves BUSCO completeness by 1.99 percentage points on average and preserves 99.0% of original identifiers. Applied with a compact local 4 bit model across 22 rapeseed (Brassica napus) accessions, it retains 99.46% of original identifiers and increases the number of core orthogroups by 2,417. GeneArbiter enables scalable, traceable annotation updating that balances structural accuracy with release continuity.",
+      "authors": [
+        "Wang, X.",
+        "Zong, Z.",
+        "Jia, S.",
+        "Zhong, R.",
+        "Fu, K.",
+        "Zhao, H."
+      ],
+      "doi": "10.64898/2026.11.26.769510",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Deep-Interact Studio: Adaptable Deep Learning Architectures for Biomolecular Interactions Across Diverse Proteomes",
+      "source": "bioRxiv",
+      "date": "2026-12-27T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.07.02.736034v2",
+      "abstract": "Physical interactions among proteins, RNAs, and small molecules underpin cellular function, yet experimental interactome mapping remains costly, incomplete, and biased toward model organisms. Sequence-based deep learning helps prioritize candidate interactions without resolved structures, but existing web tools expose fixed, single-task architectures that prevent redesign, species-specific retraining, or uncertainty assessment. We present Deep-Interact Studio, a unified web platform shifting sequence-based interaction prediction to a modular, comparative, and interpretable workflow. Spanning protein-protein, RNA-protein, and drug-target interactions, it pairs pretrained biomolecular language models with user-defined neural architectures and optional low-rank adaptation (LoRA) for layer-by-layer model design, hyperparameter tuning, and custom training across model and non-model organisms. The platform automatically audits datasets for duplicate, symmetric, and entity-overlapping pairs, supports entity-disjoint and homology-clustered validation, and compares models across training and inference using per-pair disagreement, modality attribution, latent-space visualization, and interaction hub analysis. Under cross-validation, platform-built models match published benchmarks, achieving AUROCs of 0.993 for protein-protein, 0.978 for RNA-protein, and 0.906 for drug-target interactions while enabling rigorous generalization testing and consensus candidate prioritization. Deep-Interact Studio is freely available at https://deepinteract.compbiosysnbu.in/ under the Apache 2.0 license, requiring neither registration nor local installation.",
+      "authors": [
+        "Sarkar, D.",
+        "Bardhan, K.",
+        "Sarkar, C."
+      ],
+      "doi": "10.64898/2026.07.02.736034",
       "arxiv_id": "",
       "pubmed_id": ""
     },
@@ -599,25 +564,85 @@
       "doi": "10.64898/2026.12.24.26371191",
       "arxiv_id": "",
       "pubmed_id": ""
+    },
+    {
+      "title": "Distinct Lexical-Semantic and Spoken-Fluency Dimensions of Cognitive Performance",
+      "source": "medRxiv",
+      "date": "2026-12-27T00:00:00+00:00",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.24.26371447v1",
+      "abstract": "Background. Automated speech and language measures (SLMs) extracted during cognitive testing correlate with conventional cognitive test scores. However, it remains unclear whether SLMs capture additional dimensions of cognitive performance. We investigated whether lexical-semantic production (LS) and temporal spoken fluency (SF) represent distinguishable cognitive factors when modeled alongside conventional cognitive measures. Methods. We tested 2,157 healthy community-dwelling adults aged 18-89 years using 18 tests of the California Cognitive Assessment Battery (CCAB), which generated 33 SLMs from four discursive speech samples and two read-aloud tasks, as well as 59 more conventional performance measures. Measures were grouped into multitask parcels representing verbal executive function (EF), processing speed (PS), episodic memory (EM), LS, and SF. Domain assignments were evaluated using exploratory graph analysis. Bifactor-(S-1) confirmatory factor models were fitted to raw and demographically adjusted scores. Restricted models tested whether LS and SF could be combined, merged with conventional domains, or eliminated as separate factors. Robustness was evaluated using alternative reference domains, invariance analyses, and an expanded battery that added 15 SLM and 25 non-SLM measures from nine additional tests in 1,035 participants. Results. The primary five-domain bifactor-(S-1) model, with EF as the reference domain, fit well before and after comprehensive demographic residualization (robust CFI = 0.990 and 0.991; RMSEA = 0.052 and 0.041, respectively). LS and SF showed substantial specific-factor loadings in raw scores (0.78 and 0.66-0.68, respectively), which increased after residualization (0.85-0.86 and 0.71-0.72). Combining LS and SF into a single speech factor, merging LS with EM or SF with PS, or eliminating either or both speech-specific factors substantially worsened model fit (BIC increases of at least 776). LS was associated with vocabulary, whereas SF was more strongly associated with processing speed. The distinction between LS and SF persisted across models with EM and PS reference domains and in task-adjusted multitrait-multimethod analyses. With comprehensive demographic adjustment, conventional cognitive factors, including the EF-referenced general factor and PS and EM specific factors, accounted for only 20% of the model-estimated common variance of LS and 33% of SF. Conclusions. Quantifying speech and language performance during cognitive testing reveals distinguishable dimensions of cognitive performance that are inadequately represented by the conventional cognitive domains examined here or by a unitary speech factor. Separately scoring LS and SF preserves psychometrically distinct information and provides insight into the complex cognitive operations underlying discursive speech.",
+      "authors": [
+        "Woods, D. L.",
+        "Kronenberger, O.",
+        "Hall, K.",
+        "Jaramillo, I.",
+        "Blank, M.",
+        "Geraci, K.",
+        "Pebler, P.",
+        "Johnson, D. K."
+      ],
+      "doi": "10.64898/2026.12.24.26371447",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "A GNN-PU framework with virtual knockout for small-sample rare disease epigenomics",
+      "source": "medRxiv",
+      "date": "2026-12-27T00:00:00+00:00",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.24.26371433v1",
+      "abstract": "Abstract Background: Small-sample studies (e.g., rare diseases) are fundamentally constrained by limited cohort sizes. Traditional methods require large samples to achieve statistical power, which may result in many signals being undetected, thereby hindering mechanistic exploration and biomarker discovery. Methods: We developed a GNN-PU-virtual knockout framework specifically designed for small-sample epigenomics. A disease-specific co-methylation network was constructed, and a graph attention network was trained to predict genome-wide CpG pathogenicity, followed by virtual knockout validation of candidate loci. Using Sotos syndrome as a proof-of-principle, we demonstrate the framework's ability to uncover hidden drivers beyond the reach of traditional methods. Results: The model achieved an AUC of 0.744 and identified 831 high-confidence novel CpGs not detected by traditional methods, of which 57.6% were uniquely detected by GNN-PU. In male samples, virtual knockout revealed the three strongest candidates on the X chromosome (|Cohen's d| > 1.9), adjacent to TAZ, G6PD, and IKBKG. Sequence analysis showed enrichment of CTCF/SP/KLF motifs, suggesting that Alu elements may serve as regulatory platforms. Pathway enrichment analysis suggested the possible involvement of semaphorin-plexin signaling and Th1/Th2 differentiation. Conclusions: In male samples, we identified X-chromosomal epigenetic hotspots and propose four testable hypotheses: X-chromosomal 'regulatory hotspots' coordinately influence multiple genes; NSD1 mutations exert bidirectional methylation effects; Alu elements may serve as regulatory platforms; and neuro-immune crosstalk may be dysregulated. Methodologically, 57.6% of novel candidates were missed by traditional methods, suggesting an advantage of this framework in detecting subtle signals. Clinically, X-chromosomal hotspots may serve as screening biomarkers in male patients, and the functions of TAZ and G6PD suggest the potential value of antioxidant interventions. These findings require validation in independent cohorts.",
+      "authors": [
+        "Wang, T.",
+        "Wang, T.",
+        "Wang, J.",
+        "Li, J."
+      ],
+      "doi": "10.64898/2026.12.24.26371433",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Integrative prediction of ALS survival through tabular foundation model adaptation",
+      "source": "medRxiv",
+      "date": "2026-12-27T00:00:00+00:00",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371459v1",
+      "abstract": "Accurate survival prediction in amyotrophic lateral sclerosis (ALS) remains challenging owing to substantial heterogeneity in disease progression and limited generalizability of existing prognostic models. Here we present PORTALS, a survival-adapted tabular foundation model integrating clinical features and plasma proteomics for individualized ALS survival prediction. Developed in our newly established ALS cohort and externally validated in three independent cohorts comprising 714 patients in total, PORTALS outperformed conventional prognostic models, improving the concordance index (C-index) by 4.6-9.6% and reducing the integrated Brier score (IBS) by up to 10.6%. Notably, among patients with similar risk estimates based on clinical features and neurofilament light chain (NfL) but substantially different survival outcomes, incorporating additional proteins increased the odds of correctly ranking survival risk by 1.3- to 1.9-fold, highlighting their prognostic value beyond established predictors. Cross-platform proteomic translation enabled PORTALS to generalize across Olink, SomaScan and mass spectrometry technologies. Biological characterization of PORTALS-prioritized proteins highlighted ALS-relevant cellular and molecular pathways, while a proteomic aging clock revealed associations between age-related molecular variation and survival. Furthermore, integrating multiple cohorts revealed a positive scaling relationship between training sample size and prognostic performance, suggesting the potential of larger, harmonized datasets to further improve prediction. Together, these findings establish PORTALS as a generalizable and scalable framework for proteomics-informed ALS survival prediction, advancing individualized prognostic assessment and clinical trial stratification.",
+      "authors": [
+        "Chen, Y.",
+        "Weinreich, M.",
+        "Strange, A.",
+        "Klimovski, H.",
+        "Magen, I.",
+        "Wang, Y.",
+        "Liu, A.",
+        "Gao, P.",
+        "Hornstein, E.",
+        "Shaw, P. J.",
+        "Cooper-Knock, J.",
+        "Zhang, S."
+      ],
+      "doi": "10.64898/2026.12.25.26371459",
+      "arxiv_id": "",
+      "pubmed_id": ""
     }
   ],
   "source_statuses": [
     {
       "source": "PubMed",
       "success": true,
-      "count": 19,
+      "count": 16,
       "error": ""
     },
     {
       "source": "bioRxiv",
       "success": true,
-      "count": 7,
+      "count": 9,
       "error": ""
     },
     {
       "source": "medRxiv",
       "success": true,
-      "count": 4,
+      "count": 6,
       "error": ""
     }
   ]
