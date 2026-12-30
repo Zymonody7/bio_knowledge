@@ -1,8 +1,31 @@
 {
-  "fetched_at": "2026-12-29T08:12:35.077768+00:00",
+  "fetched_at": "2026-12-30T07:50:26.417063+00:00",
   "query": "(\"pathogenomics\"[Title/Abstract]) OR (\"infectious disease genomics\"[Title/Abstract] OR (infectious[Title/Abstract] AND disease[Title/Abstract] AND genomics[Title/Abstract])) OR (\"pathogen genomics\"[Title/Abstract] OR (pathogen[Title/Abstract] AND genomics[Title/Abstract])) OR (\"microbial genomics\"[Title/Abstract] OR (microbial[Title/Abstract] AND genomics[Title/Abstract])) OR (\"microbial genetics infectious disease\"[Title/Abstract] OR (microbial[Title/Abstract] AND genetics[Title/Abstract] AND infectious[Title/Abstract] AND disease[Title/Abstract])) OR (\"pathogen gene regulation\"[Title/Abstract] OR (pathogen[Title/Abstract] AND gene[Title/Abstract] AND regulation[Title/Abstract])) OR (\"pathogen virulence gene\"[Title/Abstract] OR (pathogen[Title/Abstract] AND virulence[Title/Abstract] AND gene[Title/Abstract])) OR (\"resistance gene pathogen\"[Title/Abstract] OR (resistance[Title/Abstract] AND gene[Title/Abstract] AND pathogen[Title/Abstract])) OR (\"host gene expression infection\"[Title/Abstract] OR (host[Title/Abstract] AND gene[Title/Abstract] AND expression[Title/Abstract] AND infection[Title/Abstract])) OR (\"host response transcriptomics infection\"[Title/Abstract] OR (host[Title/Abstract] AND response[Title/Abstract] AND transcriptomics[Title/Abstract] AND infection[Title/Abstract])) OR (\"pathogen evolution\"[Title/Abstract] OR (pathogen[Title/Abstract] AND evolution[Title/Abstract])) OR (\"pathogen surveillance\"[Title/Abstract] OR (pathogen[Title/Abstract] AND surveillance[Title/Abstract])) OR (\"unknown pathogen discovery\"[Title/Abstract] OR (unknown[Title/Abstract] AND pathogen[Title/Abstract] AND discovery[Title/Abstract])) OR (\"clinical metagenomics\"[Title/Abstract] OR (clinical[Title/Abstract] AND metagenomics[Title/Abstract])) OR (\"metagenomics pathogen detection\"[Title/Abstract] OR (metagenomics[Title/Abstract] AND pathogen[Title/Abstract] AND detection[Title/Abstract])) OR (\"host-pathogen interaction\"[Title/Abstract] OR (host[Title/Abstract] AND pathogen[Title/Abstract] AND interaction[Title/Abstract])) OR (\"infectious disease surveillance\"[Title/Abstract] OR (infectious[Title/Abstract] AND disease[Title/Abstract] AND surveillance[Title/Abstract])) OR (\"pathogen variant tracking\"[Title/Abstract] OR (pathogen[Title/Abstract] AND variant[Title/Abstract] AND tracking[Title/Abstract]))",
-  "count": 35,
+  "count": 37,
   "papers": [
+    {
+      "title": "Programmable CRISPR-Cas9 host depletion improves microbial detection in metagenomic wildlife surveillance.",
+      "source": "PubMed",
+      "date": "2027-12-01T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171570/",
+      "abstract": "Wildlife surveillance is key to detecting zoonotic pathogens before they emergence in humans. Although metagenomic sequencing enables agnostic pathogen detection, its sensitivity is often limited by abundant host nucleic acids. We therefore developed a programmable CRISPR-Cas9 DASH depletion panel to selectively remove host RNA from wild rodent samples and improve pathogen detection. A custom DASH panel targeting abundant Mus musculus and Mastomys natalensis host RNAs was designed and benchmarked against the commercial FastSelect rRNA depletion kit. The panel was subsequently applied to 95 pooled serum samples representing 424 wild-caught small mammals collected in Tanzania. Libraries were sequenced using Oxford Nanopore technology. DASH reduced targeted host RNAs by 9.4- to 148-fold and increased viral read recovery by 26- to 85-fold in serum samples from two mouse species. Compared with FastSelect, DASH achieved 50-fold greater host RNA depletion, 1.3-fold higher spiked viral RNA, and a tenfold lower reagent cost. Applied to wild-caught small mammals, DASH enabled the detection of RNA from eight viral, 30 bacterial, and 33 eukaryotic parasite genera. By substantially improving the sensitivity and cost-effectiveness of wildlife metagenomic surveillance, this programmable CRISPR-Cas9 host-depletion method facilitates the recovery of complete microbial genomes and a broad pathogen detection in field-collected samples, while remaining adaptable to different host species. This approach provides the proactive early-warning infrastructure that pandemic preparedness demands, capable of detecting the next pandemic pathogen in its animal reservoir before it spills over to humans.",
+      "authors": [
+        "Joachim Mariën",
+        "Emilie Van Vyve",
+        "Mare Geraerts",
+        "Baraka E Mwamundela",
+        "Tine Cooreman",
+        "Apia Massawe",
+        "Sophie Gryseels",
+        "Lucinda Kirkpatrick",
+        "Herwig Leirs",
+        "Kevin K Ariën",
+        "Philippe Selhorst"
+      ],
+      "doi": "10.1080/22221751.2026.2776304",
+      "arxiv_id": "",
+      "pubmed_id": "43171570"
+    },
     {
       "title": "Accessory chromosome divergence and evolution within Fusarium oxysporum formae speciales reveal host adaptation and virulence.",
       "source": "PubMed",
@@ -25,6 +48,149 @@
       "doi": "10.1073/pnas.2620724123",
       "arxiv_id": "",
       "pubmed_id": "43250179"
+    },
+    {
+      "title": "When less is more: Boronate affinity-nanoassembly enhanced Raman scattering enables ultrasensitive and scalable detection of foodborne pathogen.",
+      "source": "PubMed",
+      "date": "2026-12-30T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43067026/",
+      "abstract": "Sensitive, timely and scalable foodborne pathogen detection is vital for public safety, yet remains constrained by sophisticated material synthesis and inefficient signal amplification. Here, we reported a boronate affinity-nanoassembly enhanced Raman scattering (BANERS) biosensing strategy employing readily fabricated plasmonic ternary heterogeneous nanoassemblies. These nanoassemblies contained lesser noble metals but possessed numerous nanogaps to induce plasmonic hot spots for signal amplification, meanwhile, mercaptophenylboronic acid incorporated on the nanoassembly provided sufficient binding sites and efficient labeling towards target bacteria. Moreover, magnetic field-directed densely packing of immunomagnetic bead-bacteria-nanoassemblies enabled robust and batch detection. Under optimized conditions, the strategy exhibited a wide linear range of 10 1 -10 9 CFU/mL for the model foodborne pathogen E. coli and Salmonella, with a limit of quantification as low as 10 CFU/mL. Spike recovery tests were conducted in various food matrices with recovery rates ranging of 84.0%-113.9%. The proposed strategy offered an ultrasensitive and scalable solution for monitoring foodborne pathogens.",
+      "authors": [
+        "Meihong Wu",
+        "Fei Zhao",
+        "Zonghui Zhang",
+        "Duoduo Xue",
+        "Kai Shan",
+        "Di Zhao",
+        "Miao Zhang",
+        "Hui He",
+        "Chunbao Li"
+      ],
+      "doi": "10.1016/j.foodchem.2026.152073",
+      "arxiv_id": "",
+      "pubmed_id": "43067026"
+    },
+    {
+      "title": "A novel bovine enterovirus subtype EV-E5 isolated from cattle exhibiting a severe respiratory disease outbreak in Japan.",
+      "source": "PubMed",
+      "date": "2026-12-29T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254290/",
+      "abstract": "Bovine enteroviruses (BEVs) are associated with enteric, respiratory, and reproductive disorders in cattle, but their genetic diversity in Japan remains poorly understood. During an investigation of a fatal respiratory disease outbreak in adult cattle, a bovine enterovirus, designated CEP-209/JPN/2022, was isolated from nasal swab sample. Whole-genome sequencing and phylogenetic analyses based on the VP1 nucleotide sequence and the amino acid sequences of the complete coding sequence (CDS), P1, and 2C + 3CD regions consistently classified CEP-209/JPN/2022 as subtype EV-E5, representing the first identification of this subtype in Japan. A subtype-specific real-time RT-PCR assay detected CEP-209/JPN/2022 in 14 of 20 cattle on the affected farm but in only 2 of 97 nasal swab samples collected from other farms, indicating localized circulation. In contrast, a pan-BEV real-time RT-PCR assay detected bovine enteroviruses in 48 of 166 fecal samples and 7 of 97 nasal swab samples, suggesting that enteroviruses are widely distributed among Japanese cattle. Virus isolation from RT-qPCR-positive samples yielded six additional BEV isolates, including four EV-E2 strains and one EV-F2 strain, the latter representing the first report of this subtype in Japan. Mannheimia haemolytica was the predominant bacterial pathogen detected in the affected herd, and serological evidence supported recent herd-wide exposure. Although the pathogenic role of CEP209/JPN/2022 remains to be determined, its concurrent detection with M. haemolytica suggests a potential involvement in bovine respiratory disease complex. These findings expand the current understanding of the genetic diversity of bovine enteroviruses in Japan and highlight the importance of continued molecular surveillance.",
+      "authors": [
+        "Natsuko Teshima",
+        "Shwe Thiri Maung Maung Khin",
+        "Sumiya Borjigin",
+        "Shoichi Sakaguchi",
+        "Seiichi Kakinuma",
+        "Hitoshi Takemae",
+        "Tetsuya Mizutani",
+        "Wei-Li Hsu",
+        "Makoto Nagai",
+        "Mami Oba"
+      ],
+      "doi": "10.1016/j.meegid.2026.106085",
+      "arxiv_id": "",
+      "pubmed_id": "43254290"
+    },
+    {
+      "title": "An Exploratory Analysis of Genome Sequencing in Developmental and Epileptic Encephalopathy After Nondiagnostic Exome Sequencing.",
+      "source": "PubMed",
+      "date": "2026-12-29T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254129/",
+      "abstract": "Developmental and epileptic encephalopathies (DEEs) often remain undiagnosed after clinical exome sequencing (ES). We evaluated the diagnostic value of genome sequencing (GS) in pediatric patients with DEE and nondiagnostic ES. We performed GS in 36 children with a clinical diagnosis of DEE whose etiology remained unexplained after initial ES. We analyzed structural variants, copy number variants, de novo deep intronic variants, and second alleles in autosomal recessive genes. Variants were classified according to the American College of Medical Genetics and Genomics / Clinical Genome Resource standards. GS contributed to pathogenic or likely pathogenic diagnoses in 4 of 36 patients (11.1%). In two patients (2/36, 5.6%), the decisive variant was absent from the initial ES data: a complex GLRA2 structural rearrangement (chrX: g.14673861_23908069inv) and the second deep-intronic CNPY3 allele (c.276-85G>A), which was validated by a minigene assay. In the other two patients, GS confirmed a filtered MEF2C deletion (chr5: g.87960184_88037568del) and resolved an uncertain CDKL5 duplication (chrX: g.18648374_19400152dup) with a breakpoint in intron 18; an alteration of a topologically associating domain (TAD) boundary was predicted. Seven additional deep-intronic variants remained variants of uncertain significance (RPS6KA3, CYFIP2, ST3GAL3, EXOC2, EPRS1, MCPH1, and UNC80). GS contributed to four molecular diagnoses in pediatric patients with DEE and negative ES, including two in which the decisive variant was absent from the initial ES data. These results support a complementary, post-ES role for GS rather than a replacement for ES.",
+      "authors": [
+        "Shangyu Wang",
+        "Ning Zhou",
+        "Xianghui Du",
+        "Xiaoyu Liu",
+        "Shengnan Zhang",
+        "Xiaohui Min",
+        "Bixia Zheng",
+        "Aihua Zhang",
+        "Gang Zhang"
+      ],
+      "doi": "10.1016/j.ejmg.2026.105122",
+      "arxiv_id": "",
+      "pubmed_id": "43254129"
+    },
+    {
+      "title": "Fishing for Medicine: Report from the 6th Zebrafish for Personalized & Precision Medicine Conference.",
+      "source": "PubMed",
+      "date": "2026-12-28T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251478/",
+      "abstract": "The 6th Zebrafish for Personalized & Precision Medicine Conference convened in Zhongshan, China, from November 13 to 15, 2026, uniting nearly 150 international researchers, clinicians, and industry leaders. Organized by Canada's Zebrafish Centre for Advanced Drug Discovery and the ZebraPeutics Group alongside the Zhongshan Life Science Park and the Zhongshan Institute for Drug Discovery, the event spotlighted Danio rerio as a premier vertebrate platform for translational medicine. Featuring the inauguration of the joint China-Canada Institute for Rare Disease Drug Discovery, 5 scientific sessions and a 24-poster exhibition showcased breakthroughs in artificial intelligence (AI)-driven drug discovery, whole-brain digital simulation, DNA-encoded libraries, robotic high-throughput screening, and targeted CRISPR genome editing. Delegates from North America, Europe, and Asia presented advances spanning functional genomics, transcriptional adaptation, cardiovascular regeneration, metabolic disorders, and neurodegenerative disease modeling, including repurposed therapeutics advancing toward clinical trials. Speakers also addressed regulatory strategy, Phase III trial optimization, and intellectual property protection. Collectively, these proceedings demonstrate how integrating AI, automated phenotyping, and cross-species validation accelerates therapeutic pipelines from aquarium to bedside, advancing precision treatments for rare and complex human diseases.",
+      "authors": [
+        "Klaus Fiebig",
+        "Stephen A Renshaw",
+        "Wei Ge",
+        "Pierre Drapeau",
+        "Bo Zhang",
+        "Hanbin Lin",
+        "Xiao-Yan Wen"
+      ],
+      "doi": "10.1177/15458547261520244",
+      "arxiv_id": "",
+      "pubmed_id": "43251478"
+    },
+    {
+      "title": "Contribution of parasitic and microsporidian pathogens among non-viral causes of community-acquired gastroenteritis in adults: a multicentre cross-sectional study in France.",
+      "source": "PubMed",
+      "date": "2026-12-28T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250995/",
+      "abstract": "In high-income countries, diagnostic strategies for infectious gastroenteritis in community-based settings primarily target bacterial pathogens, potentially underestimating the contribution of parasites and microsporidia. Then, we aimed to determine the prevalence of enteric unicellular parasites and microsporidia in patients undergoing bacterial testing for diarrhoea. We conducted in 2025 a multicentre cross-sectional study in France including 4,422 adults from the general community undergoing routine bacterial stool testing in usual care conditions. Stool samples were first analysed for bacterial pathogens using multiplex PCR (Campylobacter spp., Salmonella spp., EIEC/Shigella spp., Y. enterocolitica and Vibrio spp.), and subsequently screened by real-time PCR for Cryptosporidium spp., Giardia intestinalis, Entamoeba histolytica, Enterocytozoon bieneusi, and Encephalitozoon spp. Data regarding age, sex and symptoms were collected when available. A pathogen was detected in 10.3% (456/4,422) of patients, with 7.0% (n = 308) bacterial and 3.5% (n = 152) parasites/microsporidia positivity, including 0.1% (n = 4) of simultaneous detection for both class of pathogens. The addition of parasitological testing increased the diagnostic yield by nearly 50%. Campylobacter spp. was the most frequently detected pathogen (5.3%, n = 233), followed by Cryptosporidium spp. and G. intestinalis (1.2% each, n = 54), and E. bieneusi (0.9%, n = 41). Overall, prevalence of microsporidia (including Encephalitozoon spp.) accounted for nearly 1%. Although some pathogens exhibited distinct clinical features, symptomatology alone did not allow reliable discrimination between bacterial and parasitic or microsporidian aetiologies. These findings from a large community-based adult population support the early inclusion of parasites and microsporidia in first-line multiplex diagnostic panels for infectious gastroenteritis, according to local epidemiology.",
+      "authors": [
+        "Victor Luzarraga",
+        "Patricia Combes",
+        "Maxime Moniot",
+        "Noémie Coron",
+        "Arthur Denoel",
+        "Elodie Pernot-Marino",
+        "Mathilde Revers",
+        "Frédérique Roumanet",
+        "Frédéric Dalle",
+        "Damien Costa",
+        "Céline Lambert",
+        "Céline Nourrisson",
+        "Philippe Poirier"
+      ],
+      "doi": "10.1016/j.cmi.2026.12.025",
+      "arxiv_id": "",
+      "pubmed_id": "43250995"
+    },
+    {
+      "title": "From VDR-RXRα-DNA Signalling Mechanisms to the Rational Design of Safer Vitamin D Analogues.",
+      "source": "PubMed",
+      "date": "2026-12-28T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250987/",
+      "abstract": "Vitamin D receptor (VDR) signalling couples ligand recognition, heterodimerisation with retinoid X receptor α (RXRα), DNA binding, coregulator recruitment, and chromatin-dependent gene regulation. Although ligand recognition is characterised at atomic resolution, higher-order VDR-RXRα-DNA assemblies remain incompletely resolved. This review integrates experimental and computational evidence to inform the structure-guided discovery of vitamin D analogues. We assess molecular docking, molecular dynamics simulations, AlphaFold3-based modelling, chemical language models, conformational clustering, and integrative modelling, emphasising model evaluation, conformational heterogeneity, and predictive limitations. Reduced calcaemic liability cannot be inferred from receptor structures alone; its assessment requires consideration of metabolism, tissue exposure, and pharmacological responses. We propose a model-test-refine framework linking structural hypotheses with functional validation to guide vitamin D analogue design.",
+      "authors": [
+        "Wiktoria Wawrzyniak",
+        "Aleksandra Tuzikiewicz",
+        "Andrzej Kutner",
+        "Teresa Żołek"
+      ],
+      "doi": "10.1016/j.drudis.2026.104889",
+      "arxiv_id": "",
+      "pubmed_id": "43250987"
+    },
+    {
+      "title": "Enhancing the microbial safety of food waste-derived fertilizer with plant beneficial Bacillus velezensis B1: A multi-benefit strategy for hydroponic crop production.",
+      "source": "PubMed",
+      "date": "2026-12-28T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250777/",
+      "abstract": "Food waste-derived fertilizers are nutrient rich and proposed to support plant growth in hydroponics. However, if not properly managed, they may also promote pathogen proliferation and require intervention. Fertilizers from three food wastes were compared, namely spent coffee grounds, orange peel and unsold naibai vegetables (Brassica rapa subsp. chinensis). The effect was found to depend on the waste source. Orange peel fertilizer exhibited antimicrobial effects and reduced Salmonella in hydroponic water below detection limit (< 1 log CFU/mL) in all replicates. In contrast, naibai juice fertilizer (NBJ) promoted Salmonella proliferation to levels significantly greater than control on day 7 (NBJ: 5.4 ± 0.6 log CFU/mL; Control: 3.3 ± 0.3 log CFU/mL; p < 0.05). To mitigate this, NBJ was fermented with three plant beneficial Bacillus strains. Although Bacillus velezensis B1 and B2 both produced antimicrobial metabolites, only B1 fermentation successfully suppressed Salmonella to levels comparable with the mineral fertilizer control (1 replicate at 3 log CFU/mL, 2/3 replicates below LOD at 1 log CFU/mL). This was consistent with B1's greater survivability in hydroponic water collected from operating systems. Furthermore, B1 fermented NBJ showed application potential at 20% (v/v) substitution, which was associated with higher lettuce phenolic content and antioxidant activity with minimal compromise in yield. Overall, the findings highlight the potential of fermentation with Bacillus velezensis B1 to enhance the microbial safety of hydroponic systems treated with food waste-derived fertilizers, while underscoring the importance of carefully selecting both the bacterial strain and food waste substrate to achieve effective outcomes.",
+      "authors": [
+        "Michelle Mei Zhen Ten",
+        "Jia Hui Wong",
+        "Yuyun Lu",
+        "Yanjin Ren",
+        "Zhuowen Guo",
+        "Allyson Jia Xin Ong",
+        "Dan Li"
+      ],
+      "doi": "10.1016/j.biortech.2026.136586",
+      "arxiv_id": "",
+      "pubmed_id": "43250777"
     },
     {
       "title": "Centralized genomic surveillance reveals temporal changes in carbapenemase gene patterns among carbapenemase-producing Enterobacterales in New South Wales, Australia, 2019-2023, and detects multi-institutional clusters.",
@@ -129,146 +295,6 @@
       "doi": "10.1016/j.jfp.2026.101012",
       "arxiv_id": "",
       "pubmed_id": "43243839"
-    },
-    {
-      "title": "Variantscape: retrospective study of large language model-based extraction of variant-treatment-cancer associations from published oncology abstracts.",
-      "source": "PubMed",
-      "date": "2026-12-26T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43243292/",
-      "abstract": "Precision oncology relies on accurate interpretation of tumour-detected gene variants to guide personalised treatment decisions. However, interpretation of variants in context requires extensive information that is often buried within unstructured biomedical literature and obscured by inconsistent nomenclature, making manual retrieval labour-intensive and prone to omissions. In this study, our aim was to evaluate the potential of large language models (LLMs) to extract variant-treatment-cancer associations at scale from published abstracts. We developed Variantscape , a large-scale, automated pipeline and open-access web tool. It integrates traditional natural language processing methods with state-of-the-art LLMs to extract, standardise and analyse coassociations between genetic variants, cancer types and therapeutic interventions from published biomedical abstracts. From over 3.7 million abstracts published between January 2014 and October 2026, a total of 886 195 articles containing gene names were eligible for extraction. Among these, 37 895 (4.3%) mentioned a variant, cancer type and therapeutic agent together, covering 11 985 unique variants across 197 cancer types and 547 therapeutic agents. LLM verification against the abstract text confirmed at least one association in 35 224 papers, giving a literature-derived graph of 10 571 nodes and 44 644 verified edges. Canonical alterations in well-studied cancers (eg, BRAF V600E in melanoma) were strongly linked to established treatments, while several rare variants also emerged with high-confidence literature support. By applying LLMs to biomedical literature, Variantscape enables scalable, context-aware extraction of trilateral variant-treatment-cancer relationships. This approach supports early evidence synthesis/hypothesis generation, highlights under-recognised or rare associations for molecular tumour board preparation and offers a practical resource for accelerating discovery and supporting precision oncology research and translation.",
-      "authors": [
-        "Marie Wosny",
-        "Andrei Stefan Blindu",
-        "Maximilian Boesch",
-        "Tobias Peres",
-        "Thibault Niederhauser",
-        "Martin Früh",
-        "Christian Rothermundt",
-        "Janna Hastings"
-      ],
-      "doi": "10.1136/bmjopen-2026-119245",
-      "arxiv_id": "",
-      "pubmed_id": "43243292"
-    },
-    {
-      "title": "Age-Specific Changes in Respiratory Pathogen Detection and Co-detection among Children and Adolescents: Surveillance during and post COVID-19 period.",
-      "source": "PubMed",
-      "date": "2026-12-26T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43243263/",
-      "abstract": "Respiratory infections remain a major cause of disease burden in children. We aimed to characterize the age-specific epidemiology of respiratory pathogens in children and adolescents during and after the COVID-19 pandemic. A retrospective surveillance analysis of 14 respiratory pathogens was conducted among 805,583 clinical episodes in Jiaxing, China. Detection rates and co-detections were compared across age groups between the COVID-19 period (2022) and post COVID-19 period (2023-2025). The overall crude detection rate was 12.01% (96,716/805,583), dominated by M. pneumoniae, RV and HAdV. The crude detection rate was 0.77% in 2022 and 37.96% in 2023-2025. Detection rates were higher in 2023-2025 for most pathogens, including SARS-CoV-2 (0.35% to 10.93%) and S. pneumoniae (9.81% to 46.93%), whereas HBoV and L. pneumophila showed lower rates. Age-specific patterns revealed that RSV and RV predominated in infants, toddlers, and preschool children; HAdV and M. pneumoniae in school children; and IFV and M. pneumoniae in adolescents. The co-detection rate increased from 0.03% to 5.35%, with viral-bacterial combinations predominating. Respiratory pathogen detection differed substantially between 2022 and 2023-2025 under evolving surveillance practices, with marked age-specific and temporal heterogeneity. Significant differences in pathogen detection and co-detection rates were observed across age groups. These findings highlight the need for integrated, age-specific pediatric surveillance and prevention strategies.",
-      "authors": [
-        "Wanting Zhang",
-        "Xiaofei Fu",
-        "Jiafeng Chen",
-        "Zenghao Xu",
-        "Guoying Zhu"
-      ],
-      "doi": "10.1016/j.ijid.2026.109374",
-      "arxiv_id": "",
-      "pubmed_id": "43243263"
-    },
-    {
-      "title": "Assessing the reliability of LLM-generated phenotype-genotype associations through external validation.",
-      "source": "PubMed",
-      "date": "2026-12-26T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43243076/",
-      "abstract": "Phenotype-genotype associations underpin precision medicine. However, the rapid growth of scientific evidence has made manual curation of these associations increasingly labor-intensive and incomplete. Large language models (LLMs) could generate this knowledge at scale, but how far their outputs are supported by established genomic knowledge bases remains unclear. Four LLMs, Claude Sonnet 4.6, DeepSeek V4 Flash, Gemini 3 Flash Preview, and GPT-5.5, were benchmarked on 6 zero-shot task categories covering forward and reverse phenotype-gene and phenotype-SNP generation. The resulting 4196 associations were verified through phenotype normalization, ontology mapping, identifier validation against Ensembl, and evidence matching in the GWAS Catalog and OMIM. Associations were assigned a fused evidence level of strong, moderate, weak, or none. Overall, 64.8% of generated associations had strong or moderate support from the GWAS Catalog or OMIM, 68.8% for phenotype-gene, and 54.1% for phenotype-SNP associations. Claude Sonnet 4.6 had the highest documentation rate at 69.3%, followed by GPT-5.5 at 66.1%, DeepSeek V4 Flash at 61.9%, and Gemini 3 Flash Preview at 59.7%. In a stratified manual review, 42.0% of sampled unmatched associations were attributed to ontology mapping mismatch or incomplete database coverage. Conversely, 12.0% (95% CI, 7.7-18.2) of documented associations were false positives, mostly automated phenotype matches of similar but biologically distinct traits. LLMs can support scalable generation of candidate phenotype-genotype associations. Performance varied substantially by relation type and was lower for SNP-level and rare disease associations, highlighting both the limitations of current genomic resources and the need for rigorous validation pipelines.",
-      "authors": [
-        "Caiwan Sun",
-        "Yi Xin",
-        "Sarah Zeng",
-        "Sudeep D Sunthankar",
-        "Wu-Chen Su",
-        "Jacob Lynn",
-        "Sergio Mundo",
-        "Mojgan Babanejad",
-        "QiPing Feng",
-        "Wei-Qi Wei"
-      ],
-      "doi": "10.1093/jamia/ocag217",
-      "arxiv_id": "",
-      "pubmed_id": "43243076"
-    },
-    {
-      "title": "Interpret the multimodal architecture of leukemia development: From genetic driving factors to clinical precision.",
-      "source": "PubMed",
-      "date": "2026-12-26T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43242860/",
-      "abstract": "Advances in genomics have transformed understanding of haematological malignancies from morphologically defined disorders into evolving molecular ecosystems. However, integrating genetic alterations, epigenetic reprogramming, clonal evolution, microenvironmental signalling and therapeutic response remains a major clinical challenge. This narrative review examines how multi-omic discoveries can be integrated to clarify leukemogenesis and improve diagnosis, risk stratification, targeted therapy, measurable residual disease (MRD) assessment and resistance management. Relevant literature addressing genomic and chromosomal abnormalities, epigenetic dysregulation, clonal haematopoiesis, genomic instability, tumour heterogeneity, microenvironmental interactions, targeted therapies and MRD was critically synthesised. Emphasis was placed on mechanistic links between molecular evolution and clinical decision-making. Leukemogenesis emerges as a dynamic evolutionary process involving initiating genetic lesions, epigenetic reprogramming, clonal expansion, microenvironmental selection and progressive genomic diversification. Multi-omic profiling can identify disease-defining alterations, therapeutic vulnerabilities and high-risk clonal configurations. However, targeted therapy may select resistant subclones, while persistent preleukaemic clones complicate MRD interpretation. Integration of serial molecular profiling, MRD kinetics and microenvironmental biology therefore provides a stronger framework for detecting resistance and guiding adaptive treatment. Major barriers include heterogeneous MRD methodologies, limited validation of multi-omic biomarkers, complex data interpretation, high costs and restricted access to advanced molecular diagnostics. Precision haematology should progress from static molecular classification toward longitudinal, evolution-guided management. Integrating multi-omics, MRD, clonal dynamics and microenvironmental biology may enable earlier detection of resistance, rational treatment adaptation and more equitable precision care.",
-      "authors": [
-        "Emmanuel Ifeanyi Obeagu"
-      ],
-      "doi": "10.1016/j.tranon.2026.103184",
-      "arxiv_id": "",
-      "pubmed_id": "43242860"
-    },
-    {
-      "title": "Phage-Mediated Multivalent Activator Amplification Enables Ultrasensitive CRISPR-Cas12a Detection of Escherichia coli O157:H7.",
-      "source": "PubMed",
-      "date": "2026-12-26T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43242588/",
-      "abstract": "CRISPR/Cas12a-based biosensors show great potential for pathogen detection, but current amplification strategies primarily enhance signal output after Cas12a activation, while upstream activation amplification remains relatively unexplored. Herein, we developed a phage-enabled multivalent activator amplification strategy for ultrasensitive Cas12a biosensing of Escherichia coli O157:H7. An engineered M13 phage was constructed by displaying an E. coli O157:H7-specific peptide on P3 protein and a streptavidin-binding peptide on P8 protein. Taking advantage of the highly repetitive architecture of M13 phage, which contains approximately 2700 copies of P8 protein per particle, the engineered phage served as a biological scaffold for the multivalent assembly of biotinylated Cas12a activators through streptavidin-biotin interactions. Each phage particle carried about 6890 Cas12a activators, enabling multiple activators to be associated with a single target-bound phage and potentially facilitating the activation of multiple Cas12a activation events. The phage-assisted activators exhibited enhanced Cas12a trans-cleavage activity compared with free activators at an equivalent concentration, demonstrating the functional advantage of this strategy. Coupled with aptamer-functionalized magnetic beads, the sensor exhibited a detection limit of 14.62 cfu/mL and showed excellent specificity and applicability in milk, pork, lettuce, and tap water. This work establishes engineered phages as multivalent biological scaffolds for improving CRISPR-based biosensing sensitivity.",
-      "authors": [
-        "Peihao Yuan",
-        "Jiaqi Yuan",
-        "Wenli Chen",
-        "Xiwen Huang",
-        "Jing Tan",
-        "Hui Tao",
-        "Wang Li",
-        "Qin Wu",
-        "Ying Xiong",
-        "Jiali Ren"
-      ],
-      "doi": "10.1021/acs.analchem.6c05393",
-      "arxiv_id": "",
-      "pubmed_id": "43242588"
-    },
-    {
-      "title": "Real-Time Analytical Decision Frameworks for Milk Quality and Dairy Safety: Matrix-Aware Integration of Electrochemical Sensing, Microfluidics, and Foodomics.",
-      "source": "PubMed",
-      "date": "2026-12-26T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43242383/",
-      "abstract": "Rapid analytical tools are increasingly proposed for milk quality control and dairy safety, yet their translation remains constrained by the complexity of milk as a fat-protein-mineral colloidal system. Safety-related findings involving foodborne pathogens, toxins, and regulated residues must take precedence in decision-making, while compositional and authenticity assessments address distinct quality-control objectives. This review evaluates electrochemical sensing, microfluidic platforms, and foodomics as complementary approaches for Salmonella , Listeria monocytogenes , Shiga toxin-producing Escherichia coli , aflatoxin M1, and veterinary-drug residues, and only then for compositional variation, processing-induced change, spoilage, and fraud. Electrochemical methods are useful for fast screening of residues, toxins, and abnormal redox patterns, but their reliability is often limited by electrode fouling, matrix-dependent baselines, and insufficient validation in real milk. Microfluidics can improve sample handling, reagent control, and miniaturized detection, including clustered regularly interspaced short palindromic repeats-Cas12a chips tested in milk, although clogging, analyte loss, and workflow compatibility remain important barriers. Foodomics provides molecular context for fermentation, heat treatment, storage, oxidation, and authenticity, but its interpretive strength depends on annotation confidence, external validation, and transparent chemometrics. The open question is whether a rapid signal remains valid when milk type, processing history, fat-protein composition, and regulatory thresholds change. This review proposes a decision framework that assigns rapid signals to five endpoint categories: pathogen and toxin safety, composition, authenticity, processing change, and spoilage. Findings involving pathogens, toxins, prohibited substances, or residues exceeding applicable regulatory limits are prioritized for safety-related decisions. Each endpoint is linked to an appropriate screening, verification, or confirmatory pathway. The review emphasizes endpoint-specific thresholds, matrix-stratified validation, conflict mapping between rapid and confirmatory methods, and reporting standards that can make dairy analytical decisions more reproducible and industrially credible.",
-      "authors": [
-        "Tan Hoang Le"
-      ],
-      "doi": "10.1177/15353141261517993",
-      "arxiv_id": "",
-      "pubmed_id": "43242383"
-    },
-    {
-      "title": "MOCKDOCK: A Practical Evaluation of Chemical Language Models in Structure-Based Drug Discovery",
-      "source": "bioRxiv",
-      "date": "2026-12-26T00:00:00+00:00",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774895v1",
-      "abstract": "Structure-guided analog design often involves generating new molecules that retain a fragment of a ligand with a known binding pose. However, standardized benchmarks for chemical language models (CLMs) focus primarily on unconstrained de novo generation, largely overlooking fragment-constrained generation. Existing structure-based benchmarks also have limitations, as they often rely on docking scores rather than evaluating predicted binding poses against experimental structures. To address these limitations, we introduce MOCKDOCK, a structure-based benchmark that uses conserved core fragments from co-crystallized chemical series to evaluate fragment-constrained generation and docking accuracy against crystallographic poses. We used MOCKDOCK to evaluate nine CLMs across seven protein-ligand systems selected based on strong correlations between docking scores and experimental bioactivity. All models were evaluated under the same oracle budget. We found that generation performance strongly depended on the starting fragment. For certain fragments, models frequently generated in-valid and non-unique molecules. Across di[ff]erent model architectures, molecules with improved docking scores often showed greater synthetic complexity and more structural liabilities than compounds from human-designed series. MOCKDOCK provides a more rigorous benchmark for evaluating whether CLMs can generate chemically reasonable, synthetically tractable analogs with predicted binding poses consistent with experimental structures.",
-      "authors": [
-        "Lin, S.-H.",
-        "Novy, B.",
-        "Dey, R.",
-        "Popov, K. I."
-      ],
-      "doi": "10.64898/2026.12.17.774895",
-      "arxiv_id": "",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Finding the sweet spot: Controlled gradient chamber reveals physiological mechanisms of fungal nutrient chemotropism",
-      "source": "bioRxiv",
-      "date": "2026-12-26T00:00:00+00:00",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776796v1",
-      "abstract": "Microbes must acquire resources to replicate, form colonies, or infect hosts. Most filamentous fungi have long multinucleate cells that are not motile and exhibit chemotropism to seek out nutrients. Chemotropism is necessary for fungi to thrive in complex environments and is a critical feature of host infection for many plant and animal pathogens. A detailed mechanistic understanding of chemotropism may therefore inform the development of novel treatments for fungal disease. Some details are known about molecular mechanisms of nutrient chemotropism in filamentous fungi, where mitogen-activated protein kinase cascades and other signaling mechanisms play a role. However, little is known about the physiological mechanisms underlying the process. We developed chambers and image processing code to track fungal growth microscopically in a nutrient gradient and tracked the growth of nearly 50,000 hyphae across ten different gradients to analyze glucose chemotropism. We observed chemotropism towards the nonmetabolizable glucose analog 2-deoxyglucose, demonstrating that detection of specific molecules plays a role in chemotropism, as opposed to a model in which chemotropism is simply reflective of increased growth where nutrients are available. Analysis of fungal growth direction, speed, and branching in glucose gradients shows chemotropism is most accurate in a narrow range of glucose concentrations and is accomplished through a combination of fungal cells turning towards nutrients and growing faster when growing towards higher nutrient concentrations. Additionally, we have evidence cells may initiate growth and branch towards nutrients. Longer cells are better able to find and grow up a glucose gradient than shorter cells. These data may suggest fungi may integrate information about relative nutrient concentrations across time and/or the length of the fungal cell to detect nutrients and direct growth towards nutrients. Alternatively, fungal chemotropism could be accomplished through a combination of molecular sensing of nutrients and emergent properties of hyphal network development. Our data suggest a new physiological model through which microbes seek and find nutrients in heterogeneous environments.",
-      "authors": [
-        "Xue, N.",
-        "Schnirman, R. E.",
-        "Coradetti, S. T.",
-        "Dufresne, E. R.",
-        "Huberman, L. B."
-      ],
-      "doi": "10.64898/2026.12.25.776796",
-      "arxiv_id": "",
-      "pubmed_id": ""
     },
     {
       "title": "Beyond Visual Diagnosis: A Knowledge-Grounded Multimodal Framework for Multi-Crop Disease Diagnosis and Advisory",
@@ -620,6 +646,39 @@
       "pubmed_id": ""
     },
     {
+      "title": "A probabilistic language model for phylogenetic timetrees",
+      "source": "bioRxiv",
+      "date": "2026-12-28T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775426v1",
+      "abstract": "Phylogenetic trees record population and evolutionary dynamics across scales, from B-cell affinity maturation to viral transmission and macroevolutionary diversification. Traditional likelihood-based models face a tradeoff between biological realism and tractability: simple models are too restrictive for complex dynamics, whereas richer models often have intractable likelihoods. Simulation-based inference bypasses analytical likelihoods, yet existing approaches rely on non-sufficient summary statistics or discriminative tree encoders and do not define a normalized, generative probability distribution over the space of unlabeled timetrees. We introduce TimetreeLM, an autoregressive probabilistic language model over unlabeled ranked tree shapes and timetrees. Representing an n-leaf tree bijectively as a forward-in-time sequence of O(n) evolutionary events scales subquadratically to thousands of leaves while extracting training signal from every event in each simulated tree. TimetreeLM models lineage attachment as a residual from the universal neutral law shared by homogeneous branching and coalescent processes. A shape-time factorization separates clock-free branching topology from continuous waiting times inside a single differentiable neural likelihood. We prove that this architecture universally approximates any continuous conditional distribution over unlabeled ranked timetrees. Trained once on forward simulations, TimetreeLM turns any phylogenetic simulator into a fast, differentiable timetree likelihood supporting Bayesian posterior inference, exact Bayes factors, multi-tree likelihood pooling, and likelihood-based diagnostics. On held-out constant-rate birth-death trees, TimetreeLM reproduces exact analytical tree densities to 0.0006 nats per event and approaches the Neyman-Pearson likelihood-ratio ceiling. On viral phylodynamic benchmarks (including a Zurich HIV-1 cluster), it matches fixed-tree Bayesian MCMC while surpassing deep networks trained on 133x more simulations in model selection and across most parameter estimates. Across empirical macroevolutionary radiations, TimetreeLM matches published lineage-heterogeneous MCMC estimates and enables full-tree Bayesian comparison and power analysis for likelihood-free age-dependent speciation models. Heritable rate variation decisively outperforms species-age dependence across 42 bird radiations (both timed and clock-free) and across cetaceans, conifers, and eucalypts in clock-free tree shape. Together, the trained likelihood and its clock-free shape marginal recover non-identifiability ridges via Fisher information analysis, flag clock-calibration artifacts, and map where misspecified branching models fail across tree depth.",
+      "authors": [
+        "Jennings-Shaffer, C.",
+        "Chen, Z.",
+        "Sung, K.",
+        "Palacios, J. A.",
+        "Matsen, F. A."
+      ],
+      "doi": "10.64898/2026.12.22.775426",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Folding Pathway Engineering of the Curvature of Genetically Encoded RNA Filaments",
+      "source": "bioRxiv",
+      "date": "2026-12-28T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777084v1",
+      "abstract": "Curved protein filaments that store elastic strain drive membrane remodeling in cells. Genetically encoded RNA origami filaments have been built to mimic such cytoskeleton filaments but so far involved straight filaments from unstrained RNA tiles. Here, we develop two-helix RNA origami tiles that fold while being transcribed and quickly self-assemble isothermally end-to-end into filaments of various shapes. Filament shape is set not only by the sequence but also by the order in which the tile folds during transcription: when an internal kissing loop pairs before the tile is complete, the tile is trapped in a bent, strained state and assembles into curved filaments and rings, whereas shifting the transcription start site abolishes the ordered assembly. Simulations estimate the stored strain at about 4.5 kBT per tile. The curved state is kinetically trapped, and the filaments slowly straighten within weeks without coming apart. Aptamers inserted at defined sites remain accessible to binding partners, and filaments can be anchored to lipid membranes. In this approach, folding order becomes a design parameter for genetically encoded RNA filaments, laying a foundation for an RNA-based membrane-constriction module for synthetic cells.",
+      "authors": [
+        "Yang, Y.",
+        "Fan, D.",
+        "Jodeh, A.",
+        "Dekker, C."
+      ],
+      "doi": "10.64898/2026.12.28.777084",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
       "title": "Distinct Lexical-Semantic and Spoken-Fluency Dimensions of Cognitive Performance",
       "source": "medRxiv",
       "date": "2026-12-27T00:00:00+00:00",
@@ -700,7 +759,7 @@
     {
       "source": "PubMed",
       "success": true,
-      "count": 12,
+      "count": 14,
       "error": ""
     },
     {
