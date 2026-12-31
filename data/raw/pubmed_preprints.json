@@ -1,8 +1,34 @@
 {
-  "fetched_at": "2026-12-30T07:50:26.417063+00:00",
+  "fetched_at": "2026-12-31T07:54:11.554605+00:00",
   "query": "(\"pathogenomics\"[Title/Abstract]) OR (\"infectious disease genomics\"[Title/Abstract] OR (infectious[Title/Abstract] AND disease[Title/Abstract] AND genomics[Title/Abstract])) OR (\"pathogen genomics\"[Title/Abstract] OR (pathogen[Title/Abstract] AND genomics[Title/Abstract])) OR (\"microbial genomics\"[Title/Abstract] OR (microbial[Title/Abstract] AND genomics[Title/Abstract])) OR (\"microbial genetics infectious disease\"[Title/Abstract] OR (microbial[Title/Abstract] AND genetics[Title/Abstract] AND infectious[Title/Abstract] AND disease[Title/Abstract])) OR (\"pathogen gene regulation\"[Title/Abstract] OR (pathogen[Title/Abstract] AND gene[Title/Abstract] AND regulation[Title/Abstract])) OR (\"pathogen virulence gene\"[Title/Abstract] OR (pathogen[Title/Abstract] AND virulence[Title/Abstract] AND gene[Title/Abstract])) OR (\"resistance gene pathogen\"[Title/Abstract] OR (resistance[Title/Abstract] AND gene[Title/Abstract] AND pathogen[Title/Abstract])) OR (\"host gene expression infection\"[Title/Abstract] OR (host[Title/Abstract] AND gene[Title/Abstract] AND expression[Title/Abstract] AND infection[Title/Abstract])) OR (\"host response transcriptomics infection\"[Title/Abstract] OR (host[Title/Abstract] AND response[Title/Abstract] AND transcriptomics[Title/Abstract] AND infection[Title/Abstract])) OR (\"pathogen evolution\"[Title/Abstract] OR (pathogen[Title/Abstract] AND evolution[Title/Abstract])) OR (\"pathogen surveillance\"[Title/Abstract] OR (pathogen[Title/Abstract] AND surveillance[Title/Abstract])) OR (\"unknown pathogen discovery\"[Title/Abstract] OR (unknown[Title/Abstract] AND pathogen[Title/Abstract] AND discovery[Title/Abstract])) OR (\"clinical metagenomics\"[Title/Abstract] OR (clinical[Title/Abstract] AND metagenomics[Title/Abstract])) OR (\"metagenomics pathogen detection\"[Title/Abstract] OR (metagenomics[Title/Abstract] AND pathogen[Title/Abstract] AND detection[Title/Abstract])) OR (\"host-pathogen interaction\"[Title/Abstract] OR (host[Title/Abstract] AND pathogen[Title/Abstract] AND interaction[Title/Abstract])) OR (\"infectious disease surveillance\"[Title/Abstract] OR (infectious[Title/Abstract] AND disease[Title/Abstract] AND surveillance[Title/Abstract])) OR (\"pathogen variant tracking\"[Title/Abstract] OR (pathogen[Title/Abstract] AND variant[Title/Abstract] AND tracking[Title/Abstract]))",
-  "count": 37,
+  "count": 48,
   "papers": [
+    {
+      "title": "Global genomic and phenotypic characterization of the emerging O10:K4 Vibrio parahaemolyticus serotype with increased virulence potential.",
+      "source": "PubMed",
+      "date": "2027-12-01T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256719/",
+      "abstract": "Vibrio parahaemolyticus is a major seafood-borne pathogen causing gastroenteritis and severe invasive disease worldwide. Although the pandemic O3:K6 serotype has dominated global infections for decades, the emerging O10:K4 serotype has raised increasing public health concern. In this study, we investigated a large foodborne outbreak in Zhuhai, southern China, and identified O10:K4 as a prominent outbreak-associated serotype. Whole-genome sequencing revealed that O10:K4 isolates belonged to pandemic ST3 and carried key virulence genes, including tlh, tdh, and T3SS2 components. Screening 17,043 publicly available genomes using the conserved O10:K4 antigen-determining region identified additional previously unassigned O10:K4 isolates from coastal China, the USA, and the UK, indicating broader dissemination than previously recognized. Phylogenomic analyses demonstrated that O10:K4 isolates comprised at least two distinct genomic backgrounds. Comparative genomics revealed that, relative to prevalent O3:K6 strains, O10:K4 strains differed in the O- and K-antigen biosynthesis loci and harboured an O10:K4-specific segment likely acquired from V . alginolyticus , with an additional deletion of a putrescine utilization-associated region relative to the O3:K6 refesrence strain RIMD2210633. Phenotypic assays showed substantial overlap between O10:K4 and O3:K6 isolates in motility, DNA damage sensitivity, hemolytic activity, adhesion, and cytotoxicity, whereas O10:K4 isolates generally exhibited enhanced biofilm formation and increased resistance to macrophage phagocytosis. Moreover, clinical O10:K4 isolates exhibited significantly greater virulence than O3:K6 strains in zebrafish and mouse infection models, causing higher mortality and earlier death. Collectively, our findings identify O10:K4 as an emerging globally disseminated serotype with distinct genomic features and increased in vivo virulence, underscoring the need for strengthened global surveillance.",
+      "authors": [
+        "Haoyuan Lun",
+        "Hizbullah Khan",
+        "Ziyi Cao",
+        "Yuyan Mao",
+        "Yanmei Fang",
+        "Junhuan Wang",
+        "Huitao Huang",
+        "Le Li",
+        "Ping Ouyang",
+        "Asifullah Khan",
+        "Ying Zhang",
+        "Guangxian Xu",
+        "Dan Gu",
+        "Kaisong Huang"
+      ],
+      "doi": "10.1080/22221751.2026.2783515",
+      "arxiv_id": "",
+      "pubmed_id": "43256719"
+    },
     {
       "title": "Programmable CRISPR-Cas9 host depletion improves microbial detection in metagenomic wildlife surveillance.",
       "source": "PubMed",
@@ -50,6 +76,268 @@
       "pubmed_id": "43250179"
     },
     {
+      "title": "Multi-omics integration maps the molecular architecture and clinical vulnerabilities of the MGUS-SMM-myeloma continuum.",
+      "source": "PubMed",
+      "date": "2026-12-31T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106082/",
+      "abstract": "Clinical frameworks for monoclonal gammopathies rely mainly on cytogenetics and serological biomarkers, but these approaches overlook epigenetic plasticity, microenvironmental remodeling, and metabolic adaptation that drive progression and therapeutic resistance. This review synthesizes recent multi-omic evidence to define a clinically oriented framework for risk stratification and early intervention. We performed a focused narrative review guided by SANRA principles. PubMed/MEDLINE, Scopus, and Web of Science were searched from January 2015 to December 2025 using terms for multiple myeloma, monoclonal gammopathy, MGUS, smoldering myeloma, multi-omics, single-cell, spatial transcriptomics, proteomics, metabolomics, epigenomics, and liquid biopsy. Original cohort and translational studies relevant to plasma cell disorders were prioritized. Genomics reveals structural variation, noncoding drivers, APOBEC mutagenesis, and subclonal evolution beyond FISH. Epigenomics links t(4;14)/NSD2 and chromatin accessibility to drug sensitivity and persister states. Single-cell transcriptomics exposes intraclonal heterogeneity and early immune dysfunction, while proteomics and metabolomics identify mRNA-protein discordance, metabolic dependencies, and sensitive residual disease detection. Integrative models can resolve clone-niche interactions that shape progression from MGUS/SMM to myeloma, although most require external validation. Multi-omics refines biological understanding and reveals actionable vulnerabilities in monoclonal gammopathies. Clinically useful implementation will require parsimonious, validated models combining existing assays with selected high-resolution modalities to improve precursor risk prediction and stratified early intervention.",
+      "authors": [
+        "Zohid Juraev",
+        "Forouzan Bahmani",
+        "Azin Taki",
+        "Kattabek Abdiev"
+      ],
+      "doi": "10.1080/16078454.2026.2770284",
+      "arxiv_id": "",
+      "pubmed_id": "43106082"
+    },
+    {
+      "title": "HyLnc: a hybrid deep learning and feature-based approach for long non-coding RNA prediction.",
+      "source": "PubMed",
+      "date": "2026-12-31T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42716909/",
+      "abstract": "Long non-coding RNAs (lncRNAs) play important roles in gene regulation, development and disease, yet accurate identification of lncRNAs from transcriptomic data remains a major computational challenge. Existing methods often rely either on handcrafted sequence features or deep learning approaches, each with their inherent limitations in capturing the full complexity of RNA sequences. In this study, we proposed HyLnc, a computational framework that integrates transformer-based contextual embeddings with biologically meaningful sequence features for improved lncRNA prediction. A custom BERT-based model was first pre-trained on a large corpus of metazoan RNA sequences using a masked language modelling strategy to learn contextual nucleotide dependencies. The model was subsequently fine-tuned on curated datasets of lncRNAs and protein-coding transcripts and 256-dimensional deep sequence embeddings were extracted. Parallelly, 348 handcrafted features, including ORF characteristics, untranslated region (UTR) properties, nucleotide composition and Fickett scores, were computed. A multi-stage feature selection strategy was applied to identify the most informative features, resulting in optimized hybrid feature sets. Multiple machine learning classifiers were evaluated, with the RF model achieving the best performance. The proposed framework attained an accuracy of 91.30%, F1-score of 91.23% and MCC of 82.60 on an independent validation dataset, outperforming several existing lncRNA prediction tools. Thus, HyLnc demonstrates that integrating deep contextual representations with biologically interpretable features enhances lncRNA prediction. This approach provides a robust and scalable solution for large-scale transcriptome annotation and can be extended to other sequence-based prediction.",
+      "authors": [
+        "Amrit Venkatesan",
+        "Prashasti Sinha",
+        "Jolly Basak",
+        "Ranjit Prasad Bahadur"
+      ],
+      "doi": "10.1080/15476286.2026.2731913",
+      "arxiv_id": "",
+      "pubmed_id": "42716909"
+    },
+    {
+      "title": "Beyond antigen matching: compatibility intelligence theory for transfusion as an emergent biological system.",
+      "source": "PubMed",
+      "date": "2026-12-31T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42704814/",
+      "abstract": "Despite major advances in serologic testing, extended phenotyping, and blood group genomics, clinically similar transfusion exposures may result in markedly different immune and clinical outcomes. Existing compatibility strategies do not fully explain this biological variability. To examine transfusion compatibility as an emergent donor-recipient biological state and propose a systems-level conceptual framework that integrates established biological determinants into a testable model for future precision transfusion medicine. This narrative review critically synthesizes current evidence from blood group genomics, recipient immunobiology, inflammation, disease-specific biology, transfusion medicine, and computational prediction. The proposed framework distinguishes Compatibility Intelligence Theory (CIT) as a biological interpretation from Precision Transfusion Intelligence (PTI) as its potential clinician-supervised translational application. The review argues that transfusion compatibility is shaped by interactions among donor genetics, recipient immune biology, inflammatory physiology, disease context, transfusion history, and longitudinal adaptation rather than by antigen matching alone. CIT provides an organizational framework for integrating these determinants, whereas PTI describes a possible clinician-supervised translation. To address current feasibility, the revised framework separates variables into routinely measurable, contextually available but incompletely standardized, and research-stage domains, and proposes a staged strategy for deriving rather than assuming their quantitative weights. Any clinical implementation would require comparative validation against current serologic, phenotypic, and genotype-based practice. Compatibility Intelligence Theory offers a testable systems-level framework for understanding transfusion compatibility without replacing established transfusion practices. The framework is not presented as a ready-to-use score: currently measurable variables can be organized for structured risk review, whereas inflammatory, immunogenetic, and multi-omic inputs require prospective standardization and validation. If future studies demonstrate incremental predictive and patient-centered benefit, CIT-informed PTI could support an adaptive, evidence-based extension of current precision transfusion practice.",
+      "authors": [
+        "Ahmed M Hjazi"
+      ],
+      "doi": "10.1080/16078454.2026.2729588",
+      "arxiv_id": "",
+      "pubmed_id": "42704814"
+    },
+    {
+      "title": "Genomic analyses identify nosocomial transmission of ST23 carbapenem-resistant hypervirulent Klebsiella pneumoniae mediated by a conjugative IncFII K2 NDM-1 plasmid.",
+      "source": "PubMed",
+      "date": "2026-12-31T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42070149/",
+      "abstract": "The World Health Organization has identified ST23 carbapenem-resistant hypervirulent Klebsiella pneumoniae (CR-hvKP) as a critical public health threat. Through China's national surveillance system (BRICS), we identified and characterized ST23 CR-hvKP bloodstream isolates from 2019-2023. Among 1069 CRKP bloodstream isolates, four ST23-K1 strains (0.37%) were detected across two hospitals, including a nosocomial transmission pair (differing by only 2 core SNPs). Clinical outcomes revealed that three of the four patients achieved recovery following appropriate antibiotic therapy, with one mortality case attributed to underlying comorbidities. All four ST23 isolates demonstrated resistance to multiple antibiotics, indicating a pattern of multidrug resistance. Genomic analysis uncovered diverse resistance mechanisms: the nosocomial transmission pair possessed conjugative IncFII K2 NDM-1 plasmids, while the others harbored conjugative IncFII K34 KPC-2 plasmids, which exhibited reduced carbapenem resistance attributed to the downregulation of bla KPC-2 expression. Conjugation assays revealed high transferability (10 -5 for IncFII K2 NDM-1; 10 -4 for IncFII K34 KPC-2). Whole-plasmid comparative genomics analysis suggested that the IncFII K2 NDM-1 plasmids shared > 99% identity with historical IncFII K2 plasmid backbones from Chinese K. pneumoniae isolates (2014-2022), suggesting local evolution. Notably, only 4.4% (26/590) of global IncFII K2 plasmids carried bla NDM-1 and all IncFII K2 NDM-1 plasmids maintain conjugative potential. All strains harbored conserved virulence plasmids and maintained hypervirulence, as indicated by a mouse infection model, with the exception of one strain that exhibited cps mutations. This study reports the first genomic evidence of a high-frequency conjugative IncFII K2 NDM-1 plasmid in a hospital-transmitted ST23 CR-hvKP clone, highlighting the need for plasmid-focused surveillance to control this potential threat.",
+      "authors": [
+        "Tao Chen",
+        "Xueting Wang",
+        "Luying Xiong",
+        "Yan Geng",
+        "Hui Ding",
+        "Yunbo Chen",
+        "Ping Shen",
+        "Yonghong Xiao"
+      ],
+      "doi": "10.1080/21505594.2026.2668167",
+      "arxiv_id": "",
+      "pubmed_id": "42070149"
+    },
+    {
+      "title": "Tokenizing loops of antibodies.",
+      "source": "PubMed",
+      "date": "2026-12-31T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41936024/",
+      "abstract": "The complementarity-determining regions (CDRs) of antibodies are loop structures that are key to their interactions with antigens and are of high importance to the design of novel biologics. Existing approaches for characterizing the diversity of CDRs have limited coverage and cannot be readily incorporated into protein foundation models. Here we introduce ImmunoGlobulin LOOp Tokenizer, Igloo, a multimodal antibody loop tokenizer that encodes backbone dihedral angles and sequence. Igloo is trained using a contrastive learning objective to map loops with similar backbone dihedral angles closer together in latent space. Compared to state-of-the-art protein encoding approaches, Igloo can efficiently retrieve the closest matching loop structures from a structural antibody database, outperforming the existing methods on identifying similar H3 loops by 6.1%. Igloo assigns tokens to all loops, addressing the limited coverage issue of canonical clusters, while retaining the ability to recover canonical loop conformations. To demonstrate the versatility of Igloo tokens, we show that they can be incorporated into protein language models with IglooLM and IglooALM. On predicting binding affinity of heavy chain variants, IglooLM outperforms the base protein language model on 8 out of 10 antibody-antigen targets. Additionally, it is on par with existing state-of-the-art sequence-based and multimodal protein language models, performing comparably to models with 7 × more parameters. IglooALM samples antibody loops which are diverse in sequence and more consistent in structure than state-of-the-art antibody inverse folding models. We show that Igloo can rapidly and scalably prioritize functional antibody variants from large mutagenesis libraries, achieving a 1.9 × enrichment of experimentally validated HER2 binders in a zero-shot setting. Igloo demonstrates the benefit of introducing multimodal tokens for antibody loops for encoding their diverse landscape, improving protein foundation models, and for antibody CDR design.",
+      "authors": [
+        "Ada Fang",
+        "Robert G Alberstein",
+        "Simon Kelow",
+        "Frédéric A Dreyer"
+      ],
+      "doi": "10.1080/19420862.2026.2645271",
+      "arxiv_id": "",
+      "pubmed_id": "41936024"
+    },
+    {
+      "title": "Immunoglobulin A protease from Sutterella wadsworthensis modifies outcome of infection with Campylobacter jejuni and is associated with microbiome diversity.",
+      "source": "PubMed",
+      "date": "2026-12-31T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41496502/",
+      "abstract": "Sutterella wadsworthensis is an enigmatic member of the microbiota, previously reported to be present in healthy humans yet also associated with certain gut diseases and their therapeutic outcomes. Here, we report on S. wadsworthensis classified to S. wadsworthensis _A that encodes an immunoglobulin A (IgA) protease that digests human IgA1 and IgA2 but not mouse IgA. The activity of this IgA protease could influence the trajectory of Campylobacter jejuni infection in human epithelial cells and phagocytosis in primary neutrophils. Comparative genomics and screening of metagenomic samples revealed that the protease shared sequence identity with an IgA protease from a bacterium that colonized other mammals and that S. wadsworthensis harboring IgA protease can be detected in individuals globally. Individuals positive for S. wadsworthensis IgA protease in China and Fiji (detection at >90% similarity) were found to have a different microbiome when compared to individuals where the protease was not detected. Phylogenetic analysis of pathogen IgA proteases along with IgA proteases from members of the microbiota suggested that there may be a unique subset of microbiota-derived IgA proteases. Our results highlight the importance of taxonomic resolution in microbiome studies and identify a subgroup of S. wadsworthensis that may be of potential clinical relevance.",
+      "authors": [
+        "Marwan E Majzoub",
+        "Fernando S Santiago",
+        "Shreeya S Raich",
+        "Prakruti Sirigeri",
+        "Isidora Simovic",
+        "Nicodemus Tedla",
+        "Nadeem O Kaakoush"
+      ],
+      "doi": "10.1080/19490976.2025.2611543",
+      "arxiv_id": "",
+      "pubmed_id": "41496502"
+    },
+    {
+      "title": "O‑Island 28 encodes a type I secretion and RTX adhesion system regulated by RstA and required for early EHEC O157:H7 adherence.",
+      "source": "PubMed",
+      "date": "2026-12-31T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41455103/",
+      "abstract": "Enterohemorrhagic Escherichia coli (EHEC) is a leading foodborne pathogen worldwide that causes severe diarrheal disease, hemorrhagic colitis, and hemolytic uremic syndrome, representing a significant threat to public health. O-islands are discrete genomic regions absent from nonpathogenic E. coli K-12 but present in EHEC O157:H7, many of which correspond to or overlap with pathogenicity islands (PAIs) that contribute to virulence. Among these O-islands, O‑Island 28 (OI‑28) in EHEC O157:H7 is a conserved genomic island predicted to encode a complete type I secretion system (T1SS) and two RTX family proteins, but its role in pathogenesis has remained unclear. Here, we show that deletion of OI‑28 markedly reduces epithelial adherence and intestinal colonization in mice without affecting in vitro growth. Mechanistically, OI‑28 is activated by the response regulator RstA, and RstA binds directly to the OI‑28 regulatory region. Consistent with the calcium-dependent folding of RTX adhesins, extracellular Ca 2+ enhances OI‑28 expression and T1SS-dependent adherence in an RstA-dependent manner, and dietary calcium depletion reduces early colonization in vivo. Comparative genomics further demonstrated that OI‑28 is required for the colonization of multiple pathogenic E. coli strains. Collectively, these findings demonstrate that OI‑28 is an RstA‑activated, calcium‑responsive T1SS secretion system that is conserved across pathogenic E. coli strains and is essential for efficient epithelial adherence and early intestinal colonization.",
+      "authors": [
+        "Tianshui Niu",
+        "Mengqian Huang",
+        "Fei He",
+        "Xianjuan Yu",
+        "Aifeng Chen",
+        "Yan Shi",
+        "Jiaying Han",
+        "Xiang Lian",
+        "Junwei Su",
+        "Yutao Liu",
+        "Chuhui Ru"
+      ],
+      "doi": "10.1080/19490976.2025.2609461",
+      "arxiv_id": "",
+      "pubmed_id": "41455103"
+    },
+    {
+      "title": "Chemical recruitment of LC3 to mitochondria promotes mitochondrial turnover and improves mitochondrial health.",
+      "source": "PubMed",
+      "date": "2026-12-30T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258557/",
+      "abstract": "Mitochondrial dysfunction drives aging and numerous human diseases. When mitophagy, the autophagic clearance of damaged mitochondria, fails, defective organelles accumulate and impair cellular health. Strategies that eliminate damaged mitochondria while promoting the regeneration of healthy mitochondria hold therapeutic promise but remain technically challenging. Here, we describe mitochondria-targeted autophagy catalysts (MiTACs), a rationally designed class of heterobifunctional small molecules that recruit the autophagy protein LC3 directly to mitochondria for degradation. The lead analog, MiTAC2, activates mitophagy independently of canonical PINK1/Parkin signaling and known mitophagy receptors, while concurrently driving compensatory mitochondrial biogenesis, thereby enhancing mitochondrial turnover and improving mitochondrial quality and metabolic function. In senescent myoblasts, a model of mitochondrial damage and aging, MiTAC2 enhances mitochondrial membrane potential, mass, network integrity, and cellular metabolism. These findings establish MiTACs as a chemical strategy to restore mitochondrial homeostasis and provide a foundation for therapeutic development for diseases characterized by the accumulation of defective mitochondria.",
+      "authors": [
+        "Poonam Yadav",
+        "Alina B Khan",
+        "Subhashis Debsharma",
+        "Pinki Sihag",
+        "Enysa B Moore",
+        "Kusaji P Raul",
+        "Mirae Kim",
+        "Nyssa M Morgan",
+        "Stephanie A Zlatic",
+        "Alicia R Lane",
+        "Srinu Paladugu",
+        "Eric J Miller",
+        "Victor Faundez",
+        "Young C Jang",
+        "Monika Raj",
+        "Anupam Patgiri"
+      ],
+      "doi": "10.1016/j.chembiol.2026.12.006",
+      "arxiv_id": "",
+      "pubmed_id": "43258557"
+    },
+    {
+      "title": "Genome-based identification and molecular detection of a novel Anaplasma species in Goats, China.",
+      "source": "PubMed",
+      "date": "2026-12-30T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258430/",
+      "abstract": "A previously unrecognized Anaplasma species was identified in goats from Shandong Province, China. We characterized its genome and investigated its presence in goats and ticks, provisionally naming it Candidatus Anaplasma cheelooensis. During 2021-2022, metagenomic sequencing of blood from a sick goat kid yielded a 1.13-Mb Anaplasma genome with 45.3% G+C content and only 77.0%-77.6% nucleotide identity to recognized Anaplasma species. Whole-genome and gltA-based phylogenies placed the organism in a distinct lineage related to A. phagocytophilum, A. platys, and A. bovis. Specific PCR detected the organism in 37/53 goat blood samples and 7/145 Haemaphysalis longicornis ticks from the same region; gltA sequences shared 97.9%-100% identity. These findings provide genome-level evidence for a candidate novel Anaplasma species circulating in small ruminants and ticks. Its pathogenicity, vector competence, host range, and zoonotic potential require further investigation.",
+      "authors": [
+        "Cheng Li",
+        "Hui-Jun Yu",
+        "Li-Feng Du",
+        "Ming-Zhu Zhang",
+        "Luo-Yuan Xia",
+        "Zhe-Tao Lin",
+        "Bai-Hui Wang",
+        "Xiao-Yu Han",
+        "Ning Wang",
+        "Wan-Ying Gao",
+        "Run-Ze Ye",
+        "Jin-Yue Liu",
+        "Shi-Jing Shen",
+        "Xiao-Ming Cui",
+        "Wen-Qiang Shi",
+        "Xiao-Yu Shi",
+        "Yi Sun",
+        "Jia-Fu Jiang",
+        "Na Jia",
+        "Lin Zhao",
+        "Wu-Chun Cao"
+      ],
+      "doi": "10.1016/j.ttbdis.2026.102748",
+      "arxiv_id": "",
+      "pubmed_id": "43258430"
+    },
+    {
+      "title": "Genome characterization and comparative genomics of Borrelia yangtzensis from South Korea.",
+      "source": "PubMed",
+      "date": "2026-12-30T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258429/",
+      "abstract": "Borrelia yangtzensis is an emerging tick-borne pathogen in East Asia with an expanding geographic distribution and documented cases of human infection. Whole-genome sequences from South Korea remain scarce, which limits comparative analysis of regional strains. Here, we report the genome assembly of B. yangtzensis strain KZ-Bo4, isolated from an Ixodes larva collected during wild rodent surveillance in South Korea. The assembly comprises a 921,089-bp linear chromosome and 13 plasmid sequences, and its eight-locus MLST profile matches ST1232. While the chromosomal backbone is conserved relative to Japanese reference strains, plasmid inventories and architectures vary substantially. Comparative analysis of KZ-Bo4, CW61, and Miyako4E3 identified 894 shared gene clusters and 310 clusters detected only in KZ-Bo4 within this three-strain panel. Strain KZ-Bo4 carries a 61.7-kb linear plasmid, designated lp32-5+7, containing both cp32-5-like and cp32-7-like partition loci, as well as the composite plasmid cp32-28-4 shared with Miyako4E3. Two distinct candidate Vmp-like sequence E (vlsE) loci with adjacent silent cassette arrays were recovered on lp28-8 and lp28-13 contigs and supported by long-read spanning alignments and locus-specific DNA PCR. Under standard in vitro culture conditions at passage 4, RT-PCR detected transcription of the lp28-8 vlsE locus, whereas the lp28-13 vlsE transcript was not detected. In addition, the predicted lp28-13 VlsE sequence contains an RDDR motif within the region aligned to invariable region 6 (IR6). Together, this genome provides a South Korean reference for investigating plasmid plasticity, gene content, and vlsE diversity in B. yangtzensis.",
+      "authors": [
+        "Sunwoo Hwang",
+        "Man Su Kim",
+        "Miru Lee",
+        "Ji-Ae Choi",
+        "Gun Lee",
+        "Yeon Hee Yoon",
+        "Sook Park",
+        "Sanghee Park",
+        "Jun-Gyu Park",
+        "Seon Do Hwang"
+      ],
+      "doi": "10.1016/j.ttbdis.2026.102747",
+      "arxiv_id": "",
+      "pubmed_id": "43258429"
+    },
+    {
+      "title": "Isolation Characteristics and Antimicrobial Resistance of S treptococcus pneumoniae in Patients From the Maternal and Child Health Hospital of Hubei Province From 2016 to 2024: Cross-Sectional Study.",
+      "source": "PubMed",
+      "date": "2026-12-30T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258066/",
+      "abstract": "Streptococcus pneumoniae is a major pathogen responsible for morbidity and mortality in children and older adults. The study aimed to investigate the isolation characteristics and antimicrobial resistance of S pneumoniae from respiratory specimens and blood among patients at the Maternal and Child Health Hospital of Hubei Province, China. This observational, retrospective study was conducted using clinical and laboratory data collected from patients at the Maternal and Child Health Hospital of Hubei Province from 2016 to 2024. Patients were tested for S pneumoniae through the isolation and culture of respiratory specimens or blood. A logistic regression model was used to explore factors influencing S pneumoniae detection. A total of 233,120 patients who received S pneumoniae testing were included in this study, accounting for 234,560 patient visits. The positivity rate of S pneumoniae was 1.58% (95% CI 1.53%-1.63%) in the overall population, with rates of 2.76% (95% CI 2.67%-2.85%) and 0.58‰ (95% CI 0.49‰-0.70‰) among those tested using respiratory specimens and blood, respectively. Younger patients, outpatients, patients with acute upper respiratory infection, bronchitis, pneumonia, otitis media, or central nervous system infection, and patients presenting before the COVID-19 pandemic had higher positivity rates (all P <.05). S pneumoniae exhibited the highest resistance rate to erythromycin (99.37%, 95% CI 99.07%-99.57%). The positivity rate of S pneumoniae was low among patients in Hubei Province from 2016 to 2024 and was influenced by multiple factors. S pneumoniae exhibited a high resistance rate to erythromycin. Future investigations into S pneumoniae serotypes and vaccine coverage are needed to guide immunization strategies and reduce the disease burden.",
+      "authors": [
+        "Yu-Ting Wang",
+        "Tian-Zhu Zhang",
+        "Wan-Xue Zhang",
+        "Yao-Yao Zhao",
+        "Shan-Shan Zhang",
+        "Pei-Yao Li",
+        "Juan Du",
+        "Le Ao",
+        "Jie Yu",
+        "Zhi-Peng Song",
+        "Jing Zeng",
+        "Zi-Yu Hu",
+        "Ya-Qiong Liu",
+        "Xing-Wen Hu",
+        "Fuqiang Cui",
+        "Qing-Bin Lu"
+      ],
+      "doi": "10.2196/94367",
+      "arxiv_id": "",
+      "pubmed_id": "43258066"
+    },
+    {
+      "title": "Pathogen Detection in Hospitalized Patients with Severe and Non-Severe Community-Acquired Pneumonia.",
+      "source": "PubMed",
+      "date": "2026-12-30T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257637/",
+      "abstract": "Community-acquired pneumonia (CAP) remains a major cause of hospitalization and mortality in the US. We characterized pathogen detection among hospitalized adults with CAP and compared findings by disease severity. We conducted a retrospective cohort study of adults hospitalized with CAP from November 2022 through July 2025 across 12 hospitals in Ohio and Florida. Patients without microbiologic testing were excluded. The primary outcome was bacterial, viral, or fungal pathogen detection from microbiologic testing performed during routine clinical care. There were 22,268 patients included; 71% were aged ≥ 65 years, 51% were female, and 72% were White; 8% met criteria for severe CAP. Overall, 71% underwent at least one bacterial culture (blood or respiratory) during hospitalization. Compared with non-severe CAP, patients with severe CAP more frequently underwent blood cultures (88% vs 62%), respiratory cultures (30% vs 19%), and expanded respiratory panel testing (17% vs 12%) (all P < 0.001). A pathogen was detected in 26% of admissions (41% severe vs 24% of non-severe; P < 0.001). Severe CAP more frequently involved bacterial pathogens (28% vs 12%), whereas viral detection differed only modestly between groups (16% vs 13%) (P < 0.001). The most frequently detected pathogens or pathogen groups were SARS-CoV-2 (6.8%), Enterobacterales (3.1%), and S. pneumoniae (3.1%) in non-severe CAP and Enterobacterales (11.1%), SARS-CoV-2 (7.9%), and S. pneumoniae (6.7%) in severe CAP. Most patients with CAP had no pathogen detected. Bacterial pathogens were more frequently detected in severe CAP, while SARS-CoV-2 remained frequently detected regardless of severity.",
+      "authors": [
+        "Ramara E Walker",
+        "Rebecca Schulte",
+        "Andrea M Pallotta",
+        "Ming Wang",
+        "Matthew A Pappas",
+        "Abhishek Deshpande",
+        "Wonyoung Jung",
+        "Jad Saab",
+        "Emma Wensink",
+        "Thomas L Higgins",
+        "Peter K Lindenauer",
+        "Michael Klompas",
+        "Marya D Zilberberg",
+        "Sameer S Kadri",
+        "Daniel D Rhoads",
+        "Michael B Rothberg"
+      ],
+      "doi": "10.1093/cid/ciag797",
+      "arxiv_id": "",
+      "pubmed_id": "43257637"
+    },
+    {
       "title": "When less is more: Boronate affinity-nanoassembly enhanced Raman scattering enables ultrasensitive and scalable detection of foodborne pathogen.",
       "source": "PubMed",
       "date": "2026-12-30T00:00:00+00:00",
@@ -69,6 +357,57 @@
       "doi": "10.1016/j.foodchem.2026.152073",
       "arxiv_id": "",
       "pubmed_id": "43067026"
+    },
+    {
+      "title": "Pilot Descriptive Study: Postoperative Clinical Conditions, Genomic Variations, and Pain Scores in a Predominantly Javanese Indonesian Paediatric Surgical Cohort.",
+      "source": "PubMed",
+      "date": "2026-12-29T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256795/",
+      "abstract": "Characterising genetic variants and postoperative pain in children may inform future pharmacogenomic research on analgesic response and pain perception. This pilot study aims to describe genomic variation and postoperative pain characteristics in paediatric patients undergoing elective surgery. A pilot descriptive observational study was conducted among paediatric patients aged 1-12 years who were undergoing elective surgery. Buccal swab samples were analysed to identify genomic variations, and genetic interpretations were conducted in accordance with the Clinical Pharmacogenetics Implementation Consortium (CPIC) guidelines. Clinical data, including perioperative analgesic use and preoperative and postoperative pain scores, were collected for population characterisation. Analyses were descriptive and did not assess associations between genomic variation and pain response. A total of 23 patients were enrolled, of whom 22 were included in the final analysis. Most participants were of Javanese ethnicity and underwent surgical procedures. Fentanyl and paracetamol were the most commonly administered analgesics. Genomic variability was observed in CYP2C19, CYP2D6, COMT, and OPRM1, while all participants were classified as having uncertain susceptibility to CACNA1S and RYR1. Given that most participants were Javanese, the findings of this pilot study provide an initial overview of genomic variation and postoperative pain characteristics in a Javanese-predominant Indonesian paediatric population. The observed genetic heterogeneity highlights the need for future studies with larger sample sizes to further explore the potential role of pharmacogenomics in perioperative pain management.",
+      "authors": [
+        "Anna Surgean Veterini",
+        "Kohar Hari Santoso",
+        "Retti Kartika Bakti",
+        "Khildan Miftahul Firdaus",
+        "Bambang Pujo Semedi",
+        "Rauzan Sumara"
+      ],
+      "doi": "10.4274/TJAR.2026.262366",
+      "arxiv_id": "",
+      "pubmed_id": "43256795"
+    },
+    {
+      "title": "[Disease definition and control practices for \" paracholera \" in China during the 1960s].",
+      "source": "PubMed",
+      "date": "2026-12-29T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254839/",
+      "abstract": "The outbreak of \"paracholera\" along China's southeastern coast in the early 1960s was in fact a local manifestation of the Seventh Cholera Pandemic's spread into China. Following the 1961 outbreak in Guangdong, cases were initially identified mainly on the basis of clinical manifestations. Subsequent pathogen detection and laboratory confirmation established that the epidemic was caused by the El Tor biotype of Vibrio cholerae, and disease identification gradually became grounded in pathogen-based evidence. At the same time, because \"paracholera\" was characterized by a relatively high proportion of mild, atypical, and asymptomatic infections, the target population for epidemic prevention gradually expanded from symptomatic patients to carriers, contacts, and other key groups. Cholera control accordingly shifted from a primary focus on patient management to identifying sources of infection and interrupting transmission. \"Paracholera\" thus represented not only a change in disease nomenclature but also a process of adjustment in international disease classification, knowledge of pathogens, and local epidemic prevention practices as the Seventh Cholera Pandemic reached China. From the perspective of the interaction between the global evolution of cholera knowledge and local epidemic prevention practices in China, this article examines the historical process through which \"paracholera\" reshaped medical knowledge and epidemic prevention in China.",
+      "authors": [
+        "Junyi Luo",
+        "Jingjing Su"
+      ],
+      "doi": "10.3724/zdxbyxb-2026-0566",
+      "arxiv_id": "",
+      "pubmed_id": "43254839"
+    },
+    {
+      "title": "Performance Evaluation of Nanopore Adaptive Sampling for Targeted Pathogen Surveillance and Metagenomic Profiling in Ixodes scapularis .",
+      "source": "PubMed",
+      "date": "2026-12-29T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254820/",
+      "abstract": "Tick-borne pathogen surveillance in the United States relies predominantly on targeted molecular assays, including polymerase chain reaction (PCR) and amplicon-based next-generation sequencing, which constrain detection to predefined agents and preclude comprehensive characterization of tick-associated microbiomes. In this study, we report a nanopore metagenomics workflow employing Oxford Nanopore Technologies (ONT) adaptive sampling (NAS) for simultaneous pathogen detection and microbiome profiling in Ixodes scapularis ticks collected in Connecticut, with isolate-level genomic characterization evaluated in cultured Borrelia burgdorferi isolates. When compared with PCR testing, taxonomic classification in our blinded cohorts using our ONT-based approach achieved pathogen-specific precision of 0.909, 0.923, and 0.875 for Borrelia burgdorferi , Babesia microti , and Anaplasma phagocytophilum , respectively, with sensitivity metrics of 0.556, 0.546, and 0.875. Metagenomic profiling additionally revealed known I. scapularis endosymbionts, alongside diverse bacterial, fungal, and eukaryotic phyla. Quantitative validation using serially diluted cultured B. burgdorferi (strains A3/B31 and c162/297; 0-200 fmol) demonstrated significant dose-dependent read recovery ( R 2 = 0.799 and 0.796, respectively; p = 0.0012), uniform genome-wide coverage, and recovery of plasmid-content differences consistent with the published genotypes of the two isolates. Our results characterize the performance of ONT metagenomics with NAS in I. scapularis with high specificity for both prokaryotic and eukaryotic pathogens, moderate and depth-limited sensitivity, and concurrent recovery of microbiome and endosymbiont signal that targeted assays cannot provide. In its present configuration, the workflow is well-suited for research and discovery applications rather than as a replacement for targeted molecular testing in operational surveillance.",
+      "authors": [
+        "Paul Wolujewicz",
+        "Brandon Assi",
+        "Noelle Khalil",
+        "Jesse Matijevic",
+        "Evan Rogers",
+        "Christian H Eggers",
+        "Goudarz Molaei"
+      ],
+      "doi": "10.1177/15303667261519978",
+      "arxiv_id": "",
+      "pubmed_id": "43254820"
     },
     {
       "title": "A novel bovine enterovirus subtype EV-E5 isolated from cattle exhibiting a severe respiratory disease outbreak in Japan.",
@@ -278,71 +617,6 @@
       "doi": "10.1016/j.canlet.2026.218934",
       "arxiv_id": "",
       "pubmed_id": "42967565"
-    },
-    {
-      "title": "Use of neutralizing agents to improve the practicality of Salmonella detection in allspice.",
-      "source": "PubMed",
-      "date": "2026-12-27T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43243839/",
-      "abstract": "The detection of Salmonella spp. in spices can be challenging because naturally occurring phenolic compounds can inhibit bacterial growth during pre-enrichment, potentially leading to false negative detections. To address this challenge, nine pre-enrichment conditions were evaluated for their ability to support the recovery of viable cells from four Salmonella strains inoculated onto whole and ground allspice berries.The pre-enrichment conditions were designed to limit the exposure of bacteria to phenolic compounds through the use of media additives (potassium sulfate, tween-80, lecithin, histidine, corn oil, beta-zeolite, casein), or specific handling procedures (dilution, decanting). Recovery of Salmonella from artificially inoculated allspice was variable among strains and pre-enrichment conditions, ranging from 0.6 log CFU/g to 9.4 log CFU/g. Buffered peptone water (BPW) supplemented with the neutralizing agents 3% Tween-80, 0.3% lecithin, and 0.1% histidine (TLH) was the most effective alternative pre-enrichment condition compared to the reference method. BPW +TLH yielded comparable levels of Salmonella as the reference method while requiring only one-tenth of the pre-enrichment volume (7.4 log CFU/g vs 7.6 log CFU/g respectively). These results were confirmed by performing a full method comparison of the reference method with BPW+TLH. Both methods demonstrated equivalent performance, with BPW + TLH showing a higher probability of detection. These findings indicate that the use of neutralizing agents in pre-enrichment media can provide a practical alternative for detecting Salmonella in foods containing phenolic compounds. This approach may improve the operational efficiency of pathogen detection workflows which can lead to more reliable food safety testing and, ultimately, a safer food supply.",
-      "authors": [
-        "Daniel Plante",
-        "Mary Rao",
-        "Nathalie Poulin",
-        "Irene Iugovaz",
-        "Sandeep Tamber"
-      ],
-      "doi": "10.1016/j.jfp.2026.101012",
-      "arxiv_id": "",
-      "pubmed_id": "43243839"
-    },
-    {
-      "title": "Beyond Visual Diagnosis: A Knowledge-Grounded Multimodal Framework for Multi-Crop Disease Diagnosis and Advisory",
-      "source": "bioRxiv",
-      "date": "2026-12-27T00:00:00+00:00",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.775039v1",
-      "abstract": "Crop diseases cause major yield losses, and smallholder farmers in South Asia rarely get a timely diagnosis. Most existing AI tools only recognize a disease from an image. They cover a few crops and give limited guidance on what the farmer should do next. This paper presents a knowledge-grounded multimodal framework for multi-crop plant disease diagnosis. A single-class YOLO26s detector finds the diseased region, an imbalance-aware ViT-Base model classifies it, and a knowledge base supplies matching agronomic guidance. A language model then turns this evidence into an answer in English or Urdu. The classifier was trained on 123,588 images covering 91 disease classes across 14 crops, using capped inverse-frequency class weights and focal loss. It reached 95.10% test accuracy and 92.64% macro-F1. The detector was trained on 14 merged crop datasets and obtained a mAP@50 score of 69.12% on the held-out images. The knowledge base contains a collection of 291 entries on crop diseases. The hybrid retrieval method using dense E5 embeddings with BM25 and cross-encoder reranking obtained a Hit@10 of 0.985 and a Hit@1 of 0.824. The results indicate that the detection, classification, retrieval, and English and Urdu response generation processes can be unified into a single system. The framework provides a practical ground for disease advisory in South Asian agriculture.",
-      "authors": [
-        "Draz, H. U.",
-        "Pervaiz, T.",
-        "Aljohani, A."
-      ],
-      "doi": "10.64898/2026.12.17.775039",
-      "arxiv_id": "",
-      "pubmed_id": ""
-    },
-    {
-      "title": "GeneArbiter enables selective and traceable updating of plant genome annotations",
-      "source": "bioRxiv",
-      "date": "2026-12-27T00:00:00+00:00",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769510v2",
-      "abstract": "Updating genome annotations requires incorporating improved gene models while preserving reliable structures and established gene identifiers. Using the existing annotation as a backbone, GeneArbiter employs a large language model to select among predefined local gene configurations based on splice junction and protein evidence. Fixed rules then determine which revisions to accept and which gene identifiers to retain. In rice (Minghui 63), GeneArbiter increases the gene-level exact match rate from 70.76% to 78.34% while retaining 94.59% of existing exact matches. In Arabidopsis, it outperforms rice trained supervised models in cross-species candidate selection (83.27% versus 71.73 to 71.92% hit rate). Across 16 plant genomes, it improves BUSCO completeness by 1.99 percentage points on average and preserves 99.0% of original identifiers. Applied with a compact local 4 bit model across 22 rapeseed (Brassica napus) accessions, it retains 99.46% of original identifiers and increases the number of core orthogroups by 2,417. GeneArbiter enables scalable, traceable annotation updating that balances structural accuracy with release continuity.",
-      "authors": [
-        "Wang, X.",
-        "Zong, Z.",
-        "Jia, S.",
-        "Zhong, R.",
-        "Fu, K.",
-        "Zhao, H."
-      ],
-      "doi": "10.64898/2026.11.26.769510",
-      "arxiv_id": "",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Deep-Interact Studio: Adaptable Deep Learning Architectures for Biomolecular Interactions Across Diverse Proteomes",
-      "source": "bioRxiv",
-      "date": "2026-12-27T00:00:00+00:00",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.07.02.736034v2",
-      "abstract": "Physical interactions among proteins, RNAs, and small molecules underpin cellular function, yet experimental interactome mapping remains costly, incomplete, and biased toward model organisms. Sequence-based deep learning helps prioritize candidate interactions without resolved structures, but existing web tools expose fixed, single-task architectures that prevent redesign, species-specific retraining, or uncertainty assessment. We present Deep-Interact Studio, a unified web platform shifting sequence-based interaction prediction to a modular, comparative, and interpretable workflow. Spanning protein-protein, RNA-protein, and drug-target interactions, it pairs pretrained biomolecular language models with user-defined neural architectures and optional low-rank adaptation (LoRA) for layer-by-layer model design, hyperparameter tuning, and custom training across model and non-model organisms. The platform automatically audits datasets for duplicate, symmetric, and entity-overlapping pairs, supports entity-disjoint and homology-clustered validation, and compares models across training and inference using per-pair disagreement, modality attribution, latent-space visualization, and interaction hub analysis. Under cross-validation, platform-built models match published benchmarks, achieving AUROCs of 0.993 for protein-protein, 0.978 for RNA-protein, and 0.906 for drug-target interactions while enabling rigorous generalization testing and consensus candidate prioritization. Deep-Interact Studio is freely available at https://deepinteract.compbiosysnbu.in/ under the Apache 2.0 license, requiring neither registration nor local installation.",
-      "authors": [
-        "Sarkar, D.",
-        "Bardhan, K.",
-        "Sarkar, C."
-      ],
-      "doi": "10.64898/2026.07.02.736034",
-      "arxiv_id": "",
-      "pubmed_id": ""
     },
     {
       "title": "MalusSage 1.0: a large language model for evidence-grounded apple research",
@@ -679,66 +953,6 @@
       "pubmed_id": ""
     },
     {
-      "title": "Distinct Lexical-Semantic and Spoken-Fluency Dimensions of Cognitive Performance",
-      "source": "medRxiv",
-      "date": "2026-12-27T00:00:00+00:00",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.24.26371447v1",
-      "abstract": "Background. Automated speech and language measures (SLMs) extracted during cognitive testing correlate with conventional cognitive test scores. However, it remains unclear whether SLMs capture additional dimensions of cognitive performance. We investigated whether lexical-semantic production (LS) and temporal spoken fluency (SF) represent distinguishable cognitive factors when modeled alongside conventional cognitive measures. Methods. We tested 2,157 healthy community-dwelling adults aged 18-89 years using 18 tests of the California Cognitive Assessment Battery (CCAB), which generated 33 SLMs from four discursive speech samples and two read-aloud tasks, as well as 59 more conventional performance measures. Measures were grouped into multitask parcels representing verbal executive function (EF), processing speed (PS), episodic memory (EM), LS, and SF. Domain assignments were evaluated using exploratory graph analysis. Bifactor-(S-1) confirmatory factor models were fitted to raw and demographically adjusted scores. Restricted models tested whether LS and SF could be combined, merged with conventional domains, or eliminated as separate factors. Robustness was evaluated using alternative reference domains, invariance analyses, and an expanded battery that added 15 SLM and 25 non-SLM measures from nine additional tests in 1,035 participants. Results. The primary five-domain bifactor-(S-1) model, with EF as the reference domain, fit well before and after comprehensive demographic residualization (robust CFI = 0.990 and 0.991; RMSEA = 0.052 and 0.041, respectively). LS and SF showed substantial specific-factor loadings in raw scores (0.78 and 0.66-0.68, respectively), which increased after residualization (0.85-0.86 and 0.71-0.72). Combining LS and SF into a single speech factor, merging LS with EM or SF with PS, or eliminating either or both speech-specific factors substantially worsened model fit (BIC increases of at least 776). LS was associated with vocabulary, whereas SF was more strongly associated with processing speed. The distinction between LS and SF persisted across models with EM and PS reference domains and in task-adjusted multitrait-multimethod analyses. With comprehensive demographic adjustment, conventional cognitive factors, including the EF-referenced general factor and PS and EM specific factors, accounted for only 20% of the model-estimated common variance of LS and 33% of SF. Conclusions. Quantifying speech and language performance during cognitive testing reveals distinguishable dimensions of cognitive performance that are inadequately represented by the conventional cognitive domains examined here or by a unitary speech factor. Separately scoring LS and SF preserves psychometrically distinct information and provides insight into the complex cognitive operations underlying discursive speech.",
-      "authors": [
-        "Woods, D. L.",
-        "Kronenberger, O.",
-        "Hall, K.",
-        "Jaramillo, I.",
-        "Blank, M.",
-        "Geraci, K.",
-        "Pebler, P.",
-        "Johnson, D. K."
-      ],
-      "doi": "10.64898/2026.12.24.26371447",
-      "arxiv_id": "",
-      "pubmed_id": ""
-    },
-    {
-      "title": "A GNN-PU framework with virtual knockout for small-sample rare disease epigenomics",
-      "source": "medRxiv",
-      "date": "2026-12-27T00:00:00+00:00",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.24.26371433v1",
-      "abstract": "Abstract Background: Small-sample studies (e.g., rare diseases) are fundamentally constrained by limited cohort sizes. Traditional methods require large samples to achieve statistical power, which may result in many signals being undetected, thereby hindering mechanistic exploration and biomarker discovery. Methods: We developed a GNN-PU-virtual knockout framework specifically designed for small-sample epigenomics. A disease-specific co-methylation network was constructed, and a graph attention network was trained to predict genome-wide CpG pathogenicity, followed by virtual knockout validation of candidate loci. Using Sotos syndrome as a proof-of-principle, we demonstrate the framework's ability to uncover hidden drivers beyond the reach of traditional methods. Results: The model achieved an AUC of 0.744 and identified 831 high-confidence novel CpGs not detected by traditional methods, of which 57.6% were uniquely detected by GNN-PU. In male samples, virtual knockout revealed the three strongest candidates on the X chromosome (|Cohen's d| > 1.9), adjacent to TAZ, G6PD, and IKBKG. Sequence analysis showed enrichment of CTCF/SP/KLF motifs, suggesting that Alu elements may serve as regulatory platforms. Pathway enrichment analysis suggested the possible involvement of semaphorin-plexin signaling and Th1/Th2 differentiation. Conclusions: In male samples, we identified X-chromosomal epigenetic hotspots and propose four testable hypotheses: X-chromosomal 'regulatory hotspots' coordinately influence multiple genes; NSD1 mutations exert bidirectional methylation effects; Alu elements may serve as regulatory platforms; and neuro-immune crosstalk may be dysregulated. Methodologically, 57.6% of novel candidates were missed by traditional methods, suggesting an advantage of this framework in detecting subtle signals. Clinically, X-chromosomal hotspots may serve as screening biomarkers in male patients, and the functions of TAZ and G6PD suggest the potential value of antioxidant interventions. These findings require validation in independent cohorts.",
-      "authors": [
-        "Wang, T.",
-        "Wang, T.",
-        "Wang, J.",
-        "Li, J."
-      ],
-      "doi": "10.64898/2026.12.24.26371433",
-      "arxiv_id": "",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Integrative prediction of ALS survival through tabular foundation model adaptation",
-      "source": "medRxiv",
-      "date": "2026-12-27T00:00:00+00:00",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371459v1",
-      "abstract": "Accurate survival prediction in amyotrophic lateral sclerosis (ALS) remains challenging owing to substantial heterogeneity in disease progression and limited generalizability of existing prognostic models. Here we present PORTALS, a survival-adapted tabular foundation model integrating clinical features and plasma proteomics for individualized ALS survival prediction. Developed in our newly established ALS cohort and externally validated in three independent cohorts comprising 714 patients in total, PORTALS outperformed conventional prognostic models, improving the concordance index (C-index) by 4.6-9.6% and reducing the integrated Brier score (IBS) by up to 10.6%. Notably, among patients with similar risk estimates based on clinical features and neurofilament light chain (NfL) but substantially different survival outcomes, incorporating additional proteins increased the odds of correctly ranking survival risk by 1.3- to 1.9-fold, highlighting their prognostic value beyond established predictors. Cross-platform proteomic translation enabled PORTALS to generalize across Olink, SomaScan and mass spectrometry technologies. Biological characterization of PORTALS-prioritized proteins highlighted ALS-relevant cellular and molecular pathways, while a proteomic aging clock revealed associations between age-related molecular variation and survival. Furthermore, integrating multiple cohorts revealed a positive scaling relationship between training sample size and prognostic performance, suggesting the potential of larger, harmonized datasets to further improve prediction. Together, these findings establish PORTALS as a generalizable and scalable framework for proteomics-informed ALS survival prediction, advancing individualized prognostic assessment and clinical trial stratification.",
-      "authors": [
-        "Chen, Y.",
-        "Weinreich, M.",
-        "Strange, A.",
-        "Klimovski, H.",
-        "Magen, I.",
-        "Wang, Y.",
-        "Liu, A.",
-        "Gao, P.",
-        "Hornstein, E.",
-        "Shaw, P. J.",
-        "Cooper-Knock, J.",
-        "Zhang, S."
-      ],
-      "doi": "10.64898/2026.12.25.26371459",
-      "arxiv_id": "",
-      "pubmed_id": ""
-    },
-    {
       "title": "Offline, explainable chest radiograph decision support for resource-limited clinics: development and benchmark evaluation of SYPA",
       "source": "medRxiv",
       "date": "2026-12-28T00:00:00+00:00",
@@ -753,25 +967,74 @@
       "doi": "10.64898/2026.12.14.26370489",
       "arxiv_id": "",
       "pubmed_id": ""
+    },
+    {
+      "title": "Toward single-assay genomic profiling for combined breast cancer risk stratification",
+      "source": "medRxiv",
+      "date": "2026-12-30T00:00:00+00:00",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371426v1",
+      "abstract": "Breast cancer risk models that combine clinical factors, polygenic risk scores (PRS), and monogenic pathogenic/likely pathogenic (P/LP) variants require sequencing workflows that capture both common genome-wide variation and rare high-penetrance variants. We compared low-coverage whole-genome sequencing (lcWGS), blended genome-exome sequencing (BGE), and targeted adaptive sampling long-read sequencing (TAS-LRS) for combined genetic risk assessment. PRS performance was assessed using PRS-site callability, genotype dosage concordance, and PRS z-score agreement based on the Mavaddat 313-SNP breast cancer PRS, together with concordance of categorical risk classification. Monogenic performance was assessed as sensitivity for known P/LP variants in BRCA1, BRCA2, and PALB2. A combined risk model was then applied to UK Biobank (UKB) European-ancestry and Asian-ancestry population-based samples and to a Singapore clinical cohort from the National Cancer Centre Singapore (NCCS) to assess cohort-level stratification signals across populations. Mean PRS-site callability was high across platforms (96.49-99.32%) and categorical PRS-based classifications were fully concordant ({kappa}=1.0) despite modest differences in PRS z-scores. TAS-LRS and BGE detected all known P/LP variants in available samples (7/7 and 6/6 respectively), including variants missed by lcWGS at standard low-pass depth. Across three case-control cohorts, the combined model showed higher sensitivity than any individual risk component, with positive net reclassification improvement estimates in each cohort. Cross-population analyses spanning European-ancestry, Asian-ancestry, and Singaporean clinical populations provided preliminary support for the applicability of the combined workflow across diverse populations. In this pilot evaluation, TAS-LRS and BGE produced PRS-based classifications concordant with lcWGS while enabling detection of high-penetrance pathogenic variants, supporting further evaluation as single-workflow approaches for combined breast cancer genetic risk assessment. Larger studies are warranted to characterize boundary-case discordance rates and platform-specific biases.",
+      "authors": [
+        "Ramanto, K. N.",
+        "Ng, A. Q. H.",
+        "Sundar, M.",
+        "Chong, S. T.",
+        "Rabbani, B.",
+        "Pramanda, R. M.",
+        "Mulia, M. G.",
+        "Anggradita, L. D.",
+        "Gan, P. H. P.",
+        "Devasia, A. G.",
+        "Ng, A. W. T.",
+        "Gonzalez-Porta, M.",
+        "Sani, L.",
+        "Ngeow, J."
+      ],
+      "doi": "10.64898/2026.12.29.26371426",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Large language model generated meal plans for hypertension nutrition therapy: A feasibility study",
+      "source": "medRxiv",
+      "date": "2026-12-30T00:00:00+00:00",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.30.26371726v1",
+      "abstract": "Background: The Dietary Approaches to Stop Hypertension (DASH) eating pattern lowers blood pressure. It is uncertain whether DASH meal plans can be translated and scaled using artificial intelligence. Objective: To conduct a feasibility study comparing DASH meal plans generated by six large language models (LLMs) and a registered dietitian (RD) for accuracy, acceptability, and harm potential. Methods: Two distinct cases, each with DASH and nutrient targets, were used to generate seven-day meal plans from seven generators: Gemini 3.8 Flash (Gm3.8), DeepSeek-R1 (DS), two newer models (Claude 5 Opus [C5] and GPT-5.6 [G5.6]) and their corresponding older versions (Claude 3.6 Sonnet [C3.6] and GPT-4o [G4o]), and an RD. We assessed accuracy: DASH (0-9) and nutrition-prescription concordance (0-6), and harm potential. C3.6, G4o, DS and RD were assessed for recipe acceptability by six lay reviewers. Mixed-effects models assessed acceptability. Results: The dataset included 392 meals, 461 recipes, and 2,904 ingredient entries. RD plans had the highest DASH scores and met all six nutrient targets in both cases; no LLM did. LLM performance differed by case and concordance measure. Among LLMs, C5 achieved the highest DASH concordance in Case 1 (7/9) and nutrition-prescription concordance in Case 2 (5/6). Only RD and C5 triggered no harm indicators. RD recipes received the highest acceptability ratings. Conclusion: Newer LLMs outperformed their predecessors and approached RD performance on some measures, but the RD outperformed LLMs overall. Our comprehensive evaluation framework across two distinct cases revealed performance limitations, indicating the need for clinician oversight of current LLM-generated therapeutic meal plans.",
+      "authors": [
+        "Parameswaran, V.",
+        "Deo, N.",
+        "Chitti, M.",
+        "Iyer, H.",
+        "Rahdari, B.",
+        "Krenek, A. M.",
+        "Hu, Y.",
+        "Raj, S.",
+        "Dash, R.",
+        "Gardner, C.",
+        "Maron, D. J."
+      ],
+      "doi": "10.64898/2026.12.30.26371726",
+      "arxiv_id": "",
+      "pubmed_id": ""
     }
   ],
   "source_statuses": [
     {
       "source": "PubMed",
       "success": true,
-      "count": 14,
+      "count": 29,
       "error": ""
     },
     {
       "source": "bioRxiv",
       "success": true,
-      "count": 19,
+      "count": 16,
       "error": ""
     },
     {
       "source": "medRxiv",
       "success": true,
-      "count": 4,
+      "count": 3,
       "error": ""
     }
   ]
