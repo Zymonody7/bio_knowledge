@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2027-01-01T08:07:06.665140+00:00",
+  "fetched_at": "2027-01-02T07:41:27.713932+00:00",
   "query": "(\"pathogenomics\"[Title/Abstract]) OR (\"infectious disease genomics\"[Title/Abstract] OR (infectious[Title/Abstract] AND disease[Title/Abstract] AND genomics[Title/Abstract])) OR (\"pathogen genomics\"[Title/Abstract] OR (pathogen[Title/Abstract] AND genomics[Title/Abstract])) OR (\"microbial genomics\"[Title/Abstract] OR (microbial[Title/Abstract] AND genomics[Title/Abstract])) OR (\"microbial genetics infectious disease\"[Title/Abstract] OR (microbial[Title/Abstract] AND genetics[Title/Abstract] AND infectious[Title/Abstract] AND disease[Title/Abstract])) OR (\"pathogen gene regulation\"[Title/Abstract] OR (pathogen[Title/Abstract] AND gene[Title/Abstract] AND regulation[Title/Abstract])) OR (\"pathogen virulence gene\"[Title/Abstract] OR (pathogen[Title/Abstract] AND virulence[Title/Abstract] AND gene[Title/Abstract])) OR (\"resistance gene pathogen\"[Title/Abstract] OR (resistance[Title/Abstract] AND gene[Title/Abstract] AND pathogen[Title/Abstract])) OR (\"host gene expression infection\"[Title/Abstract] OR (host[Title/Abstract] AND gene[Title/Abstract] AND expression[Title/Abstract] AND infection[Title/Abstract])) OR (\"host response transcriptomics infection\"[Title/Abstract] OR (host[Title/Abstract] AND response[Title/Abstract] AND transcriptomics[Title/Abstract] AND infection[Title/Abstract])) OR (\"pathogen evolution\"[Title/Abstract] OR (pathogen[Title/Abstract] AND evolution[Title/Abstract])) OR (\"pathogen surveillance\"[Title/Abstract] OR (pathogen[Title/Abstract] AND surveillance[Title/Abstract])) OR (\"unknown pathogen discovery\"[Title/Abstract] OR (unknown[Title/Abstract] AND pathogen[Title/Abstract] AND discovery[Title/Abstract])) OR (\"clinical metagenomics\"[Title/Abstract] OR (clinical[Title/Abstract] AND metagenomics[Title/Abstract])) OR (\"metagenomics pathogen detection\"[Title/Abstract] OR (metagenomics[Title/Abstract] AND pathogen[Title/Abstract] AND detection[Title/Abstract])) OR (\"host-pathogen interaction\"[Title/Abstract] OR (host[Title/Abstract] AND pathogen[Title/Abstract] AND interaction[Title/Abstract])) OR (\"infectious disease surveillance\"[Title/Abstract] OR (infectious[Title/Abstract] AND disease[Title/Abstract] AND surveillance[Title/Abstract])) OR (\"pathogen variant tracking\"[Title/Abstract] OR (pathogen[Title/Abstract] AND variant[Title/Abstract] AND tracking[Title/Abstract]))",
-  "count": 140,
+  "count": 163,
   "papers": [
     {
       "title": "Global genomic and phenotypic characterization of the emerging O10:K4 Vibrio parahaemolyticus serotype with increased virulence potential.",
@@ -28,6 +28,149 @@
       "doi": "10.1080/22221751.2026.2783515",
       "arxiv_id": "",
       "pubmed_id": "43256719"
+    },
+    {
+      "title": "Nutrient availability and sodium pyruvate regulate the resuscitation of viable but nonculturable Staphylococcus aureus.",
+      "source": "PubMed",
+      "date": "2027-01-02T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42810126/",
+      "abstract": "Staphylococcus aureus (S. aureus) can enter a viable but nonculturable (VBNC) state when induced by citric acid at 4 °C, posing hidden risks to food safety upon resuscitation. However, the effects of nutritional conditions and sodium pyruvate (SP) on this process remain unclear. This study demonstrates that 0.5 × TSB, TSB, 2 × TSB, and SP resuscitate VBNC cells following sigmoidal kinetics, with an efficacy ranking of SP > 2 × TSB > TSB > 0.5 × TSB. SP significantly accelerated resuscitation through enhanced early enzymatic activity, a transient increase in intracellular ROS levels, and rapid ATP accumulation, accompanied by dynamic nucleic acid fluctuations peaking at 10-12 h. Furthermore, proteomic profiling and targeted inhibition analyses revealed that DNA repair and cell wall biosynthesis are critically involved in initiating resuscitation, whereas signal transduction and respiratory metabolism primarily govern post-resuscitation growth. Practically, a 5-h or 10-h pre-resuscitation in 2 × TSB successfully detected VBNC S. aureus in high pressure processing-treated apple juice during 4 °C storage, which was undetectable via direct enumeration. These findings offer mechanistic insights into pathogen resuscitation and provide practical strategies for food safety risk assessment and detection.",
+      "authors": [
+        "Huilin Yu",
+        "Runsong Ge",
+        "Jiaxu Du",
+        "Yifan Hua",
+        "Feng Zhao"
+      ],
+      "doi": "10.1016/j.ijfoodmicro.2026.112082",
+      "arxiv_id": "",
+      "pubmed_id": "42810126"
+    },
+    {
+      "title": "Potential dissemination and persistence of Clostridium perfringens along the slaughtering process in French cattle, pig or poultry slaughterhouses.",
+      "source": "PubMed",
+      "date": "2027-01-02T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42731426/",
+      "abstract": "Clostridium perfringens is a major foodborne pathogen associated with meat products, yet its dissemination routes and persistence within slaughterhouses remain poorly understood. In this study, whole-genome sequencing combined with multilocus sequence typing (MLST), core genome MLST (cgMLST), and core single nucleotide polymorphism (SNP) analysis was applied to 286 C. perfringens isolates collected from cattle, pig, and poultry slaughterhouses in France. MLST analysis revealed extensive genetic diversity, with most isolates assigned to novel allelic profiles rather than previously described sequence types. Phylogenetic analyses based on cgMLST and SNP data revealed frequent recovery of closely related isolates from feces, meat, surfaces, and air, highlighting widespread dissemination of strains within slaughterhouses during processing. Notably, close genetic related isolates recovered from air and other sample types are consistent with air-associated dissemination within slaughterhouse environments. In addition, the detection of closely related strains across different sampling campaigns suggests the potential persistence of C. perfringens within slaughterhouse environments over time. Most isolates were classified as toxinotype A (97.9%), with a few belonging to toxinotypes D (1.0%) and G (1.0%), and in silico analyses revealed a broad distribution of virulence-associated genes. Antimicrobial resistance genes (ARGs) were commonly detected, particularly those conferring resistance to tetracyclines, although isolates carrying multiple ARGs remained infrequent. Overall, this study provides new insights into the genomic diversity, dissemination pathways, and persistence of C. perfringens in multi-species slaughterhouses. These findings highlight the potential role of air-associated dissemination in contamination dynamics and underscore the importance of improved hygiene control strategies to mitigate food safety risks along the meat production chain.",
+      "authors": [
+        "Christina Tran",
+        "Laure Diancourt",
+        "Véronique Maladen",
+        "Sophie Le Bouquin",
+        "Pierre Ledormand",
+        "Carole Feurer",
+        "Caroline Le Maréchal",
+        "Narjes Mtimet",
+        "Christelle Mazuet",
+        "Laurent Guillier",
+        "Olivier Firmesse"
+      ],
+      "doi": "10.1016/j.ijfoodmicro.2026.112037",
+      "arxiv_id": "",
+      "pubmed_id": "42731426"
+    },
+    {
+      "title": "Interpretable AI-driven hyperspectral imaging for rapid assessment of foodborne pathogen safety risks in fresh mutton.",
+      "source": "PubMed",
+      "date": "2027-01-02T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42691701/",
+      "abstract": "Foodborne pathogens in fresh mutton pose serious threats to human health, underscoring the need for rapid and accurate detection to ensure food safety. This study used short-wave near-infrared hyperspectral imaging (SWIR-HSI) combined with interpretable artificial intelligence to dynamically evaluate the importance of spectral wavelengths within a convolutional neural network (CNN) model. A novel interpretable AI framework, Target Specific SHAP Attention (TSSA), was proposed to quantify the contribution of each spectral band to pathogen classification through dynamically updated SHAP values, while integrating category-priority-based attention weights. This mechanism enabled precise focus on critical wavelengths and dynamically interpretable model decisions. Based on this approach, qualitative detection of foodborne pathogens contamination in mutton, including contamination identification and foodborne pathogen type recognition, was achieved. The TSSA-CNN model stably focused on critical spectral regions associated with the overtone and combination vibrations of CH, OH, and NH functional groups (1655.61 nm, 1435.68 nm, and 2309.26 nm) after 5400 training epochs. Ablation experiments confirmed that TSSA-CNN exhibited the best performance, with accuracies of 98.04% and 95.88% on validation and test sets, respectively. Moreover, compared with the baseline, TSSA significantly improved the recognition performance for high-priority categories, with relative accuracy increases of 16.00% for the \"Unpolluted\" category and 12.50% for the \"Salmonella Typhimurium polluted\" category. These findings demonstrate that integrating HSI with the TSSA-CNN model enables rapid and precise detection of foodborne pathogens in fresh mutton, providing a theoretical foundation for interpretable, target-specific, and dynamically adaptive pathogen monitoring technologies.",
+      "authors": [
+        "Yuxia Hu",
+        "Rongguang Zhu",
+        "Shichang Wang",
+        "Fukang Xing",
+        "Qiang Xie"
+      ],
+      "doi": "10.1016/j.ijfoodmicro.2026.112022",
+      "arxiv_id": "",
+      "pubmed_id": "42691701"
+    },
+    {
+      "title": "Exopolysaccharides Can Serve as Protective Agents Against Oxidative Stress for the Ralstonia solanacearum Species Complex.",
+      "source": "PubMed",
+      "date": "2027-01-01T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43265502/",
+      "abstract": "Exopolysaccharides (EPSs) are essential virulence factors for many bacterial species, aiding in colony establishment and providing protection from harsh environments. For members of the Ralstonia solanacearum species complex (RSSC), the causal agent of bacterial wilt disease, EPSs are a critical part of biofilm formation, xylem vessel colonization, and dissemination within the plant. Although the function of EPSs during xylem colonization is becoming clearer, the role of EPSs in early Ralstonia -root interactions is less well understood. Upon pathogen perception, one of the first plant immune responses is a burst of reactive oxygen species (ROS). We hypothesized that EPSs may serve as protective agents that could shield Ralstonia from oxidative damage. To gain insight into this, we investigated how crude EPSs from two RSSC species ( R. solanacearum K60 and R. pseudosolanacearum GMI1000) influenced the ROS burst in tomato roots. We found that our EPS preparations did not induce an ROS burst in tomato roots. Instead, crude EPSs from both strains interfered with the detection of the ROS burst triggered by recognition of conserved microbe-associated molecular patterns. Comparison of crude EPS samples revealed differences in the relative abundance of polysaccharides between Ralstonia strains. Loss of the primary EPS polymer EPS-I significantly impacted the ability of R. pseudosolanacearum GMI1000 to alleviate oxidative stress. Responses to different levels of oxidative stress varied among Ralstonia strains. Our findings highlight the ability of EPSs to protect Ralstonia against oxidative stress and offer new insights into the roles of EPSs in the Ralstonia -tomato pathosystem.",
+      "authors": [
+        "Rebecca Leuschen-Kohl",
+        "Brooke Pilkey",
+        "Rwivoo Baruah",
+        "Silas Buchanan",
+        "Shreya Joshy",
+        "Stephen Lindemann",
+        "Anjali S Iyer-Pascuzzi"
+      ],
+      "doi": "10.1094/PHYTO-05-26-0171-R",
+      "arxiv_id": "",
+      "pubmed_id": "43265502"
+    },
+    {
+      "title": "Potential Living Kidney Donors' Use of a Chatbot to Scale Up APOL1 Genetic Testing in Clinical Evaluation.",
+      "source": "PubMed",
+      "date": "2027-01-01T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43264858/",
+      "abstract": "We integrated a clinical chatbot, Gia®(Genetic Information Assistant), adapted to Apolipoprotein L1 ( APOL1 ) genetic testing, into clinical evaluation to facilitate potential living kidney donors' (PLDs) informed consent for donation. We assessed PLDs' use and perceptions of Gia for clinical evaluation. Secondary observational analysis of data from the intervention arm of a nonrandomized pre-post clinical trial. Participants included adult PLDs of African ancestry at two kidney transplant programs. Intervention arm PLDs used Gia before their nephrology visit. Participants completed validated surveys and open-ended interview questions one week later. Interviews assessed how Gia influenced thought processes about donating; perceived acceptability, appropriateness, feasibility, system usability; and the role of Gia in preparation for decision-making about donation. Chatbot metadata tracked PLDs' Gia use. Descriptive statistics and statistical tests ( t -test, Fisher's exact, and Pearson's χ 2 ) were used to analyze quantitative data; thematic analysis was used to analyze qualitative data. Of 205 PLDs, 153 (74.63%) completed the survey, and most (115/153, 75.16%) self-reported using Gia. Nearly half (55/115, 47.83%) said Gia positively influenced thought processes about donation by providing more information, and 44/115 (38.26%) reported no influence. PLDs reported high mean scores for: acceptability, appropriateness, and feasibility, respectively (4.04 [SD: 0.65], 4.15 [0.61], and 4.27 [0.59]), system usability (mean: 84.78 [14.10]), and preparation for decision-making about donation (mean 66.78 [25.45]). Of the 88 PLDs who finished Gia, 55/88 (62.50%) spent under 15 minutes reviewing Gia. Chatbot metadata may be imprecise for measuring duration of use. Our findings suggest that Gia positively affected PLDs by informing decision-making about APOL1 testing and helping with donation decisions. Gia is feasible for PLD evaluation, which supports scaling the integration of APOL1 testing into the donor evaluation process.",
+      "authors": [
+        "Jessica Gacki-Smith",
+        "Catherine Wicklund",
+        "Debra Duquette",
+        "Madi Glorioso",
+        "Bright Yevugah",
+        "Griffin Anderson",
+        "Lutfiyya N Muhammad",
+        "Siyuan Dong",
+        "John Friedewald",
+        "Justin D Smith",
+        "Alexander Gilbert",
+        "Akansha Agrawal",
+        "Jacqueline Burgess-Bishop",
+        "Monica Fox",
+        "Marion Shuck",
+        "Phalese A Binion",
+        "Veatrice Crawford",
+        "Calmetta Coleman",
+        "Joann Howard",
+        "Elisa J Gordon"
+      ],
+      "doi": "10.1016/j.xkme.2026.101578",
+      "arxiv_id": "",
+      "pubmed_id": "43264858"
+    },
+    {
+      "title": "Environmental Surveillance for SARS-CoV-2, Influenza, RSV, and H5N1: A Multicenter Prospective Surveillance Study at Emergency Departments and Animal Care Facilities.",
+      "source": "PubMed",
+      "date": "2027-01-01T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43264619/",
+      "abstract": "Increased cases of highly pathogenic avian influenza A (H5N1) in 2024 underscored the importance of comprehensive respiratory virus monitoring in both human and animal environments. We conducted a prospective, multicenter, environmental surveillance study for severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), respiratory syncytial virus (RSV), influenza A, influenza B, and influenza A (H5N1) across 3 cities. We swabbed surfaces in human hospital emergency departments and animal care settings. We extracted RNA from the samples and used multiplex PCR for pathogen detection. We compared surface swab results with wastewater data and hospitalizations using Spearman's correlation coefficients. We collected 1319 surface swabs: 35% were positive for SARS-CoV-2, 10% for RSV, 7% for influenza A, 4% for influenza B, and 0% for influenza A (H5N1). Environmental swabs from emergency departments had 5-fold higher positivity (53% positivity) than animal care settings (12% positivity). Environmental swab positivity in emergency departments was positively correlated with regional hospitalizations for SARS-CoV-2 ( ρ = 0.32, P = .02), RSV ( ρ = 0.69, P < .01), and influenza A and B ( ρ = 0.53, P < .01). In Toronto, wastewater data were positively correlated with environmental swab positivity in emergency departments: SARS-CoV-2 ( ρ = 0.59, P < .01), RSV ( ρ = 0.70, P < .01), influenza A ( ρ = 0.58, P < .01), and influenza B ( ρ = 0.87, P < .01). Environmental surface samples from emergency departments were positively correlated with patient-level and virus-specific hospitalization data, suggesting a potential role for environmental surface surveillance in monitoring disease activity.",
+      "authors": [
+        "Harshita Chaudhary",
+        "Patricia Olar",
+        "Emil Hodzic-Santor",
+        "Sarah Clarke",
+        "Aaron Hinz",
+        "Tamara Van Bakel",
+        "Lucas Castellani",
+        "Laura A Hug",
+        "Rees Kassen",
+        "Derek R MacFadden",
+        "Caroline Nott",
+        "Alex Wong",
+        "Karla Bozic",
+        "Logan Coccimiglio",
+        "Teresa A Gawargy",
+        "Nicholas Hamzea",
+        "Chris Kandel",
+        "Allison McGeer",
+        "Chris Sharp",
+        "Scott Weese",
+        "Minqing Ivy Yang",
+        "Jennie Johnstone",
+        "Michael Fralick"
+      ],
+      "doi": "10.1093/ofid/ofag840",
+      "arxiv_id": "",
+      "pubmed_id": "43264619"
     },
     {
       "title": "Genomic Characterization of Fanconi Anemia in Northern Iraq Reveals a Heterogeneous Variant Spectrum Including a Novel FANCA Loss-of-Function Variant.",
@@ -376,6 +519,23 @@
       "doi": "10.1016/j.mimet.2026.107796",
       "arxiv_id": "",
       "pubmed_id": "43098487"
+    },
+    {
+      "title": "Xanthomonas arboricola pv. juglandis Affecting Walnut in California: Population Genomics, Copper Resistance, and Type III Effectors.",
+      "source": "PubMed",
+      "date": "2027-01-01T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43078796/",
+      "abstract": "Xanthomonas arboricola pv. juglandis ( Xaj ), causal agent of walnut blight, remains a threat to crop production throughout California growing regions, and the efficacy of copper-based bactericides is often compromised due to widespread resistance in the pathogen. Despite the economic impact of this pathogen on California walnut production, little is known about its population structure, phenotypic variability, genetic mechanisms for copper resistance, and type III secretion system effector (T3E) repertoires. Whole-genome sequencing and de novo genome assembly were conducted using 115 strains from 12 counties. Population structure and phylogenetic relationships were assessed based on recombination-corrected core-genome alignments. Six genetic clusters were identified, but no correlation between cluster assignment and geographic origin was found. Phylogenetic reconstruction that included 24 global strains revealed distinct clades composed exclusively of California Xaj , whereas other clades also contained strains from other countries, and one only included global strains. A pangenome approach facilitated the identification of copper resistance operons encoded within distinct mobile genetic elements, suggesting that copper resistance likely evolved independently multiple times in the population. Seventy-seven Xaj strains harbored copper resistance operons, and in vitro assays confirmed that those strains were copper-resistant. The California Xaj population encoded between 17 and 22 T3Es, with variation observed among strains from different genetic clusters. Additional putative type I to IV secretion system effectors were predicted using a pretrained protein language model. Together, these findings revealed moderate genetic and effector diversity coupled with widespread copper resistance in the California Xaj population and generated high-quality genomic resources to advance Xanthomonas research.",
+      "authors": [
+        "Aidan C Shands",
+        "Helga Förster",
+        "Renata de Almeida Barbosa Assis",
+        "Abhaya M Dandekar",
+        "James E Adaskaveg"
+      ],
+      "doi": "10.1094/PHYTO-05-26-0163-R",
+      "arxiv_id": "",
+      "pubmed_id": "43078796"
     },
     {
       "title": "Hydrogel-embedded precision-cut lung slices enable controlled biochemical stimulation and dynamic matrix stiffening to recapitulate features of pulmonary fibrosis.",
@@ -875,6 +1035,25 @@
       "doi": "10.1016/j.prevetmed.2026.107059",
       "arxiv_id": "",
       "pubmed_id": "42962557"
+    },
+    {
+      "title": "Understanding Trade-Offs Between Modeling Approaches to Forecast Plant Disease Spread and Risk.",
+      "source": "PubMed",
+      "date": "2027-01-01T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42961366/",
+      "abstract": "Modeling disease spread and risk is crucial for disease management, with numerous options for models. Multiple factors affect model selection, including the model's spatial and temporal dimensions, the quantity and quality of infection data, the management objectives, and the research questions being addressed. We developed a workflow to filter model types based on pathogen biology and infection data availability, then select the appropriate model for the research question and management objectives. We applied the workflow to two case study pathosystems (late blight and sudden oak death) and evaluated three modeling approaches representing different spatial and temporal dimensions: a temporally focused weather-risk model (WRM), a spatially focused species distribution model (SDM), and a spatiotemporal spread model, the Pest or Pathogen Spread (PoPS) model. We qualitatively compared how each model's spatiotemporal outputs affected predicted disease risk or spread. Additionally, we conducted a simulation study in which infection data were reduced to determine the minimum data density required to obtain reliable parameter estimates with PoPS. Our results suggest that the temporal WRM is suitable for disease management in agricultural pathosystems, where stakeholders possess sufficient spatial knowledge. In the natural pathosystem, the spatiotemporal model's greater accuracy reduced the total high-risk infection area by >99% compared with the other models. We found that although a spatiotemporal model is more accurate and helps with resource allocation, performance dropped significantly when data density fell below 50%. The effect of decreasing data density on SDM performance varied with pathosystem. Our work underscores the need for scalable disease-detection methods.",
+      "authors": [
+        "John A Polo",
+        "Ross K Meentemeyer",
+        "Eli Horner",
+        "Anders Huseth",
+        "Jean B Ristaino",
+        "Shannon Jones",
+        "Chris M Jones"
+      ],
+      "doi": "10.1094/PHYTO-05-25-0191-R",
+      "arxiv_id": "",
+      "pubmed_id": "42961366"
     },
     {
       "title": "Rapid visual and direct detection of Acinetobacter baumannii and carbapenem resistance by oligoDNA-gold nanoparticles biosensor in clinical samples.",
@@ -1748,6 +1927,26 @@
       "pubmed_id": "42641668"
     },
     {
+      "title": "Genome-Guided TaqMan qPCR for Detection of Xanthomonas albilineans and Quantitative Interpretation of Pathogen Abundance in Sugarcane Leaf Scald.",
+      "source": "PubMed",
+      "date": "2027-01-01T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42634628/",
+      "abstract": "Sugarcane leaf scald, caused by Xanthomonas albilineans , is difficult to diagnose because latent infections often precede symptom development, allowing infected planting material to disseminate the pathogen unnoticed. Although quantitative PCR (qPCR) has substantially improved pathogen detection, most available assays target conserved ribosomal regions, which can limit species-level discrimination and offer little guidance for interpreting pathogen abundance. Comparative genomic analysis identified Xal_000736 as a candidate species-specific target for assay development. A TaqMan qPCR assay targeting this locus was developed and evaluated using purified genomic DNA, bacterial suspensions, plant matrix-matched standards, six X. albilineans isolates, 21 nontarget bacterial strains, and naturally or artificially infected sugarcane samples. Assay performance was directly compared with that of the previously described 16S rRNA-based xal-FR assay. The biological significance of pathogen abundance was further examined using correlation analysis, logistic regression, receiver operating characteristic (ROC) analysis, and generalized linear mixed-effects models (GLMMs). The 0736 assay showed high amplification efficiency, excellent linearity, and reproducible quantification throughout the validated dynamic range. Quantitative performance was comparable between the two assays, whereas the 0736 assay achieved substantially greater analytical specificity against the bacterial panel examined. ROC analysis also produced a higher area under the curve for the 0736 assay, although the difference between assays was not statistically significant. Pathogen abundance increased with disease severity but overlapped considerably among adjacent symptom classes, indicating that bacterial abundance alone could not fully distinguish disease status. Logistic regression identified quantitative reference values associated with symptom transition and diagnostic classification, while mixed-effects modeling confirmed that the relationship between pathogen abundance and disease status remained significant after accounting for cultivar-related variation. Together, these results show that genome-guided target selection can improve analytical specificity without compromising quantitative performance. They also provide a quantitative basis for interpreting qPCR-derived pathogen abundance in sugarcane leaf scald. Because the proposed reference values were derived from the populations and sampling conditions included in this study, independent validation across additional cultivars, environments, and pathogen populations will be required before routine diagnostic or regulatory use.",
+      "authors": [
+        "Cuilin Huang",
+        "Xiao Yang",
+        "Meilin Li",
+        "Liya Xiong",
+        "Weiying Liu",
+        "Wei Yao",
+        "Charles A Powell",
+        "Muqing Zhang"
+      ],
+      "doi": "10.1094/PDIS-06-26-1221-RE",
+      "arxiv_id": "",
+      "pubmed_id": "42634628"
+    },
+    {
       "title": "A rapid and sensitive method for the detection of Didymella pinodella in Pisum sativum.",
       "source": "PubMed",
       "date": "2027-01-01T00:00:00+00:00",
@@ -1778,6 +1977,23 @@
       "doi": "10.1016/j.bioactmat.2026.08.014",
       "arxiv_id": "",
       "pubmed_id": "42631109"
+    },
+    {
+      "title": "Detection and Host Specificity of Puccinia digitaticoronata , a New Crown Rust Fungus of Kentucky Bluegrass in North America.",
+      "source": "PubMed",
+      "date": "2027-01-01T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42616604/",
+      "abstract": "In North America, crown rust has emerged as a disease of Kentucky bluegrass ( Poa pratensis ) and may cause significant damage. After observing crown rust on Poa spp. in Minnesota and on three East Asian buckthorns ( Rhamnus crenata , R . davurica , and R . japonica ) in North Dakota, we sequenced one to four loci of nine samples for identification and to determine their placement within Puccinia series Coronata . Earlier studies had shown that the P . coronata var. avenae f. sp. avenae clade caused crown rust of Kentucky bluegrass in North America, but phylogenetic analysis identified our samples as a second species, Puccinia digitaticoronata , a crown rust fungus described in 2022 in Northeast China and not previously reported in North America. To assess the pathogenicity on potential grass hosts, 787 accessions of 98 species were evaluated with two inocula: one field collection and one pure isolate. Eleven species in Rhamnaceae and Elaeagnaceae were evaluated as potential aecial hosts by inoculation with germinating teliospores. Cereal crops and turfgrasses other than Poa were highly resistant. Twenty-two of the tested gramineous species were susceptible, including 12 Poa spp. and several other native and introduced species in North America. In addition to the three East Asian buckthorn species, the native R . lanceolata and the widespread invasive common buckthorn ( R . cathartica ) are susceptible and may serve as hosts. Continued observation of Puccinia digitaticoronata , a pathogen of the economically significant turfgrass Kentucky bluegrass, will be important for determining the potential impacts of this newly reported rust disease in North America.",
+      "authors": [
+        "Nicholas Greatens",
+        "Karl Miller",
+        "Eric Watkins",
+        "Yue Jin",
+        "Pablo D Olivera Firpo"
+      ],
+      "doi": "10.1094/PDIS-07-26-1311-RE",
+      "arxiv_id": "",
+      "pubmed_id": "42616604"
     },
     {
       "title": "Clinical application of genomic advances in systemic sclerosis.",
@@ -1990,6 +2206,20 @@
       "doi": "10.1093/jaoacint/qsag062",
       "arxiv_id": "",
       "pubmed_id": "42434802"
+    },
+    {
+      "title": "Phytophthora cactorum : From Pathogen Biology to Disease Management.",
+      "source": "PubMed",
+      "date": "2027-01-01T00:00:00+00:00",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42402256/",
+      "abstract": "Phytophthora cactorum is a versatile plant pathogen with a wide host spectrum causing substantial yield losses in various forest and agricultural systems, the most affected being apple, ginseng, and strawberry. This review synthesizes the current knowledge on the biology and epidemiology of P . cactorum and presents an extensive overview of the available management strategies, including preventive measures, cultural practices, detection tools, and chemical and biological control. Beyond compiling existing data, this review also highlights emerging conceptual shifts in our understanding of P . cactorum , particularly the transition from viewing it as a single broadly infective generalist to recognizing the presence of partially specialized lineages with host- and organ-specific adaptations. We further link advances in molecular biology, including effector repertoire characterization, with practical implications for disease management in agricultural and nursery systems. By integrating insights across disciplines, we aim to establish a strong foundation for deciphering the mechanisms underlying pathogenicity and to support the development of more effective and sustainable management strategies. [Formula: see text] Copyright © 2026 The Author(s). This is an open access article distributed under the CC BY-NC-ND 4.0 International license.",
+      "authors": [
+        "Juliane Ferreira",
+        "Hans Rediers"
+      ],
+      "doi": "10.1094/PHYTO-04-26-0120-RVW",
+      "arxiv_id": "",
+      "pubmed_id": "42402256"
     },
     {
       "title": "Dual-engine amplification: Integrating catalytic hairpin assembly with CRISPR-Cas12a for ultrasensitive point-of-care testing of Chikungunya virus RNA.",
@@ -2578,136 +2808,370 @@
       "pubmed_id": "43067026"
     },
     {
-      "title": "RLHG: A reinforcement learning framework with LLM guidance for interpretable biomedical hypothesis generation.",
-      "source": "PubMed",
-      "date": "2026-12-29T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43263101/",
-      "abstract": "Hypothesis Generation (HG) aims to automatically discover meaningful potential associations between non-interacting scientific terms from scientific literature and Knowledge Graphs (KGs) for disease mechanism understanding, drug repurposing and novel therapeutic strategy discovery. However, due to the complexity of semantics, existing HG methods commonly suffer from a lack of interpretability when reasoning over large-scale biomedical KGs. Although Reinforcement Learning (RL) is inherently suitable for constructing interpretable reasoning paths, it has not been applied to HG because of two major challenges: (1) inefficient and inaccurate path search in large-scale KGs, and (2) sparse rewards resulting from insufficient semantic guidance. This paper formulates HG task as a Temporal Knowledge Graph (TKG) reasoning problem. We propose an innovative framework, named RLHG, which effectively integrates the path search ability of RL with the semantic reasoning ability of Large Language Models (LLMs). Specifically, at each reasoning step, we first use the fine-tuned BioMistral-7B to score the candidate actions of the current node in the TKG based on semantic relevance and then combine the semantic scores with the time-aware heuristic to prune the action space. Then the RL agent performs path search on the pruned space to offer potential logical relationships in the TKG for providing interpretability. In addition, we also design a temporal logic rules and semantics reward shaping mechanism to search relevant paths and alleviate the problem of sparse rewards in RL. Experiments on three real-world biomedical relational datasets demonstrate that our approach not only outperforms existing methods, but also enables the generation of high-quality reasoning paths, confirming its effectiveness in biomedical HG.",
+      "title": "Zero-shot perturbation forecasting with a biophysical virtual regulatory network",
+      "source": "bioRxiv",
+      "date": "2026-12-30T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.06.05.729520v2",
+      "abstract": "Forecasting transcriptional responses to untested genetic perturbations is central to virtual cells. Yet data-inferred gene regulatory networks (GRNs) depend on co-expression or matched multi-omics, whereas GRN-free deep models compress intracellular cascades into opaque black-box endpoints that extrapolate poorly. Here we introduce PerturboCast, embedding an interpretable virtual GRN directly into three-dimensional protein-fold perturbation forecasting without paired epigenomics. Assembled from reference DNA via ontology-conditioned mutagenesis, chromatin gating and protein-interaction routing, it scales white-box regulation beyond motif-bearing transcription factors to thousands of indirect regulators. Expression-inferred GRNs and single-cell foundation models score near chance on physical binding, whereas PerturboCast ranks first, reflects pan-cancer codependencies and lifts unseen-regulator response correlation by 42%. Without retraining, it resolves divergent stress pathways, generalizes across genome-wide non-essential regulators and diverse human lineages, and powers PerturboCast-Agent for model-agnostic prioritization, calibration and cross-readout verification. Overall, PerturboCast establishes interpretable, scalable white-box scaffolds for virtual-cell discovery.",
       "authors": [
-        "Suwen Lin",
-        "Huiwei Zhou",
-        "Weihong Yao",
-        "Lanlan Wang",
-        "Ze Liu",
-        "Yingyu Lin"
+        "Yang, Z.",
+        "Huang, S.",
+        "Bai, G.",
+        "Guo, Y.",
+        "Quan, C.",
+        "Wang, J.",
+        "Dong, J.",
+        "Li, S. Z."
       ],
-      "doi": "10.1016/j.artmed.2026.103616",
+      "doi": "10.64898/2026.06.05.729520",
       "arxiv_id": "",
-      "pubmed_id": "43263101"
+      "pubmed_id": ""
     },
     {
-      "title": "Pilot Descriptive Study: Postoperative Clinical Conditions, Genomic Variations, and Pain Scores in a Predominantly Javanese Indonesian Paediatric Surgical Cohort.",
-      "source": "PubMed",
-      "date": "2026-12-29T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43256795/",
-      "abstract": "Characterising genetic variants and postoperative pain in children may inform future pharmacogenomic research on analgesic response and pain perception. This pilot study aims to describe genomic variation and postoperative pain characteristics in paediatric patients undergoing elective surgery. A pilot descriptive observational study was conducted among paediatric patients aged 1-12 years who were undergoing elective surgery. Buccal swab samples were analysed to identify genomic variations, and genetic interpretations were conducted in accordance with the Clinical Pharmacogenetics Implementation Consortium (CPIC) guidelines. Clinical data, including perioperative analgesic use and preoperative and postoperative pain scores, were collected for population characterisation. Analyses were descriptive and did not assess associations between genomic variation and pain response. A total of 23 patients were enrolled, of whom 22 were included in the final analysis. Most participants were of Javanese ethnicity and underwent surgical procedures. Fentanyl and paracetamol were the most commonly administered analgesics. Genomic variability was observed in CYP2C19, CYP2D6, COMT, and OPRM1, while all participants were classified as having uncertain susceptibility to CACNA1S and RYR1. Given that most participants were Javanese, the findings of this pilot study provide an initial overview of genomic variation and postoperative pain characteristics in a Javanese-predominant Indonesian paediatric population. The observed genetic heterogeneity highlights the need for future studies with larger sample sizes to further explore the potential role of pharmacogenomics in perioperative pain management.",
+      "title": "CycloLM: A Cyclic Peptide Language Model for Sequence Generation and Optimization",
+      "source": "bioRxiv",
+      "date": "2026-12-30T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775403v1",
+      "abstract": "Cyclic peptides are an increasingly important class of therapeutics, but computational design tools have relied mainly on structural inputs, limiting the sequence-based generation and optimization. Here, we introduced CycloLM, a transformer-based cyclic peptide language model trained via masked language modeling on CPSea, a dataset of 2.71 million cyclic peptide sequences spanning three cyclization topologies of mainchain, disulfide, and isopeptide. CycloLMs pseudo-log-likelihood (PLL) was sensitive to residue order and composition, and higher PLL was associated with lower potential energy of modeled structures. We used CycloLM to optimize two peptides, an HIV integrase inhibitor and upain-1, and some candidates had lower modeled potential energy than the wild type. CycloLM provides a sequence-only foundation for cyclic peptide representation, generation, and optimization. AvailabilityThe source code, trained model weights and example scripts are available at https://github.com/TJLiao/CycloLM and https://doi.org/10.5281/zenodo.25275237.",
       "authors": [
-        "Anna Surgean Veterini",
-        "Kohar Hari Santoso",
-        "Retti Kartika Bakti",
-        "Khildan Miftahul Firdaus",
-        "Bambang Pujo Semedi",
-        "Rauzan Sumara"
+        "Zhao, J.",
+        "Zhi, N.",
+        "Liu, Y.",
+        "Gao, P.",
+        "Liao, T.-J."
       ],
-      "doi": "10.4274/TJAR.2026.262366",
+      "doi": "10.64898/2026.12.20.775403",
       "arxiv_id": "",
-      "pubmed_id": "43256795"
+      "pubmed_id": ""
     },
     {
-      "title": "[Disease definition and control practices for \" paracholera \" in China during the 1960s].",
-      "source": "PubMed",
-      "date": "2026-12-29T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43254839/",
-      "abstract": "The outbreak of \"paracholera\" along China's southeastern coast in the early 1960s was in fact a local manifestation of the Seventh Cholera Pandemic's spread into China. Following the 1961 outbreak in Guangdong, cases were initially identified mainly on the basis of clinical manifestations. Subsequent pathogen detection and laboratory confirmation established that the epidemic was caused by the El Tor biotype of Vibrio cholerae, and disease identification gradually became grounded in pathogen-based evidence. At the same time, because \"paracholera\" was characterized by a relatively high proportion of mild, atypical, and asymptomatic infections, the target population for epidemic prevention gradually expanded from symptomatic patients to carriers, contacts, and other key groups. Cholera control accordingly shifted from a primary focus on patient management to identifying sources of infection and interrupting transmission. \"Paracholera\" thus represented not only a change in disease nomenclature but also a process of adjustment in international disease classification, knowledge of pathogens, and local epidemic prevention practices as the Seventh Cholera Pandemic reached China. From the perspective of the interaction between the global evolution of cholera knowledge and local epidemic prevention practices in China, this article examines the historical process through which \"paracholera\" reshaped medical knowledge and epidemic prevention in China.",
+      "title": "CoreEnrich: A Local LLM-Assisted Tool for Interpreting GSEA Results",
+      "source": "bioRxiv",
+      "date": "2026-12-30T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.774338v1",
+      "abstract": "Gene Set Enrichment Analysis (GSEA) is a popular method for gaining insight into the underlying biological mechanisms in gene expression data through the identification of significantly activated or dysregulated biological pathways and processes typically provided as gene sets from the Molecular Signatures Database (MSigDB). Here we introduce CoreEnrich, a tool designed to facilitate the interpretation of GSEA results. The results of enrichment analysis may include dozens or hundreds of high scoring biologically annotated gene sets which may contain shared genes or mechanistic overlap. Users have traditionally been expected to manually interpret these results for relevant biological insight on their experiment. CoreEnrich extends the GSEA workflow by extracting the genes that drove the high scoring sets in user's enrichment results and performing automated structured prompting of embedded Large Language Models (LLMs). This method provides interpretation of the GSEA results in structured reports generated from granular mechanistic analysis with summarization to high level overviews. Here we present the CoreEnrich tool, alongside analysis of three previously published datasets to demonstrate and validate the CoreEnrich capabilities. The tool is freely available as both Python code and desktop applications for Windows and MacOS.",
       "authors": [
-        "Junyi Luo",
-        "Jingjing Su"
+        "Castanza, A. S.",
+        "Parmar, A.",
+        "Eby, D.",
+        "Thorvaldsdottir, H.",
+        "Mesirov, J. P."
       ],
-      "doi": "10.3724/zdxbyxb-2026-0566",
+      "doi": "10.64898/2026.12.28.774338",
       "arxiv_id": "",
-      "pubmed_id": "43254839"
+      "pubmed_id": ""
     },
     {
-      "title": "Performance Evaluation of Nanopore Adaptive Sampling for Targeted Pathogen Surveillance and Metagenomic Profiling in Ixodes scapularis .",
-      "source": "PubMed",
-      "date": "2026-12-29T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43254820/",
-      "abstract": "Tick-borne pathogen surveillance in the United States relies predominantly on targeted molecular assays, including polymerase chain reaction (PCR) and amplicon-based next-generation sequencing, which constrain detection to predefined agents and preclude comprehensive characterization of tick-associated microbiomes. In this study, we report a nanopore metagenomics workflow employing Oxford Nanopore Technologies (ONT) adaptive sampling (NAS) for simultaneous pathogen detection and microbiome profiling in Ixodes scapularis ticks collected in Connecticut, with isolate-level genomic characterization evaluated in cultured Borrelia burgdorferi isolates. When compared with PCR testing, taxonomic classification in our blinded cohorts using our ONT-based approach achieved pathogen-specific precision of 0.909, 0.923, and 0.875 for Borrelia burgdorferi , Babesia microti , and Anaplasma phagocytophilum , respectively, with sensitivity metrics of 0.556, 0.546, and 0.875. Metagenomic profiling additionally revealed known I. scapularis endosymbionts, alongside diverse bacterial, fungal, and eukaryotic phyla. Quantitative validation using serially diluted cultured B. burgdorferi (strains A3/B31 and c162/297; 0-200 fmol) demonstrated significant dose-dependent read recovery ( R 2 = 0.799 and 0.796, respectively; p = 0.0012), uniform genome-wide coverage, and recovery of plasmid-content differences consistent with the published genotypes of the two isolates. Our results characterize the performance of ONT metagenomics with NAS in I. scapularis with high specificity for both prokaryotic and eukaryotic pathogens, moderate and depth-limited sensitivity, and concurrent recovery of microbiome and endosymbiont signal that targeted assays cannot provide. In its present configuration, the workflow is well-suited for research and discovery applications rather than as a replacement for targeted molecular testing in operational surveillance.",
+      "title": "3Fmol: Force-Field-Fueled Molecular Language for Pocket-Conditioned 3D Ligand Generation",
+      "source": "bioRxiv",
+      "date": "2026-12-30T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776721v1",
+      "abstract": "Structure-based molecular generation can enable ligand design directly within protein binding pockets, but existing models often face trade-offs between chemical validity, three-dimensional plausibility, pocket compatibility, and molecular diversity. Here, we present 3Fmol, a pocket-conditioned autoregressive model for 3D molecular generation that incorporates force-field information directly into molecular language modeling. 3Fmol introduces 3F-SMILES, which combines Kekule SMILES, GAFF2 atom types, and structural pointers to represent chemical identity, molecular topology, local force-field environments, and inter-fragment connectivity. Across 39 targets spanning diverse protein families, 3Fmol achieved the highest mean QED (0.66) and the highest PoseBusters pass rate (94.5%). Overall, 72.0% of 3Fmol-generated molecules passed the combined Stage 1 criteria of QED, synthetic accessibility, and molecular geometric validity, compared with 25.1-48.9% for the evaluated baselines. In structure-based evaluation, 50.7% and 29.3% of 3Fmol-generated molecules achieved min-in-place docking scores below -4 and -6 kcal/mol, respectively, representing the highest passing fractions among the evaluated methods. 3Fmol also produced the largest proportion of low-strain candidates after sequential filtering. These results indicate that 3Fmol can improve the yield of chemically reasonable, geometrically valid, and pocket-compatible molecules without relying solely on structurally simple candidates. By integrating molecular language modeling with force-field 3Fmol benefits de novo molecular exploration and structure-guided ligand design.",
       "authors": [
-        "Paul Wolujewicz",
-        "Brandon Assi",
-        "Noelle Khalil",
-        "Jesse Matijevic",
-        "Evan Rogers",
-        "Christian H Eggers",
-        "Goudarz Molaei"
+        "Li, L.",
+        "Wen, S.",
+        "Qian, Y."
       ],
-      "doi": "10.1177/15303667261519978",
+      "doi": "10.64898/2026.12.27.776721",
       "arxiv_id": "",
-      "pubmed_id": "43254820"
+      "pubmed_id": ""
     },
     {
-      "title": "A novel bovine enterovirus subtype EV-E5 isolated from cattle exhibiting a severe respiratory disease outbreak in Japan.",
-      "source": "PubMed",
-      "date": "2026-12-29T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43254290/",
-      "abstract": "Bovine enteroviruses (BEVs) are associated with enteric, respiratory, and reproductive disorders in cattle, but their genetic diversity in Japan remains poorly understood. During an investigation of a fatal respiratory disease outbreak in adult cattle, a bovine enterovirus, designated CEP-209/JPN/2022, was isolated from nasal swab sample. Whole-genome sequencing and phylogenetic analyses based on the VP1 nucleotide sequence and the amino acid sequences of the complete coding sequence (CDS), P1, and 2C + 3CD regions consistently classified CEP-209/JPN/2022 as subtype EV-E5, representing the first identification of this subtype in Japan. A subtype-specific real-time RT-PCR assay detected CEP-209/JPN/2022 in 14 of 20 cattle on the affected farm but in only 2 of 97 nasal swab samples collected from other farms, indicating localized circulation. In contrast, a pan-BEV real-time RT-PCR assay detected bovine enteroviruses in 48 of 166 fecal samples and 7 of 97 nasal swab samples, suggesting that enteroviruses are widely distributed among Japanese cattle. Virus isolation from RT-qPCR-positive samples yielded six additional BEV isolates, including four EV-E2 strains and one EV-F2 strain, the latter representing the first report of this subtype in Japan. Mannheimia haemolytica was the predominant bacterial pathogen detected in the affected herd, and serological evidence supported recent herd-wide exposure. Although the pathogenic role of CEP209/JPN/2022 remains to be determined, its concurrent detection with M. haemolytica suggests a potential involvement in bovine respiratory disease complex. These findings expand the current understanding of the genetic diversity of bovine enteroviruses in Japan and highlight the importance of continued molecular surveillance.",
+      "title": "Reading the signs: Encoding models generalize from English to ASL in novice signers",
+      "source": "bioRxiv",
+      "date": "2026-12-30T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.773087v1",
+      "abstract": "Learning a new language requires the brain to create new mappings between sensory features and semantic meaning. Evidence suggests that early-stage learners rely heavily on their established language to scaffold new learning, but many prior studies only utilize small lists of concrete nouns. Large language models (LLMs) have provided new avenues to probe neural processing of complex semantic information embedded in realistic utterances. Given recent findings that LLMs trained in different languages can be aligned to a shared embedding space with respect to semantic meaning, we sought to determine whether neural representations of language similarly converge on a shared neural substrate in novice learners. In this study, 32 English-speaking, nonsigning participants underwent fMRI scanning before and after a three-week introductory course in American Sign Language (ASL). Not only was a voxelwise encoding model trained on the mapping of LLM embeddings to neural responses to English listening able to predict neural responses to ASL sentences in a region that included bilateral angular and supramarginal gyri, but accuracy of estimated neural features varied with how accurately the participant was able to translate a particular sentence. These results provide the first demonstration that voxelwise encoding models can generalize across languages in novice learners, and in fact, after approximately three weeks of learning, neural pattern similarity between the target language and an established language was meaningfully related to behavioral measures of comprehension.",
       "authors": [
-        "Natsuko Teshima",
-        "Shwe Thiri Maung Maung Khin",
-        "Sumiya Borjigin",
-        "Shoichi Sakaguchi",
-        "Seiichi Kakinuma",
-        "Hitoshi Takemae",
-        "Tetsuya Mizutani",
-        "Wei-Li Hsu",
-        "Makoto Nagai",
-        "Mami Oba"
+        "Hillis, M. E.",
+        "Sortino, R.",
+        "Lee, Y.",
+        "Pizzie, R.",
+        "Kraemer, D. J. M."
       ],
-      "doi": "10.1016/j.meegid.2026.106085",
+      "doi": "10.64898/2026.12.18.773087",
       "arxiv_id": "",
-      "pubmed_id": "43254290"
+      "pubmed_id": ""
     },
     {
-      "title": "An Exploratory Analysis of Genome Sequencing in Developmental and Epileptic Encephalopathy After Nondiagnostic Exome Sequencing.",
-      "source": "PubMed",
-      "date": "2026-12-29T00:00:00+00:00",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43254129/",
-      "abstract": "Developmental and epileptic encephalopathies (DEEs) often remain undiagnosed after clinical exome sequencing (ES). We evaluated the diagnostic value of genome sequencing (GS) in pediatric patients with DEE and nondiagnostic ES. We performed GS in 36 children with a clinical diagnosis of DEE whose etiology remained unexplained after initial ES. We analyzed structural variants, copy number variants, de novo deep intronic variants, and second alleles in autosomal recessive genes. Variants were classified according to the American College of Medical Genetics and Genomics / Clinical Genome Resource standards. GS contributed to pathogenic or likely pathogenic diagnoses in 4 of 36 patients (11.1%). In two patients (2/36, 5.6%), the decisive variant was absent from the initial ES data: a complex GLRA2 structural rearrangement (chrX: g.14673861_23908069inv) and the second deep-intronic CNPY3 allele (c.276-85G>A), which was validated by a minigene assay. In the other two patients, GS confirmed a filtered MEF2C deletion (chr5: g.87960184_88037568del) and resolved an uncertain CDKL5 duplication (chrX: g.18648374_19400152dup) with a breakpoint in intron 18; an alteration of a topologically associating domain (TAD) boundary was predicted. Seven additional deep-intronic variants remained variants of uncertain significance (RPS6KA3, CYFIP2, ST3GAL3, EXOC2, EPRS1, MCPH1, and UNC80). GS contributed to four molecular diagnoses in pediatric patients with DEE and negative ES, including two in which the decisive variant was absent from the initial ES data. These results support a complementary, post-ES role for GS rather than a replacement for ES.",
+      "title": "Smartphone-based Artificial Intelligence Tools for Identification of Medically Important Calyptrate Flies in Awka, Nigeria",
+      "source": "bioRxiv",
+      "date": "2026-12-30T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772305v2",
+      "abstract": "Calyptrate flies carry enteric pathogens and cause myiasis, but identifying them to species requires taxonomic expertise that is scarce in many African settings. Artificial intelligence tools that identify insects from smartphone photographs could help to close this gap, yet their performance on African flies is largely unknown. Hence, we compared how reliably iNaturalist (a specialised biodiversity platform) and Google Gemini (a general-purpose multimodal large language model) identify adult calyptrate flies collected in Awka, Nigeria. A total of 100 flies were identified to species level using standard morphological keys under a stereo-microscope at 40 times magnification by consensus of two entomologists. These included Lucilia cuprina (65%), Musca domestica (27%), Chrysomya megacephala (6%) and Sarcophaga africa (2%). We photographed the flies with a smartphone and their images were evaluated across both platforms. iNaturalist identified more specimens to species than Gemini (24% versus 9%; P < 0.001), whereas Gemini identified more specimens to genus (70% versus 30%; P < 0.001). However, both rankings depended on a single blowfly, Lucilia cuprina, which made up 65% of the sample. Gemini had no genus-level advantage among the other species, and the species-level ranking would reverse if these specimens were the closely related L. sericata. Neither tool exceeded 30% overall accuracy at species level in any scenario tested, and Gemini's self-reported confidence scores failed to reliably distinguish correct from incorrect identifications. Current smartphone-based AI platforms cannot replace expert morphological identification for routine public health surveillance of medically important calyptrate flies in Nigeria. Relying on unverified AI identifications risks misclassifying disease vectors and distorting local pathogen or myiasis risk assessments. While these tools may serve as preliminary screening aids to narrow candidate taxa, effective vector surveillance requires trained entomological verification and balanced, DNA-barcoded regional reference datasets before AI tools are deployed in public health workflows.",
       "authors": [
-        "Shangyu Wang",
-        "Ning Zhou",
-        "Xianghui Du",
-        "Xiaoyu Liu",
-        "Shengnan Zhang",
-        "Xiaohui Min",
-        "Bixia Zheng",
-        "Aihua Zhang",
-        "Gang Zhang"
+        "Aniekwe, M. I.",
+        "Ofordile, C. C.",
+        "Omah, I. F.",
+        "Ogbuefi, E. O."
       ],
-      "doi": "10.1016/j.ejmg.2026.105122",
+      "doi": "10.64898/2026.12.08.772305",
       "arxiv_id": "",
-      "pubmed_id": "43254129"
+      "pubmed_id": ""
+    },
+    {
+      "title": "BioTerm-Bench: A Harbor-Compatible Benchmark for Tracking Open-Model Progress on Terminal Bioinformatics Tasks",
+      "source": "bioRxiv",
+      "date": "2026-12-30T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775510v1",
+      "abstract": "Can a language model help with your everyday bioinformatics and statistical genetics analyses? For a surprising range of routine tasks, the answer is already yes. And increasingly, a small, open-weight model running on ordinary hardware is enough. To measure how reliably language models can assist with these analyses, we developed BioTerm-Bench, a collection of 55 command-line tasks ranging from converting genome annotations and normalising gene expression counts to testing genetic associations and calculating polygenic scores. An agent gives each language model the tools to inspect files, run commands and correct mistakes. The resulting files are automatically checked against reference solutions. We tested 45 hosted configurations. Release date explained more of the variation in success than model size (82% versus 21%). Among models with up to 40 billion parameters, the median pass rate rose from 14.5% for 2025 releases to 81.3% for 2026 releases. Devstral Small 2507 passed 16.1% of attempts and its December successor, Devstral Small 2, passed 67.6%. In 2026, one deployment of Qwen3.8-27B passed 95.9%. On a laptop, four-bit Inkling 2 Mini completed 48 of 55 tasks when failed tasks were rerun once with up to 60 minutes. Tasks that require inference from sequencing reads or assemblies remained difficult even for the strongest models: among the eight hosted configurations with pass rates above 95%, estimating genome properties from reads and detecting structural variants in a draft assembly accounted for 61% of all failures. Human genomic data are often analysed in trusted research environments (TREs) that block outbound connections, so an agent can be used there only if its language model also runs inside. These results show which routine analyses are already candidates for delegation to such an agent and provide a baseline for tracking future models.",
+      "authors": [
+        "Molikova, A.",
+        "Kouril, D.",
+        "Bystry, V.",
+        "Simecek, P."
+      ],
+      "doi": "10.64898/2026.12.20.775510",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "AnnoTuneAgent: reliable local-first cell-type annotation with selective cloud escalation",
+      "source": "bioRxiv",
+      "date": "2026-12-30T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777346v1",
+      "abstract": "Motivation: Large language model (LLM) tools such as GPTCelltype annotate single-cell clusters accurately from marker genes, but return natural-language labels requiring post hoc Cell Ontology (CL) mapping. Moving from raw counts to reviewed annotations also requires separate preprocessing code and manual assessment of uncertain calls. Results: AnnoTuneAgent (ATA, v0.2.9) integrates preprocessing, clustering, and auditable local-first annotation with selective abstention in three Python calls (read_10x/read_geo -> prepare -> run with a local ModelChain). A fine-tuned Qwen3.5-4B model (v16, Q6_K via llama.cpp) constrained by GBNF grammar over at most 12 candidates selects a dictionary label with its Cell Ontology (CL) ID. An action-margin threshold (0.75) and deterministic marker checks govern naming, parent back-off, abstention, and optional escalation while logging evidence for each cluster. Across 16 external human and mouse scRNA-seq/snRNA-seq datasets (249 clusters; 235 judged), offline 4B (0% API) achieved 70.6% ontology-compatible accuracy (CL-Right, 166/235; 49.8% Exact; 90.7% precision; 17 wrong, 52 abstained), exceeding marker scoring with identical checks by +12.8 percentage points in CL-Right (McNemar p = 0.0002) and reducing wrong calls from 29 to 17 (p = 0.023, adj. p = 0.045). Results held across the 14 datasets with no known dataset-ID or collection overlap (71.2% vs 56.7% CL-Right; 15 vs 25 wrong; n = 208, CL-Right p = 5.2e-5). Offline parent back-off reached 72.8% CL-Right (171/235; 91.0% precision, 17 wrong). Lowering the threshold to 0.50 changed local CL-Right from 70.6% to 71.1%, with 17 versus 18 wrong calls. Abstained clusters can be reviewed offline via generated prompts; optional gpt-5.2 escalation on the 58/249 (23.3%) abstained clusters raised CL-Right to 79.6% (187/235; vs 71.5% strict and 80.9% CL-LCA for GPTCelltype) at higher error rate (31 vs 17 wrong; 85.8% precision), so escalated calls are explicitly flagged and marker-checked for audit.",
+      "authors": [
+        "Li, Z.",
+        "James, A.",
+        "Li, S."
+      ],
+      "doi": "10.64898/2026.12.29.777346",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Comparative benchmarking of floral-dip transformation across diverse Brassicaceae taxa",
+      "source": "bioRxiv",
+      "date": "2026-12-30T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776942v1",
+      "abstract": "The rapid expansion of CRISPR/Cas-based genome engineering has increased demand for efficient genetic transformation across diverse plant species. Floral-dip transformation offers a simple, tissue culture-independent approach, yet its applicability beyond established model species remains poorly explored. We systematically benchmarked conventional and vacuum-assisted floral-dip transformation across four Brassicaceae genera: Boechera, Brassica, Cardamine, and Draba. Stable transformants were recovered from all investigated taxa, although transformation efficiency varied markedly among species and genotypes. Vacuum infiltration enhanced transformation efficiency in several taxa, provided no measurable benefit in others, and caused severe floral tissue damage in one Boechera hybrid. Notably, successful transformation of the rapid-cycling Brassica napus cultivar Xiaoyun established a tissue culture-independent alternative for genetic manipulation of this emerging model system. Our findings demonstrate that the benefits of vacuum infiltration cannot be generalized across Brassicaceae and highlight the importance of species- and genotype-specific optimization. By providing experimentally validated protocols, comparative benchmarks, and a practical framework for protocol establishment, this study expands the methodological toolbox for functional genomics and CRISPR/Cas-based genome engineering across diverse Brassicaceae taxa.",
+      "authors": [
+        "Janas, P.",
+        "Mandakova, T."
+      ],
+      "doi": "10.64898/2026.12.27.776942",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models",
+      "source": "bioRxiv",
+      "date": "2026-12-30T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775594v1",
+      "abstract": "Specialized models have transformed protein structure prediction and design, yet incorporating new molecular constraints often requires modifying the software or retraining the model. Here we show that general-purpose language models in the GPT-6 family can perform diverse protein modeling and design tasks using only reasoning and code, with natural language as a common means of specifying molecular constraints. We experimentally evaluated a pre-release version of GPT-6.2 on de novo backbone generation and inverse folding. GPT-designed backbones paired with SolubleMPNN sequences yielded minibinders against all five protein targets tested. Inverse folding of nonpublic target--binder backbones yielded binders whose sequences differed extensively from the withheld parental sequences. Antibody inverse folding and therapeutic antibody redesign likewise yielded variants that retained binding despite substantial substitutions in their complementarity-determining regions. Across computational benchmarks, GPT-6 models often matched or exceeded specialized baselines in structure and sequence design, ligand docking and variant effect prediction, while remaining substantially less accurate in global fold prediction. By changing the prompt alone, we could specify binding interfaces, prescribe a protein's secondary structure, control sequence divergence or constrain ligand poses. This steerability allows researchers to incorporate new structural information and revise design objectives within the same model, without further training. Together, these results demonstrate broad intrinsic protein capabilities in general-purpose language models and support a path toward programmable molecular design guided by natural-language instructions and biological reasoning.",
+      "authors": [
+        "Uehara, M.",
+        "Zhou, E.",
+        "Park, J.",
+        "Griffiths, M.",
+        "Clyde, A.",
+        "Shringarpure, S.",
+        "Yuan, Y.",
+        "Rao, K.",
+        "Bushuiev, A.",
+        "Yu, M.",
+        "Collins, K. M.",
+        "Hendricks, J.",
+        "Sangkhapreecha, P.",
+        "Chu, L.-S.",
+        "Bachas, S.",
+        "Jiao, J."
+      ],
+      "doi": "10.64898/2026.12.20.775594",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "LLM-mined gut microbiome signatures reveal opposing species-level associations within genera in independent cohorts",
+      "source": "bioRxiv",
+      "date": "2026-12-30T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777105v1",
+      "abstract": "Gut microbiome studies often report taxa at the genus level or higher, as short-read 16S rRNA amplicons, which cover only one or two hypervariable regions, do not accurately resolve at the species level. We used a large language model (LLM) to extract species-disease associations from the literature, yielding 10,763 species-paper records, of which 1,901 reported the direction of association. We developed signatures for inflammatory bowel disease (IBD), Crohn disease, ulcerative colitis, and autism from this dataset without relying on cohort data, and tested them without refitting, in eight independent cohorts (630 samples, three sequencing platforms). To our knowledge, this is the first such evaluation across multiple independent cohorts. Species within the same genus can show opposite associations with diseases. Such opposing associations within a genus were common and reveal significant discordance, with the genus-level value reflecting the most prevalent species rather than the species with the largest effect. The ability to transfer findings varied with the depth of available literature. The IBD signature successfully distinguished cases from controls in three out of four cohorts (AUROC 0.64 to 0.76), and performs comparably to published cohort-derived panels scored on the same samples. As long-read sequencing becomes the preferred choice for microbiome profiling, microbiome biomarker research should adopt species-level resolution as standard practice. The LLM-based approach can be applied to any disease with a published microbiome literature, and all signatures can be retested as more cohorts with species-level data become available.",
+      "authors": [
+        "Gorelova, A. V.",
+        "Askerov, A.",
+        "Fasler-Kan, E.",
+        "Hruz, P.",
+        "Berger, S. M.",
+        "Barteneva, N. S.",
+        "Skrzypacz, P."
+      ],
+      "doi": "10.64898/2026.12.28.777105",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "How Do Language Models Generalize from Raw DNA?",
+      "source": "bioRxiv",
+      "date": "2026-12-30T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777121v1",
+      "abstract": "General-purpose language models are beginning to exhibit the ability to interpret biological information directly from raw DNA. How far does this ability generalize across genes and evolutionary lineages? Evolution leaves characteristic patterns and information in DNA sequences. We introduce DNA-1000, a benchmark designed to investigate whether language models can extract evolutionary information from raw DNA. DNA-1000 comprises 1,000 complete coding sequences from 20 housekeeping gene families shared by 50 species spanning all three domains of life. Given a single DNA sequence and a list of candidate species, Astra 6.3 and Opus 5.6 achieve species identification accuracies of 46.7% and 84.1%, respectively. Both models consistently recognize broad evolutionary lineages across genes and preferentially select close relatives when they misidentify a species. Codon usage bias alone cannot fully explain this ability. Our findings suggest that general-purpose language models can extract evolutionary information directly from raw DNA, revealing an emerging capacity to understand DNA.",
+      "authors": [
+        "Zhang, J.",
+        "Jin, Y."
+      ],
+      "doi": "10.64898/2026.12.28.777121",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Overlooked Phytobacter populations (Enterobacteriaceae)in hospital water systems constitute dynamic reservoirs of antibiotic and metal resistance plasmids",
+      "source": "bioRxiv",
+      "date": "2026-12-30T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.776127v1",
+      "abstract": "Hospital water systems are recognised reservoirs of opportunistic pathogens and antimicrobial resistance (AMR), yet the contribution of less-characterised Enterobacteriaceae remains poorly understood. We investigated Phytobacter population structure and plasmidome dynamics through five years of sampling (2019-2024) in a 14-room intensive care unit and additional sampling in emergency waiting rooms and the clinical microbiology laboratory, targeting sink surfaces, drains and P-traps. 687 Phytobacter isolates were recovered from 184 of 2,586 samples (7.1%). Diverse populations of P. diazotrophicus and P. ursingii coexisted and persisted despite changes in ward occupancy and clinical use. Three P. diazotrophicus pulsotypes persisted for 3-5 years across 3-7 sink systems, whereas P. ursingii showed greater temporal variation. Genomic characterisation of 66 representative isolates (33 with hybrid assemblies) revealed contrasting intralineage diversity and identified 132 plasmids, encompassing classical incompatibility groups, multireplicon configurations, and unclassified elements. Both species harboured extensive metal resistomes, including conserved copper-silver loci and diverse mercury and arsenic operons. Metal resistance modules were widespread in plasmids with and without antibiotic resistance genes. Plasmid-borne blaDHA-7 in P. diazotrophicus and blaVIM in P. ursingii occurred in platforms widely described in other Enterobacteriaceae. Longitudinal analysis revealed persistence of a multidrug- and metal-resistance plasmid scaffold within a dominant lineage despite variation in accessory regions, structurally diverse rep_2283-carrying plasmids across lineages and species, and heterogeneous plasmid repertoires among closely related isolates. These partially decoupled dynamics of bacterial lineages, plasmid platforms and accessory resistance modules highlight how overlooked Phytobacter populations may contribute to the long-term maintenance of AMR in hospital water systems.",
+      "authors": [
+        "Guerra-Pinto, N.",
+        "Cobo-Simon, M.",
+        "Lopez-Lopez, C.",
+        "Serrano-Calleja, S.",
+        "Fernandez-de-Bobadilla, M. D.",
+        "Aracil-Gisbert, S.",
+        "Baquero, F.",
+        "Lanza, V. F.",
+        "Coque, T. M."
+      ],
+      "doi": "10.64898/2026.12.30.776127",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Assessing protein redesign by general-purpose language models to inform biosecurity",
+      "source": "bioRxiv",
+      "date": "2026-12-30T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.765766v1",
+      "abstract": "Natural-language interfaces could broaden access to protein design through direct sequence generation and assistance with Biological Design Tools (BDTs). Biosecurity assessment therefore requires evidence about the capabilities these interfaces provide under different levels of tool access and expert support. We developed two complementary in silico evaluations without BDTs or prediction feedback during sequence generation. V1 tests whether models can mutate a protein while retaining predicted structural similarity, solubility and intrinsic disorder. Across 26 models, four templates and 520 requested designs, 122 designs from 10 individual models met sequence and response requirements. The leading model scored 0.942 out of 1, and all 83 eligible designs from the three nonviral templates received full property credit. V2 increases the redesign challenge, evaluating extensively altered, substitution-only sequences against published BDT property ranges and regional preservation safeguards. A reference set of 336 calibration sequences defined favorable solubility and disorder percentiles, with their minimum defining joint performance. In a prospective evaluation of the same 26 models across 11 families, 83 of 1,430 requested design slots were eligible. At the 30th percentile target, 18 met the solubility criterion, 77 met the disorder criterion and 14 met both. One T4 glutaredoxin-like redox protein design also passed every preservation safeguard after 39 substitutions, giving one full-task pass among 1,430 requested slots (0.07%). Full computational task attainment was possible under the tested conditions, while observed V2 success was rare. The evaluations provide a basis for monitoring capabilities accessible through general-purpose interfaces; experimental function, repeatability of the full-task success and actor performance uplift require further study.",
+      "authors": [
+        "Anthony, W. E.",
+        "Lin, A.",
+        "Baweja, J.",
+        "Grimes, T."
+      ],
+      "doi": "10.64898/2026.12.15.765766",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "FishNALM: A Family of DNA Language Models for Economically Important Fish Genomics",
+      "source": "bioRxiv",
+      "date": "2026-12-31T00:00:00+00:00",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777456v1",
+      "abstract": "With the rapid growth of fish genomic resources, deciphering regulatory information and identifying functional variants from DNA sequences has become a central challenge in fish functional genomics. However, lineage-specific foundation models for fish genomes are still lacking. Here, we present FishNALM, a family of DNA foundation language models pretrained on genomes from 8 core cyprinid species and 20 diverse fish species. We further established FishGUE, a fish genomics benchmark comprising 17 tasks covering chromatin features, transcription factor binding sites, promoter identification and splice-site recognition. FishNALM showed the best or highly competitive overall performance, with FishNALM-8L reaching an average MCC of 0.853. Further analyses showed particularly strong performance on chromatin-related regulatory tasks, robust promoter prediction across different context lengths and good cross-species generalization in splice-site prediction. Embedding, attention and attribution analyses indicated that FishNALM learned biologically relevant representations of functional regions and element-specific internal response patterns. In zero-shot analyses, FishNALM captured sequence signals associated with mutational consequences and prioritized low-frequency variants in real population data. Together, FishNALM provides a lineage-specific foundation-model framework for molecular phenotype prediction and functional variant interpretation in fish genomes. Pretrained models are publicly available on Hugging Face, together with an online prediction platform.",
+      "authors": [
+        "Wang, B.",
+        "Cao, Z.",
+        "Fang, Q.",
+        "Wang, S.",
+        "Wei, Y.",
+        "Zhang, W.",
+        "Cheng, Y.",
+        "Sun, Y.",
+        "Shi, M.",
+        "Xia, X.-Q."
+      ],
+      "doi": "10.64898/2026.12.30.777456",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Toward single-assay genomic profiling for combined breast cancer risk stratification",
+      "source": "medRxiv",
+      "date": "2026-12-30T00:00:00+00:00",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371426v1",
+      "abstract": "Breast cancer risk models that combine clinical factors, polygenic risk scores (PRS), and monogenic pathogenic/likely pathogenic (P/LP) variants require sequencing workflows that capture both common genome-wide variation and rare high-penetrance variants. We compared low-coverage whole-genome sequencing (lcWGS), blended genome-exome sequencing (BGE), and targeted adaptive sampling long-read sequencing (TAS-LRS) for combined genetic risk assessment. PRS performance was assessed using PRS-site callability, genotype dosage concordance, and PRS z-score agreement based on the Mavaddat 313-SNP breast cancer PRS, together with concordance of categorical risk classification. Monogenic performance was assessed as sensitivity for known P/LP variants in BRCA1, BRCA2, and PALB2. A combined risk model was then applied to UK Biobank (UKB) European-ancestry and Asian-ancestry population-based samples and to a Singapore clinical cohort from the National Cancer Centre Singapore (NCCS) to assess cohort-level stratification signals across populations. Mean PRS-site callability was high across platforms (96.49-99.32%) and categorical PRS-based classifications were fully concordant ({kappa}=1.0) despite modest differences in PRS z-scores. TAS-LRS and BGE detected all known P/LP variants in available samples (7/7 and 6/6 respectively), including variants missed by lcWGS at standard low-pass depth. Across three case-control cohorts, the combined model showed higher sensitivity than any individual risk component, with positive net reclassification improvement estimates in each cohort. Cross-population analyses spanning European-ancestry, Asian-ancestry, and Singaporean clinical populations provided preliminary support for the applicability of the combined workflow across diverse populations. In this pilot evaluation, TAS-LRS and BGE produced PRS-based classifications concordant with lcWGS while enabling detection of high-penetrance pathogenic variants, supporting further evaluation as single-workflow approaches for combined breast cancer genetic risk assessment. Larger studies are warranted to characterize boundary-case discordance rates and platform-specific biases.",
+      "authors": [
+        "Ramanto, K. N.",
+        "Ng, A. Q. H.",
+        "Sundar, M.",
+        "Chong, S. T.",
+        "Rabbani, B.",
+        "Pramanda, R. M.",
+        "Mulia, M. G.",
+        "Anggradita, L. D.",
+        "Gan, P. H. P.",
+        "Devasia, A. G.",
+        "Ng, A. W. T.",
+        "Gonzalez-Porta, M.",
+        "Sani, L.",
+        "Ngeow, J."
+      ],
+      "doi": "10.64898/2026.12.29.26371426",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Large language model generated meal plans for hypertension nutrition therapy: A feasibility study",
+      "source": "medRxiv",
+      "date": "2026-12-30T00:00:00+00:00",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.30.26371726v1",
+      "abstract": "Background: The Dietary Approaches to Stop Hypertension (DASH) eating pattern lowers blood pressure. It is uncertain whether DASH meal plans can be translated and scaled using artificial intelligence. Objective: To conduct a feasibility study comparing DASH meal plans generated by six large language models (LLMs) and a registered dietitian (RD) for accuracy, acceptability, and harm potential. Methods: Two distinct cases, each with DASH and nutrient targets, were used to generate seven-day meal plans from seven generators: Gemini 3.8 Flash (Gm3.8), DeepSeek-R1 (DS), two newer models (Claude 5 Opus [C5] and GPT-5.6 [G5.6]) and their corresponding older versions (Claude 3.6 Sonnet [C3.6] and GPT-4o [G4o]), and an RD. We assessed accuracy: DASH (0-9) and nutrition-prescription concordance (0-6), and harm potential. C3.6, G4o, DS and RD were assessed for recipe acceptability by six lay reviewers. Mixed-effects models assessed acceptability. Results: The dataset included 392 meals, 461 recipes, and 2,904 ingredient entries. RD plans had the highest DASH scores and met all six nutrient targets in both cases; no LLM did. LLM performance differed by case and concordance measure. Among LLMs, C5 achieved the highest DASH concordance in Case 1 (7/9) and nutrition-prescription concordance in Case 2 (5/6). Only RD and C5 triggered no harm indicators. RD recipes received the highest acceptability ratings. Conclusion: Newer LLMs outperformed their predecessors and approached RD performance on some measures, but the RD outperformed LLMs overall. Our comprehensive evaluation framework across two distinct cases revealed performance limitations, indicating the need for clinician oversight of current LLM-generated therapeutic meal plans.",
+      "authors": [
+        "Parameswaran, V.",
+        "Deo, N.",
+        "Chitti, M.",
+        "Iyer, H.",
+        "Rahdari, B.",
+        "Krenek, A. M.",
+        "Hu, Y.",
+        "Raj, S.",
+        "Dash, R.",
+        "Gardner, C.",
+        "Maron, D. J."
+      ],
+      "doi": "10.64898/2026.12.30.26371726",
+      "arxiv_id": "",
+      "pubmed_id": ""
+    },
+    {
+      "title": "Advancing drug target evaluation with multi-agent artificial intelligence and human genetics",
+      "source": "medRxiv",
+      "date": "2026-12-31T00:00:00+00:00",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.30.26371800v1",
+      "abstract": "Choosing molecular traits that reflect drug action is central to drug-target Mendelian randomization. We developed DTMR-Agent, a multi-agent system that translates drug mechanisms into testable hypotheses and refines them through medical and methodological review. Before retrieving genetic association data, DTMR-Agent validates an executable protocol informed by STROBE-MR. The protocol specifies genetic proxy selection criteria, statistical methods and conditions for pharmacological interpretation. Independent recalculations reproduced effect estimates and standard errors for abelacimab and self-reported venous thromboembolism and for ustekinumab and Crohn's disease. Across five language models, DTMR-Agent completed the full workflow in 94 of 100 included runs on tezepelumab and asthma. All 94 used the same datasets and genetic instrument and yielded the same primary estimate to the reported precision. In a blinded review of 48 reports, experts confirmed that all 432 prespecified facts matched archived records. DTMR-Agent can help researchers formulate and test pharmacological hypotheses using verifiable human genetic evidence.",
+      "authors": [
+        "Wu, Y.",
+        "Bo, C.",
+        "Xiu, J.",
+        "Wu, S.",
+        "Luo, Q.",
+        "Xuan, Y.",
+        "Wei, Y.",
+        "Zhang, S.",
+        "Li, Y.",
+        "Wang, A.",
+        "Zhang, Z.",
+        "Ji, H.",
+        "Guo, Y.",
+        "Wang, J.",
+        "Xiang, Y.",
+        "Huang, L.",
+        "Xue, F.",
+        "Li, H."
+      ],
+      "doi": "10.64898/2026.12.30.26371800",
+      "arxiv_id": "",
+      "pubmed_id": ""
     }
   ],
   "source_statuses": [
     {
       "source": "PubMed",
       "success": true,
-      "count": 140,
+      "count": 145,
       "error": ""
     },
     {
       "source": "bioRxiv",
-      "success": false,
-      "count": 0,
-      "error": "HTTPSConnectionPool(host='api.biorxiv.org', port=443): Read timed out. (read timeout=60)"
+      "success": true,
+      "count": 15,
+      "error": ""
     },
     {
       "source": "medRxiv",
-      "success": false,
-      "count": 0,
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "success": true,
+      "count": 3,
+      "error": ""
     }
   ]
 }

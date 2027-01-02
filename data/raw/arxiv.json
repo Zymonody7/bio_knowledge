@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2027-01-01T08:04:42.023222+00:00",
+  "fetched_at": "2027-01-02T07:40:40.247520+00:00",
   "query": "(ti:\"pathogen foundation model\" OR abs:\"pathogen foundation model\" OR (all:pathogen AND all:foundation AND all:model)) OR (ti:\"biological foundation model pathogen\" OR abs:\"biological foundation model pathogen\" OR (all:biological AND all:foundation AND all:model)) OR (ti:\"llm for pathogen genomics\" OR abs:\"llm for pathogen genomics\" OR (all:pathogen AND all:genomics)) OR (ti:\"llm for pathogen detection\" OR abs:\"llm for pathogen detection\" OR (all:pathogen AND all:detection)) || (ti:\"agent for clinical microbiology\" OR abs:\"agent for clinical microbiology\" OR (all:agent AND all:clinical AND all:microbiology)) OR (ti:\"multimodal pathogen model\" OR abs:\"multimodal pathogen model\" OR (all:multimodal AND all:pathogen AND all:model)) OR (ti:\"biomedical ai agent\" OR abs:\"biomedical ai agent\" OR (all:biomedical AND all:agent)) OR (ti:\"scientific discovery agent biology\" OR abs:\"scientific discovery agent biology\" OR (all:scientific AND all:discovery AND all:agent)) || (ti:\"llm bioinformatics\" OR abs:\"llm bioinformatics\") OR (ti:\"llm genomics\" OR abs:\"llm genomics\") OR (ti:\"llm proteomics\" OR abs:\"llm proteomics\") OR (ti:\"llm clinical genomics\" OR abs:\"llm clinical genomics\" OR (all:clinical AND all:genomics)) || (ti:\"gene language model\" OR abs:\"gene language model\" OR (all:gene AND all:language AND all:model)) OR (ti:\"protein foundation model\" OR abs:\"protein foundation model\" OR (all:protein AND all:foundation AND all:model)) OR (ti:\"protein language model biomedical\" OR abs:\"protein language model biomedical\" OR (all:protein AND all:language AND all:model)) OR (ti:\"clinical agent infectious disease\" OR abs:\"clinical agent infectious disease\" OR (all:clinical AND all:agent AND all:infectious)) || (ti:\"medical agent microbiology\" OR abs:\"medical agent microbiology\" OR (all:medical AND all:agent AND all:microbiology)) OR (ti:\"language model infectious disease\" OR abs:\"language model infectious disease\" OR (all:language AND all:model AND all:infectious)) OR (ti:\"ai copilot bioinformatics\" OR abs:\"ai copilot bioinformatics\" OR (all:copilot AND all:bioinformatics)) OR (ti:\"multi-agent biomedical research\" OR abs:\"multi-agent biomedical research\" OR (all:multi AND all:agent AND all:biomedical)) || (ti:\"retrieval augmented generation biomedical\" OR abs:\"retrieval augmented generation biomedical\" OR (all:retrieval AND all:augmented AND all:generation)) OR (ti:\"rag clinical microbiology\" OR abs:\"rag clinical microbiology\" OR (all:clinical AND all:microbiology)) OR (ti:\"genomics agent workflow\" OR abs:\"genomics agent workflow\" OR (all:genomics AND all:agent AND all:workflow)) OR (ti:\"fair pathogen dataset\" OR abs:\"fair pathogen dataset\" OR (all:fair AND all:pathogen AND all:dataset))",
-  "count": 64,
+  "count": 52,
   "papers": [
     {
       "title": "Communicating scientific uncertainty to a diverse public: An adaptive multi-channel framework for unprecedented discovery scenarios",
@@ -84,23 +84,6 @@
       ],
       "doi": "",
       "arxiv_id": "2612.44950v2",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Commutative Algebra Uncovers Pathogens across Viruses and Bacteria",
-      "source": "arXiv",
-      "date": "2026-12-29T22:26:37+00:00",
-      "updated": "2026-12-29T22:26:37+00:00",
-      "url": "http://arxiv.org/abs/2612.47424v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47424v1",
-      "abstract": "Comparing pathogen genomes across scales, from small viruses to large bacteria, remains a significant challenge. Here we introduce multiparameter persistent commutative algebra (MPCA), an alignment-free framework that jointly encodes k-mer positions and local sequence context. For each k-mer, MPCA builds a Vietoris-Rips bifiltration indexed by occurrence distance and local Shannon entropy, and summarizes the resulting persistence module using multigraded Betti numbers or Hilbert functions. On six phylogenetic benchmarks spanning viral, mammalian mitochondrial, and bacterial genomes, MPCA attained a tree purity of 1.00 on every dataset, whereas baseline methods ranged from 0.25 to 1.00 and fragmented lineages most severely on SARS-CoV-2, whose variants are closely related. At finer taxonomic resolution, MPCA resolved four Salmonella enterica subspecies with a mean purity of 0.9524, against 0.8831 for the strongest benchmark. In viral family classification across six NCBI datasets, comprising up to 15,098 genomes in 278 families, MPCA achieved the highest 1-NN accuracy on every dataset (mean 0.913, 7.4 percentage points above the next best method) and generalized to newly deposited genomes with little loss of accuracy. Ablation studies showed that MPCA exceeded every single-parameter variant, indicating that occurrence distance and local entropy carry complementary information. MPCA offers a mathematically principled and extensible framework for genomic analysis, with potential applications across data science.",
-      "authors": [
-        "Alice Wachira",
-        "Ziqin Feng",
-        "Guo-Wei Wei"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.47424v1",
       "pubmed_id": ""
     },
     {
@@ -352,81 +335,6 @@
       "pubmed_id": ""
     },
     {
-      "title": "LLMs Propose, Data Decide: Separating Language-Guided Proposal from Data-Grounded Verification in Equation Discovery",
-      "source": "arXiv",
-      "date": "2026-12-29T16:07:32+00:00",
-      "updated": "2026-12-29T16:07:32+00:00",
-      "url": "http://arxiv.org/abs/2612.46862v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.46862v1",
-      "abstract": "Large language models (LLMs) are increasingly used in symbolic regression to propose equations from scientific text and observations. Nevertheless, proposing and fitting candidates is only half the task: a system must also decide when the data justify accepting an equation and ending the search. Existing systems rely on either global average-error thresholds, which ignore how error tolerances vary across equations and observations, or LLM self-judgment, which varies across models and can accept wrong equations. We introduce SR-Cert, a framework separating language-guided proposal from numerical verification. An LLM proposer suggests candidate structures, a numerical solver fits equations, and a text-free verifier (R-Cert) governs stopping and acceptance. Specifically, R-Cert checks every observation with a Pointwise Error Model, removes redundant terms and checks candidate agreement on new inputs, and tests a single locked equation on held-out data. On LLM-SRBench under shared limits, SR-Cert surpasses SRHarness by 9.2-16.7 percentage points in symbolic accuracy across two LLMs, using only 4.4-6.8% as many recorded tokens and achieving 95.3% precision on accepted equations. Ablations show that task descriptions, joint term search and pointwise tolerances raise recovery, while candidate agreement makes acceptance reliable. When integrated into existing symbolic regression agents, R-Cert improves symbolic accuracy and reduces recorded token consumption in most agent-model pairs.",
-      "authors": [
-        "Debang Zhang",
-        "Haoyang Yu",
-        "Hanyuhe Zhang",
-        "Cheng Liu",
-        "Haozhe Jia",
-        "Lei Wang",
-        "Wenshuo Chen"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.46862v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Discovering explicit mechanics formulations with agentic AI",
-      "source": "arXiv",
-      "date": "2026-12-29T15:33:30+00:00",
-      "updated": "2026-12-29T15:33:30+00:00",
-      "url": "http://arxiv.org/abs/2612.46805v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.46805v1",
-      "abstract": "Discovering explicit formulations in mechanics requires determining which physical mechanisms govern a response and how to represent their interactions mathematically. This work investigates whether artificial intelligence (AI) agents can undertake these scientific tasks across eight diverse mechanics problems through a common process of inquiry. Drawing on established domain knowledge and high-fidelity numerical evidence, the agents autonomously conduct controlled numerical experiments to diagnose omitted mechanisms, derive distinct mathematical formulations ranging from analytical relations to coupled boundary-value problems and state-evolution laws, and delineate their limits of validity. The resulting explicit formulations substantially outperform classical approximations, rival or surpass recent specialized methods and approach or match the accuracy of simulation-based methods across multiple regimes. These findings suggest that the process of model discovery itself can generalize across diverse physical regimes, revealing the potential of agentic AI to transform computational science from solving prescribed problems to constructing reusable scientific knowledge.",
-      "authors": [
-        "Chang Sun",
-        "Zhaoyang Hu",
-        "Daijun Hu",
-        "Hou Yi Chia",
-        "Wentao Yan"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.46805v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "DrugArc: Evaluating AI Agents from Scientific Investigation to Drug Development Decisions",
-      "source": "arXiv",
-      "date": "2026-12-29T13:22:09+00:00",
-      "updated": "2026-12-29T13:22:09+00:00",
-      "url": "http://arxiv.org/abs/2612.46573v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.46573v1",
-      "abstract": "Drug development objectives define which scientific questions must be answered and what evidence can support the next research action. We introduce DrugArc, an oncology-led benchmark of 191 research tasks spanning seven areas of therapeutic discovery and development. Tasks require evidence acquisition, quantitative analysis, biological or clinical interpretation, and, where appropriate, a justified next research action. Task-specific rubrics distinguish graded scientific performance, Criterion Success Rate (CSR), and Task Success Rate (TSR), the proportion of runs meeting all required scientific criteria. Across 95 matched tasks evaluated by nine models, mean normalized scientific task scores ranged from 29.3 to 81.4 out of 100. In a repeated evaluation of 24 tasks with eight models (384 assignments with numeric grades after recovery), CSR was 53.5% and TSR was 18.5% (71/384). Of 44 runs scoring at least 75/100, 13 failed a required criterion. A complementary nine-model comparison evaluates CSR and TSR on 21 matched tasks. In an illustrative biomarker task, comparing treatment effects across CD73 expression strata supported retaining the marker for prospective evaluation rather than restricting enrollment on the basis of an exploratory subgroup signal. Case audits and judgment dependency maps distinguish scientific progress from unresolved evidentiary requirements. DrugArc provides an integrated framework for evaluating rigorous scientific investigation and the judgment needed to advance therapeutic discovery and development.",
-      "authors": [
-        "Ryan Kim",
-        "Euijong Jung",
-        "Sang Lee"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.46573v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Wireless AI for Science: Toward a New Paradigm for Wireless Research",
-      "source": "arXiv",
-      "date": "2026-12-29T08:42:54+00:00",
-      "updated": "2026-12-29T08:42:54+00:00",
-      "url": "http://arxiv.org/abs/2612.46209v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.46209v1",
-      "abstract": "Artificial intelligence (AI) for science (AI4Science) has recently achieved great success in mathematics, physics, chemistry, biology, and materials science, in which large language model (LLM) agents have been progressively exploited for tasks ranging from literature search and hypothesis formulation to autonomous experimentation. These advances bring new opportunities for wireless research and motivate a new paradigm termed Wireless AI4Science, which comprises two complementary directions. The first direction is Science of Wireless Systems, in which wireless systems are the subject of scientific inquiry and LLM agents are exploited to propose hypotheses, prove theorems, and design and execute experiments in areas such as channel modeling, information theory, signal processing, and hardware design. The second direction is Science through Wireless Systems, in which wireless systems serve as instruments of scientific discovery and LLM agents exploit the distributed sensing and edge computing capabilities of wireless networks to conduct experiments in the physical world. This article introduces the basics of Wireless AI4Science and the roles of LLM agents, discusses the above two directions with representative examples, and points out open challenges for future research.",
-      "authors": [
-        "Jie Xu",
-        "Zixiang Ren",
-        "Yuan Guo",
-        "Rui Zhang"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.46209v1",
-      "pubmed_id": ""
-    },
-    {
       "title": "Regular-to-Singular Transfer of Statistical Models: Which Statistics Should a Frozen Network Receive?",
       "source": "arXiv",
       "date": "2026-12-31T17:15:38+00:00",
@@ -618,61 +526,6 @@
       ],
       "doi": "",
       "arxiv_id": "2612.48044v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Looped Transformers Share One Feature Space and Repair Removed Features",
-      "source": "arXiv",
-      "date": "2026-12-14T01:09:41+00:00",
-      "updated": "2026-12-29T19:38:57+00:00",
-      "url": "http://arxiv.org/abs/2612.21288v2",
-      "pdf_url": "https://arxiv.org/pdf/2612.21288v2",
-      "abstract": "If we remove a feature from a looped transformer, does the next pass put it back? We train sparse autoencoders (SAEs) on what each pass adds to the hidden state of two pretrained models, Ouro-1.4B for text and recAMPLIFY-1m for proteins. In both, all four passes reuse features from one dictionary. When we remove a concept's features on the first pass, the MLPs help write them back on the second. Along the removal direction, only 23% of the initial perturbation remains in Ouro and 14% in recAMPLIFY, compared with 83% and 98% in their non-looped counterparts. When we recompute and remove the features on every pass, the increase in prediction loss is 3.4 times the sum of the four single-pass increases in Ouro and 4.2 times in recAMPLIFY. If we subtract the feature vectors measured on the unperturbed run at each pass, the ratios fall to 0.97 in Ouro and 2.08 in recAMPLIFY. In recurrent versions of TinyLlama and OLMo-2, an adapter mixes the state with the input embedding and passes on just 3-7% of the perturbation along its original direction. Repeated removals have nearly additive effects. On Swiss-Prot, detectors built from a few recAMPLIFY features anticipate 1,138 annotations added since 2020.",
-      "authors": [
-        "Anqi Li",
-        "Zhixuan Ge",
-        "Jiarong Qian",
-        "Wei Qiu"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.21288v2",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Stronger Baselines for Text-Guided Protein Design",
-      "source": "arXiv",
-      "date": "2026-12-29T14:16:04+00:00",
-      "updated": "2026-12-29T14:16:04+00:00",
-      "url": "http://arxiv.org/abs/2612.46659v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.46659v1",
-      "abstract": "Conditional protein design aims to generate protein sequences that satisfy functional requirements. Text-guided protein design specifies those functional constraints using natural language. Recent approaches usually train large generative models, including structure-conditioned sequence decoding and text-to-sequence generation, for this problem. Despite the progress in this style of multi-modal modeling, evaluating candidate protein designs in this open-ended setting almost always relies on computational surrogates, making it difficult to assess what these benchmarks establish about protein-design capability. We illustrate how widespread evaluation metrics, like a sequence-function alignment score, do not distinguish conditional generation from much simpler strategies. A naive retrieval baseline that returns the protein associated with the most similar training description outperforms large generative models on Mol-Instructions and performs comparably on CAMEO, two datasets pairing protein function descriptions with sequences. Additional baselines that locally optimize the retrieved protein sequence with protein language model infilling or Markov chain Monte Carlo further improve sequence novelty while preserving text-protein alignment. These baselines demonstrate the ease of satisfying existing computational criteria. Our results show that progress in text-based protein design cannot be established with these existing computational surrogate metrics alone and that retrieval and local optimization controls can inform both methods and metrics development.",
-      "authors": [
-        "Yifan Deng",
-        "Xiao Luo",
-        "Anthony Gitter"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.46659v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "EpiFlow: Preference-Aligned Discrete Flow Matching for Target-Conditioned Epitope Design",
-      "source": "arXiv",
-      "date": "2026-12-29T10:28:39+00:00",
-      "updated": "2026-12-29T10:28:39+00:00",
-      "url": "http://arxiv.org/abs/2612.46350v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.46350v1",
-      "abstract": "AI-driven peptide design has emerged as a prominent frontier for immunotherapy, especially cancer vaccines and T-cell therapies. However, given the intricate binding specificity of the major histocompatibility complex (MHC), current generative approaches struggle to balance precise target conditioning with biophysical validity, thereby limiting their therapeutic utility. To address this, we introduce EpiFlow, a framework for target-conditioned epitope design that integrates discrete flow matching based on protein language models (PLMs) with post-training preference alignment. EpiFlow employs an adaptive context modulation mechanism to inject MHC information directly into the generative PLM backbone. During post-training, EpiFlow aligns the generative model's preference toward stable peptides with strong MHC-binding affinity, thereby harmonizing target-specific binding with biological validity. It achieves a mean binding free energy of -46.14 REU across 100 HLA alleles, demonstrating state-of-the-art structural performance and high interface quality while preserving intrinsic stability. Crucially, the model maintains favorable distributional naturalness and high diversity. By capturing conserved anchor motifs and refining residue interactions, EpiFlow offers a solution for de novo epitope design in precision immunotherapy.",
-      "authors": [
-        "Gufeng Yu",
-        "Letian Chen",
-        "Zhenran Xiao",
-        "Junkun Guo",
-        "Francesca Grisoni",
-        "Yang Yang"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.46350v1",
       "pubmed_id": ""
     },
     {
@@ -1193,96 +1046,13 @@
       "doi": "",
       "arxiv_id": "2612.47942v1",
       "pubmed_id": ""
-    },
-    {
-      "title": "From Static Knowledge to Adaptive Decisions: Knowledge-Augmented LLM Decision-Making in StarCraft II",
-      "source": "arXiv",
-      "date": "2026-12-30T06:50:31+00:00",
-      "updated": "2026-12-30T06:50:31+00:00",
-      "url": "http://arxiv.org/abs/2612.47877v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.47877v1",
-      "abstract": "Static domain knowledge provides large language model (LLM) agents with relatively stable facts about domain properties, relations, rules, and conditions for action. Existing knowledge augmentation approaches retrieve relevant information, but retrieval relevance alone does not specify how knowledge should serve different decision tasks in changing environments. To address this challenge, we propose K2DAgent (Knowledge-to-Decision), a framework that organizes and invokes static domain knowledge to support adaptive decisions. K2DAgent represents domain facts as a knowledge graph and decomposes decision-making into complementary roles that provide explicit interfaces for task-specific knowledge injection. Each role selects relevant relations and their natural-language descriptions from the fixed graph according to current observations and candidate tasks, connecting stable domain facts to changing decision requirements. Experiments in StarCraft II demonstrate improved decision-making performance across language models and generalization across difficulty levels and combinations of controlled and opponent races. Comparisons within the same decision framework demonstrate the effectiveness of static knowledge augmentation, while role-removal and knowledge-replacement ablations reveal the contributions of decision tasks and their knowledge inputs. Supervised fine-tuning on knowledge-augmented trajectories further improves small language models' decision-making capabilities within the knowledge-augmented framework. K2DAgent also remains competitive in direct matches against existing LLM-based agents in StarCraft II.",
-      "authors": [
-        "Senhao Yang",
-        "Chen Huang",
-        "Haoxi Wang",
-        "Lexiang Wang",
-        "Yaqing Wang",
-        "Jinling Jiang",
-        "Shuang Xu",
-        "Bo Xu"
-      ],
-      "doi": "",
-      "arxiv_id": "2612.47877v1",
-      "pubmed_id": ""
-    },
-    {
-      "title": "IG-Search: Step-Level Information Gain Rewards for Search-Augmented Reasoning",
-      "source": "arXiv",
-      "date": "2026-04-16T15:22:47+00:00",
-      "updated": "2026-12-30T06:43:12+00:00",
-      "url": "http://arxiv.org/abs/2604.15148v3",
-      "pdf_url": "https://arxiv.org/pdf/2604.15148v3",
-      "abstract": "Reinforcement learning has emerged as an effective paradigm for training large language models to perform search-augmented reasoning. However, existing approaches rely on trajectory-level rewards that cannot distinguish precise search queries from vague or redundant ones within a rollout group, and collapse to a near-zero gradient signal whenever every sampled trajectory fails. In this paper, we propose IG-Search, a reinforcement learning framework that introduces a step-level reward based on Information Gain (IG). For each search step, IG measures how much the retrieved documents improve the model's confidence in the gold answer relative to a counterfactual baseline of random documents, thereby reflecting the effectiveness of the underlying search query. This signal is fed back to the corresponding search-query tokens via per-token advantage modulation in GRPO, enabling fine-grained, step-level credit assignment within a rollout. Unlike prior step-level methods that require either externally annotated intermediate supervision or shared environment states across trajectories, IG-Search derives its signals from the policy's own generation probabilities, requiring no intermediate annotations beyond standard question-answer pairs. Experiments on seven single-hop and multi-hop QA benchmarks demonstrate that IG-Search achieves an average EM of 0.430 with Qwen2.5-3B, outperforming the strongest trajectory-level baseline (MR-Search) by 1.6 points and the step-level method GiGPO by 0.9 points on average across benchmarks, with particularly pronounced gains on multi-hop reasoning tasks. Despite introducing a dense step-level signal, IG-Search adds only ~6.4% to per-step training wall-clock time over the trajectory-level baseline and leaves inference latency unchanged, while still providing a meaningful gradient signal even when every sampled trajectory answers incorrectly.",
-      "authors": [
-        "Zihan Liang",
-        "Yufei Ma",
-        "Ben Chen",
-        "Zhipeng Qian",
-        "Huangyu Dai",
-        "Lingtao Mao",
-        "Xuxin Zhang",
-        "Chenyi Lei",
-        "Wenwu Ou"
-      ],
-      "doi": "",
-      "arxiv_id": "2604.15148v3",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Search-E1: Self-Distillation Drives Self-Evolution in Search-Augmented Reasoning",
-      "source": "arXiv",
-      "date": "2026-05-21T14:00:57+00:00",
-      "updated": "2026-12-30T06:39:19+00:00",
-      "url": "http://arxiv.org/abs/2605.22511v5",
-      "pdf_url": "https://arxiv.org/pdf/2605.22511v5",
-      "abstract": "Outcome based reinforcement learning provides a simple and effective recipe for training search augmented reasoning agents. Recent work seeks further improvements through stronger external teachers, auxiliary process supervision, specialized reward shaping, and increasingly elaborate training pipelines. This raises a natural question: can agents continue improving by learning from their own successful experience? We present Search-E1, a simple self evolution framework that alternates vanilla GRPO with on policy self distillation (OPSD). After each GRPO round, Search-E1 mines sibling trajectories generated by the policy itself and exposes the search skeleton of an efficient successful trajectory, that is, the sequence of queries it issued, as privileged context. A token level forward KL objective then aligns the policy under its standard inference context with its own distribution under this privileged context. In this way, the policy converts contrasts among its own rollouts into dense token level supervision without an external teacher, auxiliary reward model, or annotation beyond reference answers. On seven single hop and multi hop QA benchmarks, Search-E1 reaches an average Exact Match of 0.440 with Qwen2.5-3B and 0.482 with Qwen2.5-7B, the highest seven-benchmark averages in our comparison. These results show that alternating outcome based exploration with self distillation provides a simple and effective path to iterative improvement in search augmented reasoning",
-      "authors": [
-        "Zihan Liang",
-        "Yufei Ma",
-        "Ben Chen"
-      ],
-      "doi": "",
-      "arxiv_id": "2605.22511v5",
-      "pubmed_id": ""
-    },
-    {
-      "title": "Improve Large Language Model Systems with User Logs",
-      "source": "arXiv",
-      "date": "2026-02-06T07:55:26+00:00",
-      "updated": "2026-12-30T06:38:28+00:00",
-      "url": "http://arxiv.org/abs/2602.06470v5",
-      "pdf_url": "https://arxiv.org/pdf/2602.06470v5",
-      "abstract": "Scaling training data and model parameters has long driven progress in large language models (LLMs), but this paradigm is increasingly constrained by the scarcity of high-quality data and diminishing returns from rising computational costs. As a result, recent work increasingly focuses on continual learning from real-world deployment, where user interaction logs provide a rich source of authentic human feedback and procedural knowledge. However, learning from user logs is challenging due to their unstructured and noisy nature. Vanilla LLMs often struggle to distinguish useful feedback signals from noisy user behavior, and the disparity between user log collection and model optimization (e.g., the off-policy optimization problem) further strengthens the problem. To this end, we propose UNO (User log-driveN Optimization), a unified framework for improving LLM systems (LLMsys) with user logs. UNO first distills logs into semi-structured rules and preference pairs, then employs query-and-feedback-driven clustering to manage data heterogeneity, and finally quantifies the cognitive gap between the model's prior knowledge and the log data. This assessment guides the LLMsys to adaptively filter out noisy feedback and construct different modules for primary and reflective experiences extracted from user logs, thereby improving future responses. Extensive experiments show that UNO achieves state-of-the-art effectiveness and efficiency, significantly outperforming Retrieval Augmented Generation (RAG) and memory-based baselines. We have open-sourced our code at https://github.com/bebr2/UNO .",
-      "authors": [
-        "Changyue Wang",
-        "Weihang Su",
-        "Qingyao Ai",
-        "Xingzhao Yue",
-        "Rui Zhang",
-        "Xiaojia Chang",
-        "Yiqun Liu"
-      ],
-      "doi": "",
-      "arxiv_id": "2602.06470v5",
-      "pubmed_id": ""
     }
   ],
   "source_statuses": [
     {
       "source": "arXiv",
       "success": true,
-      "count": 64,
+      "count": 52,
       "error": ""
     }
   ]
